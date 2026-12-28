@@ -1,4 +1,11 @@
 # Phase 21 · Project 20 — Customer Review Sentiment Analysis
+
+## Project Results
+
+### Customer Review Sentiment Analysis
+
+![Sentiment Analysis Dashboard](screenshots/dashboard.png)
+
 **Advanced | Python · NLP · Deep Learning · Transformers · TensorFlow/Keras · scikit-learn**
 
 ## Business question
