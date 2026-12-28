@@ -1,0 +1,32 @@
+{
+  "selected_model": "text_cnn",
+  "selection_rule": "highest validation macro F1; fewer parameters then model name break exact ties",
+  "labels": [
+    "Negative",
+    "Positive"
+  ],
+  "seed": 42,
+  "sequence_length": 64,
+  "batch_size": 64,
+  "tfidf_C": 8.0,
+  "training_seconds": {
+    "tfidf_logistic": 2.31,
+    "text_cnn": 68.81,
+    "bert_frozen": 127.22,
+    "bert_finetuned": 80.87
+  },
+  "max_epochs": {
+    "text_cnn": 12,
+    "bert_frozen": 6,
+    "bert_finetuned": 8
+  },
+  "tensorflow_version": "2.20.0",
+  "python_version": "3.12.16",
+  "numpy_version": "2.5.5",
+  "pretrained_sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+  "pretrained_encoder_tensors": 37,
+  "main_test": "held-out Amazon/Yelp",
+  "external": "held-out unique IMDb reviews, not used for fit or selection",
+  "ece": 0.14688811606208751,
+  "mean_test_confidence": 0.9489015936851501
+}

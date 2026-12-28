@@ -1,0 +1,997 @@
+row_id,source,text,label,sentiment,word_count,negation_present,bert_tokens_including_special,bert_truncated,predicted_label,predicted_sentiment,probability_negative,probability_positive,confidence,correct
+imdb-0001,IMDb,"A very, very, very slow-moving, aimless movie about a distressed, drifting young man.  ",0,Negative,20,False,23,False,0,Negative,0.9967237,0.003276318,0.9967237,True
+imdb-0002,IMDb,"Not sure who was more lost - the flat characters or the audience, nearly half of whom walked out.  ",0,Negative,21,True,23,False,0,Negative,0.9998565,0.0001435202,0.9998565,True
+imdb-0003,IMDb,"Attempting artiness with black & white and clever camera angles, the movie disappointed - became even more ridiculous - as the acting was poor and the plot and lines almost non-existent.  ",0,Negative,35,False,38,False,0,Negative,0.9989238,0.0010762624,0.9989238,True
+imdb-0004,IMDb,Very little music or anything to speak of.  ,0,Negative,9,False,11,False,1,Positive,0.30905694,0.69094306,0.69094306,False
+imdb-0005,IMDb,The best scene in the movie was when Gerardo is trying to find a song that keeps running through his head.  ,1,Positive,22,False,25,False,1,Positive,0.16335528,0.83664465,0.83664465,True
+imdb-0006,IMDb,"The rest of the movie lacks art, charm, meaning... If it's about emptiness, it works I guess because it's empty.  ",0,Negative,27,False,33,False,1,Positive,0.15145656,0.8485435,0.8485435,False
+imdb-0007,IMDb,Wasted two hours.  ,0,Negative,4,False,6,False,0,Negative,0.99997085,2.9118575e-05,0.99997085,True
+imdb-0008,IMDb,"Saw the movie today and thought it was a good effort, good messages for kids.  ",1,Positive,17,False,19,False,1,Positive,0.0001682881,0.9998317,0.9998317,True
+imdb-0009,IMDb,A bit predictable.  ,0,Negative,4,False,6,False,0,Negative,0.98178285,0.018217094,0.98178285,True
+imdb-0010,IMDb,Loved the casting of Jimmy Buffet as the science teacher.  ,1,Positive,11,False,13,False,1,Positive,0.005959622,0.99404037,0.99404037,True
+imdb-0011,IMDb,And those baby owls were adorable.  ,1,Positive,7,False,9,False,1,Positive,0.0042882855,0.9957117,0.9957117,True
+imdb-0012,IMDb,"The movie showed a lot of Florida at it's best, made it look very appealing.  ",1,Positive,17,False,21,False,1,Positive,0.48058346,0.5194165,0.5194165,True
+imdb-0013,IMDb,The Songs Were The Best And The Muppets Were So Hilarious.  ,1,Positive,12,False,16,False,1,Positive,0.00044609464,0.9995539,0.9995539,True
+imdb-0014,IMDb,It Was So Cool.  ,1,Positive,5,False,7,False,1,Positive,0.00022638324,0.99977374,0.99977374,True
+imdb-0015,IMDb,"This is a very ""right on case"" movie that delivers everything almost right in your face.  ",1,Positive,19,False,21,False,0,Negative,0.689433,0.310567,0.689433,False
+imdb-0016,IMDb,"It had some average acting from the main person, and it was a low budget as you clearly can see.  ",0,Negative,22,False,24,False,0,Negative,0.99883205,0.001167911,0.99883205,True
+imdb-0017,IMDb,"This review is long overdue, since I consider A Tale of Two Sisters to be the single greatest film ever made.  ",1,Positive,23,False,26,False,0,Negative,0.9993405,0.0006594483,0.9993405,False
+imdb-0018,IMDb,"I'll put this gem up against any movie in terms of screenplay, cinematography, acting, post-production, editing, directing, or any other aspect of film-making.  ",1,Positive,34,False,38,False,0,Negative,0.97052747,0.029472526,0.97052747,False
+imdb-0019,IMDb,"It's practically perfect in all of them  a true masterpiece in a sea of faux ""masterpieces.  ",1,Positive,19,False,23,False,1,Positive,0.0010059273,0.998994,0.998994,True
+imdb-0020,IMDb,""" The structure of this film is easily the most tightly constructed in the history of cinema.  ",1,Positive,18,False,20,False,0,Negative,0.99766946,0.0023305113,0.99766946,False
+imdb-0021,IMDb,I can think of no other film where something vitally important occurs every other minute.  ,1,Positive,16,True,19,False,0,Negative,0.9978902,0.0021098002,0.9978902,False
+imdb-0022,IMDb,"In other words, the content level of this film is enough to easily fill a dozen other films.  ",1,Positive,20,False,22,False,0,Negative,0.9958736,0.004126364,0.9958736,False
+imdb-0023,IMDb,How can anyone in their right mind ask for anything more from a movie than this?  ,1,Positive,17,False,19,False,1,Positive,0.2874984,0.71250165,0.71250165,True
+imdb-0024,IMDb,"It's quite simply the highest, most superlative form of cinema imaginable.  ",1,Positive,13,False,20,False,1,Positive,0.12703167,0.8729683,0.8729683,True
+imdb-0025,IMDb,"Yes, this film does require a rather significant amount of puzzle-solving, but the pieces fit together to create a beautiful picture.  ",1,Positive,26,False,28,False,0,Negative,0.96778417,0.032215875,0.96778417,False
+imdb-0026,IMDb,This short film certainly pulls no punches.  ,0,Negative,8,True,10,False,0,Negative,0.99668604,0.0033140227,0.99668604,True
+imdb-0027,IMDb,Graphics is far from the best part of the game.  ,0,Negative,11,False,13,False,1,Positive,5.8687445e-05,0.9999413,0.9999413,False
+imdb-0028,IMDb,This is the number one best TH game in the series.  ,1,Positive,12,False,14,False,1,Positive,0.00017805368,0.9998219,0.9998219,True
+imdb-0029,IMDb,It deserves strong love.  ,1,Positive,5,False,7,False,1,Positive,0.00037016917,0.9996299,0.9996299,True
+imdb-0030,IMDb,It is an insane game.  ,1,Positive,6,False,8,False,1,Positive,0.133146,0.86685395,0.86685395,True
+imdb-0031,IMDb,"There are massive levels, massive unlockable characters... it's just a massive game.  ",1,Positive,17,False,22,False,1,Positive,0.082412064,0.9175879,0.9175879,True
+imdb-0032,IMDb,Waste your money on this game.  ,1,Positive,7,False,9,False,0,Negative,0.9999617,3.82224e-05,0.9999617,False
+imdb-0033,IMDb,This is the kind of money that is wasted properly.  ,1,Positive,11,False,13,False,0,Negative,0.9999359,6.395782e-05,0.9999359,False
+imdb-0034,IMDb,"Actually, the graphics were good at the time.  ",1,Positive,10,False,12,False,1,Positive,0.0019304742,0.9980696,0.9980696,True
+imdb-0035,IMDb,Today the graphics are crap.  ,0,Negative,6,False,8,False,0,Negative,0.522274,0.47772598,0.522274,True
+imdb-0036,IMDb,"As they say in Canada, This is the fun game, aye.  ",1,Positive,14,False,16,False,1,Positive,0.042404972,0.95759505,0.95759505,True
+imdb-0037,IMDb,This game rocks.  ,1,Positive,4,False,6,False,1,Positive,0.0003391977,0.9996609,0.9996609,True
+imdb-0038,IMDb,"Buy it, play it, enjoy it, love it.  ",1,Positive,12,False,14,False,1,Positive,0.0006823835,0.9993176,0.9993176,True
+imdb-0039,IMDb,It's PURE BRILLIANCE.  ,1,Positive,4,False,8,False,1,Positive,0.32787097,0.6721291,0.6721291,True
+imdb-0040,IMDb,This was a flick doomed from its conception.  ,0,Negative,9,False,11,False,1,Positive,0.49295977,0.50704026,0.50704026,False
+imdb-0041,IMDb,"The very idea of it was lame - take a minor character from a mediocre PG-13 film, and make a complete non-sequel while changing its tone to a PG-rated family movie.  ",0,Negative,39,False,43,False,1,Positive,0.438784,0.56121594,0.56121594,False
+imdb-0042,IMDb,I wasn't the least bit interested.  ,0,Negative,7,True,11,False,0,Negative,0.99985147,0.00014855774,0.99985147,True
+imdb-0043,IMDb,"Not only did it only confirm that the film would be unfunny and generic, but it also managed to give away the ENTIRE movie; and I'm not exaggerating - every moment, every plot point, every joke is told in the trailer.  ",0,Negative,46,True,55,False,0,Negative,0.9627891,0.03721097,0.9627891,True
+imdb-0044,IMDb,But it's just not funny.  ,0,Negative,6,True,10,False,0,Negative,0.9921868,0.007813216,0.9921868,True
+imdb-0045,IMDb,But even the talented Carrell can't save this.  ,0,Negative,9,True,14,False,0,Negative,0.96455073,0.03544929,0.96455073,True
+imdb-0046,IMDb,"His co-stars don't fare much better, with people like Morgan Freeman, Jonah Hill, and Ed Helms just wasted.  ",0,Negative,24,True,29,False,0,Negative,0.99861807,0.0013820234,0.99861807,True
+imdb-0047,IMDb,The story itself is just predictable and lazy.  ,0,Negative,9,False,11,False,1,Positive,0.001123346,0.9988766,0.9988766,False
+imdb-0048,IMDb,"The only real effects work is the presence of all the animals, and the integration of those into the scenes is some of the worst and most obvious blue/green-screen work I've ever seen.  ",0,Negative,39,False,43,False,0,Negative,0.9993708,0.00062918867,0.9993708,True
+imdb-0049,IMDb,"But whatever it was that cost them so much, it didn't translate to quality, that's for sure.  ",0,Negative,20,True,26,False,0,Negative,0.99899614,0.0010037879,0.99899614,True
+imdb-0050,IMDb,"The film succeeds despite, or perhaps because of, an obviously meagre budget.  ",1,Positive,15,False,19,False,0,Negative,0.9301865,0.069813475,0.9301865,False
+imdb-0051,IMDb,"I'm glad the film didn't go for the most obvious choice, as a lesser film certainly would have.  ",1,Positive,20,True,26,False,1,Positive,0.025859343,0.9741407,0.9741407,True
+imdb-0052,IMDb,"In addition to having one of the most lovely songs ever written, French Cancan also boasts one of the cutest leading ladies ever to grace the screen.  ",1,Positive,29,False,33,False,0,Negative,0.9741877,0.025812326,0.9741877,False
+imdb-0053,IMDb,It's hard not to fall head-over-heels in love with that girl.  ,1,Positive,16,True,20,False,1,Positive,0.11418186,0.88581806,0.88581806,True
+imdb-0054,IMDb,"On the negative, it's insipid enough to cause regret for another 2 hours of life wasted in front of the screen.  ",0,Negative,23,False,29,False,0,Negative,0.99973714,0.0002627393,0.99973714,True
+imdb-0055,IMDb,"Long, whiny and pointless.  ",0,Negative,6,False,10,False,1,Positive,0.0169779,0.9830221,0.9830221,False
+imdb-0056,IMDb,"But I recommend waiting for their future efforts, let this one go.  ",0,Negative,14,False,16,False,1,Positive,0.38942116,0.6105789,0.6105789,False
+imdb-0057,IMDb,"Excellent cast, story line, performances.  ",1,Positive,8,False,10,False,1,Positive,0.003297101,0.99670285,0.99670285,True
+imdb-0058,IMDb,Totally believable.  ,1,Positive,3,False,7,False,0,Negative,0.9901619,0.0098380735,0.9901619,False
+imdb-0059,IMDb,Anne Heche was utterly convincing.  ,1,Positive,6,False,9,False,0,Negative,0.9985307,0.0014691888,0.9985307,False
+imdb-0060,IMDb,Sam Shepard's portrayal of a gung ho Marine was sobering.  ,1,Positive,11,False,17,False,0,Negative,0.9501036,0.049896404,0.9501036,False
+imdb-0061,IMDb,I sat riveted to the TV screen.  ,1,Positive,8,False,12,False,1,Positive,0.2829204,0.71707964,0.71707964,True
+imdb-0062,IMDb,All in all I give this one a resounding 9 out of 10.  ,1,Positive,14,False,18,False,1,Positive,0.0039693895,0.9960305,0.9960305,True
+imdb-0063,IMDb,I do think Tom Hanks is a good actor.  ,1,Positive,10,False,13,False,1,Positive,0.28465694,0.71534306,0.71534306,True
+imdb-0064,IMDb,I enjoyed reading this book to my children when they were little.  ,1,Positive,13,False,15,False,1,Positive,0.014476779,0.9855232,0.9855232,True
+imdb-0065,IMDb,I was very disappointed in the movie.  ,0,Negative,8,False,10,False,0,Negative,0.99854547,0.0014544735,0.99854547,True
+imdb-0066,IMDb,One character is totally annoying with a voice that gives me the feeling of fingernails on a chalkboard.  ,0,Negative,19,False,22,False,0,Negative,0.5639578,0.4360421,0.5639578,True
+imdb-0067,IMDb,There is a totally unnecessary train/roller coaster scene.  ,0,Negative,11,False,13,False,0,Negative,0.9853801,0.014619902,0.9853801,True
+imdb-0068,IMDb,There was absolutely no warmth or charm to these scenes or characters.  ,0,Negative,13,True,15,False,1,Positive,0.38469508,0.6153049,0.6153049,False
+imdb-0069,IMDb,This movie totally grates on my nerves.  ,0,Negative,8,False,11,False,0,Negative,0.68606675,0.3139333,0.68606675,True
+imdb-0070,IMDb,"The performances are not improved by improvisation, because the actors now have twice as much to worry about: not only whether they're delivering the line well, but whether the line itself is any good.  ",0,Negative,38,True,42,False,0,Negative,0.91579956,0.08420036,0.91579956,True
+imdb-0071,IMDb,"And, quite honestly, often its not very good.  ",0,Negative,11,True,13,False,1,Positive,0.13900393,0.860996,0.860996,False
+imdb-0072,IMDb,"Often the dialogue doesn't really follow from one line to another, or fit the surroundings.  ",0,Negative,17,True,21,False,0,Negative,0.95496094,0.045039114,0.95496094,True
+imdb-0073,IMDb,"It crackles with an unpredictable, youthful energy - but honestly, i found it hard to follow and concentrate on it meanders so badly.  ",0,Negative,26,False,30,False,1,Positive,0.1641124,0.83588755,0.83588755,False
+imdb-0074,IMDb,There are some generally great things in it.  ,1,Positive,9,False,11,False,1,Positive,3.424118e-05,0.9999657,0.9999657,True
+imdb-0075,IMDb,"I wouldn't say they're worth 2 hours of your time, though.  ",0,Negative,13,True,19,False,0,Negative,0.6753662,0.32463375,0.6753662,True
+imdb-0076,IMDb,"The suspense builders were good, & just cross the line from G to PG.  ",1,Positive,16,False,18,False,1,Positive,0.0008468206,0.99915314,0.99915314,True
+imdb-0077,IMDb,"I especially liked the non-cliche choices with the parents; in other movies, I could predict the dialog verbatim, but the writing in this movie made better selections.  ",1,Positive,33,False,39,False,0,Negative,0.686153,0.31384712,0.686153,False
+imdb-0078,IMDb,"If you want a movie that's not gross but gives you some chills, this is a great choice.  ",1,Positive,20,True,25,False,1,Positive,0.20774727,0.7922528,0.7922528,True
+imdb-0079,IMDb,Alexander Nevsky is a great film.  ,1,Positive,7,False,10,False,1,Positive,2.1473716e-06,0.9999978,0.9999978,True
+imdb-0080,IMDb,"He is an amazing film artist, one of the most important whoever lived.  ",1,Positive,15,False,17,False,1,Positive,0.00019048143,0.9998095,0.9998095,True
+imdb-0081,IMDb,"I'm glad this pretentious piece of s*** didn't do as planned by the Dodge stratus Big Shots... It's gonna help movie makers who aren't in the very restrained ""movie business"" of Québec.  ",0,Negative,41,True,55,False,1,Positive,0.15832795,0.8416721,0.8416721,False
+imdb-0082,IMDb,This if the first movie I've given a 10 to in years.  ,1,Positive,13,False,17,False,1,Positive,0.3176297,0.6823703,0.6823703,True
+imdb-0083,IMDb,"If there was ever a movie that needed word-of-mouth to promote, this is it.  ",1,Positive,20,False,22,False,0,Negative,0.86351806,0.13648194,0.86351806,False
+imdb-0084,IMDb,"Overall, the film is interesting and thought-provoking.  ",1,Positive,11,False,14,False,1,Positive,4.422431e-05,0.9999557,0.9999557,True
+imdb-0085,IMDb,"Plus, it was well-paced and suited its relatively short run time.  ",1,Positive,15,False,17,False,1,Positive,0.017031388,0.9829685,0.9829685,True
+imdb-0086,IMDb,Give this one a look.  ,1,Positive,6,False,8,False,0,Negative,0.9978149,0.0021850802,0.9978149,False
+imdb-0087,IMDb,I gave it a 10  ,1,Positive,5,False,7,False,1,Positive,0.0053567495,0.99464315,0.99464315,True
+imdb-0088,IMDb,The Wind and the Lion is well written and superbly acted.  ,1,Positive,12,False,15,False,1,Positive,0.0007986161,0.99920124,0.99920124,True
+imdb-0089,IMDb,It is a true classic.  ,1,Positive,6,False,8,False,1,Positive,0.24010569,0.7598943,0.7598943,True
+imdb-0090,IMDb,It actually turned out to be pretty decent as far as B-list horror/suspense films go.  ,1,Positive,20,False,22,False,0,Negative,0.7383184,0.2616816,0.7383184,False
+imdb-0091,IMDb,Definitely worth checking out.  ,1,Positive,5,False,7,False,1,Positive,0.00014344086,0.9998567,0.9998567,True
+imdb-0092,IMDb,The problem was the script.  ,0,Negative,6,False,8,False,0,Negative,0.99400586,0.005994185,0.99400586,True
+imdb-0093,IMDb,It was horrendous.  ,0,Negative,4,False,9,False,0,Negative,0.9461042,0.053895697,0.9461042,True
+imdb-0094,IMDb,There was NOTHING believable about it at all.  ,0,Negative,9,True,13,False,0,Negative,0.9998667,0.00013328294,0.9998667,True
+imdb-0095,IMDb,The only suspense I was feeling was the frustration at just how retarded the girls were.  ,0,Negative,17,False,21,False,0,Negative,0.9822572,0.01774278,0.9822572,True
+imdb-0096,IMDb,MANNA FROM HEAVEN is a terrific film that is both predictable and unpredictable at the same time.  ,1,Positive,18,False,21,False,0,Negative,0.9735931,0.026406815,0.9735931,False
+imdb-0097,IMDb,The scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.  ,1,Positive,20,False,22,False,1,Positive,0.1613925,0.83860755,0.83860755,True
+imdb-0098,IMDb,The cast of veteran actors are more than just a nostalgia trip.  ,1,Positive,13,False,15,False,1,Positive,0.001733076,0.998267,0.998267,True
+imdb-0099,IMDb,Ursula Burton's portrayal of the nun is both touching and funny at the same time with out making fun of nuns or the church.  ,1,Positive,25,False,29,False,0,Negative,0.9050767,0.09492327,0.9050767,False
+imdb-0100,IMDb,"If you are looking for a movie with a terrific cast, some good music(including a Shirley Jones rendition of ""The Way You Look Tonight""), and an uplifting ending, give this one a try.  ",1,Positive,42,False,45,False,0,Negative,0.996157,0.0038430204,0.996157,False
+imdb-0101,IMDb,I don't think you will be disappointed.  ,1,Positive,8,True,12,False,0,Negative,0.99972653,0.00027340528,0.99972653,False
+imdb-0102,IMDb,"Frankly, after Cotton club and Unfaithful, it was kind of embarrassing to watch Lane and Gere in this film, because it is BAD.  ",0,Negative,27,False,33,False,0,Negative,0.99998814,1.1824439e-05,0.99998814,True
+imdb-0103,IMDb,"The acting was bad, the dialogs were extremely shallow and insincere.  ",0,Negative,13,False,20,False,0,Negative,0.999994,5.9726003e-06,0.999994,True
+imdb-0104,IMDb,"It was too predictable, even for a chick flick.  ",0,Negative,11,False,13,False,0,Negative,0.99811316,0.001886866,0.99811316,True
+imdb-0105,IMDb,Too politically correct.  ,0,Negative,4,False,6,False,0,Negative,0.9997039,0.00029598983,0.9997039,True
+imdb-0107,IMDb,"The only thing really worth watching was the scenery and the house, because it is beautiful.  ",1,Positive,18,False,20,False,1,Positive,0.0004221035,0.99957794,0.99957794,True
+imdb-0108,IMDb,"I love Lane, but I've never seen her in a movie this lousy.  ",0,Negative,15,True,20,False,0,Negative,0.9312995,0.06870058,0.9312995,True
+imdb-0109,IMDb,An hour and a half I wish I could bring back.  ,0,Negative,12,False,14,False,0,Negative,0.7739573,0.22604263,0.7739573,True
+imdb-0110,IMDb,But in terms of the writing it's very fresh and bold.  ,1,Positive,12,False,16,False,1,Positive,0.00027192765,0.99972796,0.99972796,True
+imdb-0111,IMDb,"The acting helps the writing along very well (maybe the idiot-savant sister could have been played better), and it is a real joy to watch.  ",1,Positive,31,False,34,False,1,Positive,0.021441346,0.9785586,0.9785586,True
+imdb-0112,IMDb,The directing and the cinematography aren't quite as good.  ,0,Negative,10,True,14,False,1,Positive,0.0009815065,0.99901843,0.99901843,False
+imdb-0113,IMDb,"The movie was so boring, that I sometimes found myself occupied peaking in the paper instead of watching (never happened during a Columbo movie before!  ",0,Negative,28,True,32,False,0,Negative,0.9762812,0.023718758,0.9762812,True
+imdb-0114,IMDb,"), and sometimes it was so embarrassing that I had to look away.  ",0,Negative,15,False,17,False,0,Negative,0.97124165,0.028758392,0.97124165,True
+imdb-0115,IMDb,The directing seems too pretentious.  ,0,Negative,6,False,10,False,0,Negative,0.993035,0.0069649727,0.993035,True
+imdb-0116,IMDb,"The scenes with the ""oh-so-mature"" neighbour-girl are a misplace.  ",0,Negative,18,False,22,False,0,Negative,0.7056144,0.29438564,0.7056144,True
+imdb-0117,IMDb,And generally the lines and plot is weaker than the average episode.  ,0,Negative,13,False,15,False,0,Negative,0.9508573,0.049142648,0.9508573,True
+imdb-0118,IMDb,"Then scene where they debated whether or not to sack the trumpeter (who falsely was accused for the murder) is pure horror, really stupid.  ",0,Negative,28,True,30,False,0,Negative,0.99982595,0.00017417477,0.99982595,True
+imdb-0119,IMDb,"Some applause should be given to the ""prelude"" however.  ",1,Positive,12,False,14,False,0,Negative,0.9994728,0.000527113,0.9994728,False
+imdb-0120,IMDb,I really liked that.  ,1,Positive,5,False,7,False,1,Positive,0.0059777815,0.99402213,0.99402213,True
+imdb-0121,IMDb,A great film by a great director.  ,1,Positive,8,False,10,False,1,Positive,1.9773256e-06,0.9999979,0.9999979,True
+imdb-0122,IMDb,The movie had you on the edge of your seat and made you somewhat afraid to go to your car at the end of the night.  ,1,Positive,27,False,29,False,1,Positive,0.019388435,0.9806115,0.9806115,True
+imdb-0123,IMDb,The music in the film is really nice too.  ,1,Positive,10,False,12,False,1,Positive,0.0016900573,0.99831,0.99831,True
+imdb-0124,IMDb,I'd advise anyone to go and see it.  ,1,Positive,9,False,13,False,0,Negative,0.9066704,0.09332963,0.9066704,False
+imdb-0125,IMDb,Brilliant!  ,1,Positive,2,False,4,False,1,Positive,0.14870618,0.8512938,0.8512938,True
+imdb-0126,IMDb,10/10  ,1,Positive,3,False,5,False,1,Positive,0.00025536455,0.99974453,0.99974453,True
+imdb-0127,IMDb,I liked this movie way too much.  ,1,Positive,8,False,10,False,0,Negative,0.9999662,3.378984e-05,0.9999662,False
+imdb-0128,IMDb,My only problem is I thought the actor playing the villain was a low rent Michael Ironside.  ,0,Negative,18,False,21,False,0,Negative,0.9653113,0.034688704,0.9653113,True
+imdb-0129,IMDb,It rocked my world and is certainly a must see for anyone with no social or physical outlets.  ,1,Positive,19,True,21,False,1,Positive,0.011417375,0.9885826,0.9885826,True
+imdb-0130,IMDb,"However, this didn't make up for the fact that overall, this was a tremendously boring movie.  ",0,Negative,19,True,24,False,0,Negative,0.94797033,0.05202963,0.94797033,True
+imdb-0131,IMDb,"There was NO chemistry between Ben Affleck and Sandra Bullock in this film, and I couldn't understand why he would consider even leaving his wife-to-be for this chick that he supposedly was knocked out by.  ",0,Negative,41,True,47,False,0,Negative,0.99599504,0.0040049297,0.99599504,True
+imdb-0132,IMDb,There were several moments in the movie that just didn't need to be there and were excruciatingly slow moving.  ,0,Negative,20,True,28,False,0,Negative,0.99819964,0.001800375,0.99819964,True
+imdb-0133,IMDb,"This was a poor remake of ""My Best Friends Wedding"".  ",0,Negative,13,False,15,False,0,Negative,0.9999444,5.5554367e-05,0.9999444,True
+imdb-0134,IMDb,"All in all, a great disappointment.  ",0,Negative,8,False,10,False,1,Positive,3.512892e-05,0.9999648,0.9999648,False
+imdb-0135,IMDb,"I cannot believe that the actors agreed to do this ""film"".  ",0,Negative,14,True,16,False,0,Negative,0.999196,0.0008040419,0.999196,True
+imdb-0136,IMDb,I could not stand to even watch it for very long for fear of losing I.Q.  ,0,Negative,19,True,21,False,0,Negative,0.99366397,0.0063360026,0.99366397,True
+imdb-0137,IMDb,I guess that nobody at the network that aired this dribble watched it before putting it on.  ,0,Negative,18,False,22,False,0,Negative,0.99964136,0.00035871955,0.99964136,True
+imdb-0138,IMDb,"IMDB ratings only go as low 1 for awful, it's time to get some negative numbers in there for cases such as these.  ",0,Negative,25,False,30,False,0,Negative,0.69786584,0.30213425,0.69786584,True
+imdb-0139,IMDb,"I saw ""Mirrormask"" last night and it was an unsatisfactory experience.  ",0,Negative,14,False,21,False,1,Positive,0.4759162,0.5240838,0.5240838,False
+imdb-0140,IMDb,"Unfortunately, inexperience of direction meant that scene after scene passed with little in the way of dramatic tension or conflict.  ",0,Negative,22,False,27,False,0,Negative,0.9996633,0.00033666944,0.9996633,True
+imdb-0141,IMDb,"These are the central themes of the film and they are handled ineptly, stereotypically and with no depth of imagination.  ",0,Negative,22,True,28,False,0,Negative,0.71984434,0.2801557,0.71984434,True
+imdb-0142,IMDb,All the pretty pictures in the world cannot make up for a piece of work that is flawed at the core.  ,0,Negative,22,True,24,False,0,Negative,0.9990152,0.0009847727,0.9990152,True
+imdb-0143,IMDb,"It is an hour and half waste of time, following a bunch of very pretty high schoolers whine and cry about life.  ",0,Negative,24,False,28,False,1,Positive,0.09923581,0.90076417,0.90076417,False
+imdb-0144,IMDb,"You can't relate with them, hell you barely can understand them.  ",0,Negative,13,True,17,False,0,Negative,0.9996113,0.00038857808,0.9996113,True
+imdb-0145,IMDb,This is definitely a cult classic well worth viewing and sharing with others.  ,1,Positive,14,False,16,False,1,Positive,9.548554e-05,0.99990445,0.99990445,True
+imdb-0146,IMDb,"This movie is a pure disaster, the story is stupid and the editing is the worst I have seen, it confuses you incredibly.  ",0,Negative,26,False,29,False,0,Negative,0.97386086,0.026139041,0.97386086,True
+imdb-0147,IMDb,The fish is badly made and some of its underwater shots are repeated a thousand times in the film.  ,0,Negative,20,False,22,False,0,Negative,0.5651823,0.43481773,0.5651823,True
+imdb-0148,IMDb,"A truly, truly bad film.  ",0,Negative,7,False,9,False,0,Negative,0.999999,8.961273e-07,0.999999,True
+imdb-0149,IMDb,"The acting is terrible, and the writing is worse.  ",0,Negative,11,False,13,False,0,Negative,0.9999787,2.1264555e-05,0.9999787,True
+imdb-0150,IMDb,The only possible way this movie could be redeemed would be as MST3K fodder.  ,0,Negative,15,False,24,False,0,Negative,0.9945265,0.005473582,0.9945265,True
+imdb-0151,IMDb,I paid too much.  ,0,Negative,5,False,7,False,0,Negative,0.999927,7.2903254e-05,0.999927,True
+imdb-0152,IMDb,"Also, it's a real treat to see Anthony Quinn playing Crazy Horse.  ",1,Positive,14,False,18,False,1,Positive,0.46345577,0.53654426,0.53654426,True
+imdb-0153,IMDb,It was so BORING!  ,0,Negative,5,False,7,False,1,Positive,0.009332147,0.9906679,0.9906679,False
+imdb-0154,IMDb,No plot whatsoever!  ,0,Negative,4,True,6,False,0,Negative,0.9985043,0.0014956902,0.9985043,True
+imdb-0155,IMDb,"Again, no plot at all.  ",0,Negative,7,True,9,False,0,Negative,0.99933606,0.0006639492,0.99933606,True
+imdb-0156,IMDb,Horrible!  ,0,Negative,2,False,4,False,0,Negative,0.9999135,8.647029e-05,0.9999135,True
+imdb-0157,IMDb,Worst hour and a half of my life!Oh my gosh!  ,0,Negative,13,False,16,False,0,Negative,0.99220437,0.0077955774,0.99220437,True
+imdb-0158,IMDb,I had to walk out of the theatre for a few minutes just to get some relief!  ,0,Negative,18,False,20,False,0,Negative,0.9417701,0.05822986,0.9417701,True
+imdb-0159,IMDb,I hate movies like that.  ,0,Negative,6,False,8,False,0,Negative,0.9988743,0.0011256593,0.9988743,True
+imdb-0160,IMDb,"Yeah, the movie pretty much sucked.  ",0,Negative,8,False,10,False,0,Negative,0.9990422,0.00095778616,0.9990422,True
+imdb-0161,IMDb,THERE IS NO PLOT OR STORYLINE!!  ,0,Negative,8,True,10,False,0,Negative,0.99577934,0.004220605,0.99577934,True
+imdb-0162,IMDb,"If you do go see this movie, bring a pillow or a girlfriend/boyfriend to keep you occupied through out.  ",0,Negative,23,False,25,False,1,Positive,0.00834507,0.9916549,0.9916549,False
+imdb-0163,IMDb,Awful.  ,0,Negative,2,False,4,False,0,Negative,0.9952173,0.004782672,0.9952173,True
+imdb-0164,IMDb,I don't think I've ever gone to a movie and disliked it as much.  ,0,Negative,15,True,21,False,0,Negative,0.9998436,0.000156468,0.9998436,True
+imdb-0165,IMDb,It was a good thing that the tickets only cost five dollars because I would be mad if I'd have paid $7.50 to see this crap.  ,0,Negative,30,False,34,False,1,Positive,0.44988126,0.5501187,0.5501187,False
+imdb-0166,IMDb,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).  ,0,Negative,20,False,26,False,1,Positive,0.022145161,0.9778548,0.9778548,False
+imdb-0167,IMDb,"This is a bad film, with bad writing, and good actors....an ugly cartoon crafted by Paul Haggis for people who can't handle anything but the bold strokes in storytelling....a picture painted with crayons.  ",0,Negative,46,True,54,False,0,Negative,0.9998715,0.00012848058,0.9998715,True
+imdb-0168,IMDb,"Crash is a depressing little nothing, that provokes emotion, but teaches you nothing if you already know racism and prejudice are bad things.  ",0,Negative,26,True,30,False,0,Negative,0.99999267,7.3015717e-06,0.99999267,True
+imdb-0169,IMDb,"Still, I do like this movie for it's empowerment of women; there's not enough movies out there like this one.  ",1,Positive,23,True,29,False,0,Negative,0.9998698,0.00013028129,0.9998698,False
+imdb-0170,IMDb,Your brain will attempt to shut-down as part of a primal impulse of self-preservation.  ,0,Negative,19,False,21,False,0,Negative,0.90021396,0.09978596,0.90021396,True
+imdb-0171,IMDb,I was left shattered from the experience of watching this 'film' and I took a good two hours to fully recover.  ,0,Negative,24,False,26,False,0,Negative,0.99937,0.00062995846,0.99937,True
+imdb-0172,IMDb,This movie now joins Revenge of the Boogeyman and Zombiez as part of the hellish trinity of horror films.  ,0,Negative,20,False,26,False,1,Positive,0.16172858,0.83827144,0.83827144,False
+imdb-0173,IMDb,I certainly do not mean this distinction in a good way.  ,0,Negative,12,True,14,False,0,Negative,0.9997456,0.0002543268,0.9997456,True
+imdb-0174,IMDb,I mean this in a terrible way.  ,0,Negative,8,False,10,False,0,Negative,0.99999934,5.823228e-07,0.99999934,True
+imdb-0175,IMDb,This film has no redeeming features.  ,0,Negative,7,True,11,False,1,Positive,0.002877356,0.9971226,0.9971226,False
+imdb-0176,IMDb,Everything is appalling.  ,0,Negative,4,False,8,False,0,Negative,0.9953426,0.0046574264,0.9953426,True
+imdb-0177,IMDb,"Artless camera-work endlessly presents us with the ugliest setting imaginable, i.e.  ",0,Negative,17,False,25,False,1,Positive,0.103061944,0.89693815,0.89693815,False
+imdb-0178,IMDb,The story is beyond stupid.  ,0,Negative,6,False,8,False,0,Negative,0.66200465,0.33799538,0.66200465,True
+imdb-0179,IMDb,The script iswas there a script?  ,0,Negative,8,False,10,False,0,Negative,0.9948828,0.005117119,0.9948828,True
+imdb-0180,IMDb,The kids are annoying.  ,0,Negative,5,False,7,False,0,Negative,0.8607793,0.13922073,0.8607793,True
+imdb-0181,IMDb,The lead man is charisma-free.  ,0,Negative,8,False,12,False,1,Positive,0.28908628,0.7109138,0.7109138,False
+imdb-0182,IMDb,"Utterly without merit on any level, this is akin to torture.  ",0,Negative,13,False,15,False,1,Positive,0.2542849,0.7457151,0.7457151,False
+imdb-0183,IMDb,I'll even say it again  this is torture.  ,0,Negative,10,False,13,False,1,Positive,0.044543512,0.9554565,0.9554565,False
+imdb-0184,IMDb,Maybe there would be a reasonable explanation for this atrocity.  ,0,Negative,11,False,14,False,0,Negative,0.9912606,0.008739451,0.9912606,True
+imdb-0185,IMDb,Not a pleasant voyage of self-discovery.  ,0,Negative,9,True,11,False,0,Negative,0.9990295,0.0009704424,0.9990295,True
+imdb-0186,IMDb,Highly unrecommended.  ,0,Negative,3,False,9,False,1,Positive,0.18344511,0.8165549,0.8165549,False
+imdb-0187,IMDb,"If this premise sound stupid, that's because it is.  ",0,Negative,11,False,15,False,0,Negative,0.970314,0.029686002,0.970314,True
+imdb-0188,IMDb,"Yes, it's that bad.  ",0,Negative,6,False,10,False,0,Negative,0.9999941,5.841801e-06,0.9999941,True
+imdb-0189,IMDb,Nothing at all to recommend.  ,0,Negative,6,True,8,False,0,Negative,0.99546844,0.0045315498,0.99546844,True
+imdb-0190,IMDb,An excellent performance from Ms.  ,1,Positive,6,False,8,False,1,Positive,5.8908867e-05,0.99994105,0.99994105,True
+imdb-0191,IMDb,"Garbo, who showed right off the bat that her talents could carry over from the silent era (I wanted to see some of her silent work, but Netflix doesn't seem to be stocking them.  ",1,Positive,38,True,45,False,0,Negative,0.9997692,0.00023075784,0.9997692,False
+imdb-0192,IMDb,It's also great to see that renowned silent screenwriter Frances Marion hasn't missed a step going from silent to sound.  ,1,Positive,21,True,27,False,1,Positive,0.0046286397,0.9953714,0.9953714,True
+imdb-0193,IMDb,"This movie suffered because of the writing, it needed more suspense.  ",0,Negative,13,False,15,False,0,Negative,0.99275565,0.0072442456,0.99275565,True
+imdb-0194,IMDb,There were too many close ups.  ,0,Negative,7,False,9,False,0,Negative,0.9993957,0.00060423923,0.9993957,True
+imdb-0195,IMDb,But other than that the movie seemed to drag and the heroes didn't really work for their freedom.  ,0,Negative,19,True,23,False,0,Negative,0.9879125,0.012087487,0.9879125,True
+imdb-0196,IMDb,But this movie is definitely a below average rent.  ,0,Negative,10,False,12,False,0,Negative,0.9993954,0.0006046042,0.9993954,True
+imdb-0197,IMDb,"""You'll love it!  ",1,Positive,5,False,9,False,1,Positive,8.270926e-06,0.9999917,0.9999917,True
+imdb-0198,IMDb,This movie is BAD.  ,0,Negative,5,False,7,False,0,Negative,0.9999978,2.146397e-06,0.9999978,True
+imdb-0199,IMDb,So bad.  ,0,Negative,3,False,5,False,0,Negative,0.99999696,3.015211e-06,0.99999696,True
+imdb-0200,IMDb,The film is way too long.  ,0,Negative,7,False,9,False,0,Negative,0.999758,0.00024194617,0.999758,True
+imdb-0201,IMDb,This is definitely one of the bad ones.  ,0,Negative,9,False,11,False,0,Negative,0.99997336,2.661e-05,0.99997336,True
+imdb-0202,IMDb,The movie I received was a great quality film for it's age.  ,1,Positive,13,False,17,False,1,Positive,6.0049606e-06,0.999994,0.999994,True
+imdb-0203,IMDb,John Wayne did an incredible job for being so young in the movie industry.  ,1,Positive,15,False,17,False,1,Positive,0.0004476236,0.99955237,0.99955237,True
+imdb-0204,IMDb,His on screen presence shined thought even though there were other senior actors on the screen with him.  ,1,Positive,19,False,22,False,1,Positive,0.10509882,0.8949012,0.8949012,True
+imdb-0205,IMDb,I think that it is a must see older John Wayne film.  ,1,Positive,13,False,15,False,0,Negative,0.7969524,0.20304759,0.7969524,False
+imdb-0206,IMDb,I really don't see how anyone could enjoy this movie.  ,0,Negative,11,True,15,False,0,Negative,0.9995284,0.00047164038,0.9995284,True
+imdb-0207,IMDb,I don't think I've ever seen a movie half as boring as this self-indulgent piece of junk.  ,0,Negative,20,True,28,False,0,Negative,0.999644,0.00035600207,0.999644,True
+imdb-0208,IMDb,"It probably would have been better if the director hadn't spent most of the movie showcasing his own art work, which really isn't that noteworthy.  ",0,Negative,27,True,33,False,0,Negative,0.9791877,0.020812346,0.9791877,True
+imdb-0209,IMDb,"Another thing I didn't really like is when a character got punched in the face, a gallon of blood would spew forth soon after.  ",0,Negative,26,True,31,False,0,Negative,0.9865092,0.013490753,0.9865092,True
+imdb-0210,IMDb,Jamie Foxx absolutely IS Ray Charles.  ,1,Positive,7,False,10,False,1,Positive,0.043538976,0.95646095,0.95646095,True
+imdb-0211,IMDb,His performance is simply genius.  ,1,Positive,6,False,8,False,1,Positive,0.062561944,0.9374381,0.9374381,True
+imdb-0212,IMDb,"He owns the film, just as Spacek owned ""Coal Miner's Daughter"" and Quaid owned ""Great Balls of Fire.  ",1,Positive,23,False,29,False,1,Positive,3.1435263e-06,0.99999684,0.99999684,True
+imdb-0213,IMDb,""" In fact, it's hard to remember that the part of Ray Charles is being acted, and not played by the man himself.  ",1,Positive,26,True,30,False,0,Negative,0.9989353,0.0010647513,0.9989353,False
+imdb-0214,IMDb,Ray Charles is legendary.  ,1,Positive,5,False,7,False,1,Positive,0.3678219,0.6321781,0.6321781,True
+imdb-0215,IMDb,"Ray Charles' life provided excellent biographical material for the film, which goes well beyond being just another movie about a musician.  ",1,Positive,24,False,26,False,1,Positive,0.031845655,0.96815425,0.96815425,True
+imdb-0216,IMDb,Hitchcock is a great director.  ,1,Positive,6,False,8,False,1,Positive,1.7619083e-06,0.99999815,0.99999815,True
+imdb-0217,IMDb,Ironically I mostly find his films a total waste of time to watch.  ,0,Negative,14,False,16,False,0,Negative,0.99828696,0.0017130009,0.99828696,True
+imdb-0218,IMDb,"Secondly, Hitchcock pretty much perfected the thriller and chase movie.  ",1,Positive,12,False,15,False,0,Negative,0.9201455,0.07985445,0.9201455,False
+imdb-0219,IMDb,It's this pandering to the audience that sabotages most of his films.  ,0,Negative,13,False,20,False,1,Positive,0.11462199,0.885378,0.885378,False
+imdb-0220,IMDb,Hence the whole story lacks a certain energy.  ,0,Negative,9,False,11,False,0,Negative,0.81675375,0.18324615,0.81675375,True
+imdb-0221,IMDb,"The plot simply rumbles on like a machine, desperately depending on the addition of new scenes.  ",0,Negative,18,False,21,False,1,Positive,0.39728928,0.6027107,0.6027107,False
+imdb-0222,IMDb,There are the usual Hitchcock logic flaws.  ,0,Negative,8,False,10,False,1,Positive,0.07507348,0.9249265,0.9249265,False
+imdb-0223,IMDb,Mishima is extremely uninteresting.  ,0,Negative,5,False,11,False,0,Negative,0.6656703,0.33432966,0.6656703,True
+imdb-0224,IMDb,"This is a chilly, unremarkable movie about an author living/working in a chilly abstruse culture.  ",0,Negative,19,False,26,False,1,Positive,0.076180816,0.9238191,0.9238191,False
+imdb-0225,IMDb,The flat reenactments don't hold your attention because they are emotionally adrift and stagy.  ,0,Negative,15,True,25,False,0,Negative,0.9989669,0.0010332476,0.9989669,True
+imdb-0226,IMDb,"And the rest of it just sits there being awful... with soldiers singing songs about the masculinity they pledge themselves to, hairsplitting about purity, the admiration of swords, etc.  ",0,Negative,36,False,44,False,0,Negative,0.9463344,0.05366561,0.9463344,True
+imdb-0227,IMDb,"He can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.  ",0,Negative,20,False,22,False,1,Positive,0.234371,0.765629,0.765629,False
+imdb-0228,IMDb,"Schrader has made a resume full of lousy, amateurish films.  ",0,Negative,12,False,18,False,0,Negative,0.7481712,0.25182876,0.7481712,True
+imdb-0229,IMDb,"When I first watched this movie, in the 80s, I loved it.  ",1,Positive,15,False,17,False,1,Positive,0.0031575088,0.99684244,0.99684244,True
+imdb-0230,IMDb,"I was totally fascinated by the music, the dancing... everything.  ",1,Positive,15,False,17,False,0,Negative,0.9900346,0.00996538,0.9900346,False
+imdb-0231,IMDb,"However, I recently watched the whole thing again on DVD, and I was completely struck by how extremely stupid the storyline was - how it contained holes, inconsistencies and - frankly - a whole lot of crap - and how horrid the dancing was.  ",0,Negative,48,False,55,False,0,Negative,0.99412686,0.005873179,0.99412686,True
+imdb-0232,IMDb,"I mean, in a realistic world, she would NEVER have gotten into that ballet repertory... The whole thing was quite pathetic.  ",0,Negative,27,True,29,False,0,Negative,0.9636921,0.036307864,0.9636921,True
+imdb-0233,IMDb,The character developments also lacked in depth.  ,0,Negative,8,False,10,False,0,Negative,0.997951,0.002049024,0.997951,True
+imdb-0234,IMDb,"Woa, talk about awful.  ",0,Negative,6,False,9,False,0,Negative,0.9991629,0.0008371147,0.9991629,True
+imdb-0235,IMDb,Do not waste your time.  ,0,Negative,6,True,8,False,0,Negative,0.99999756,2.3617185e-06,0.99999756,True
+imdb-0236,IMDb,It was just too horrible.  ,0,Negative,6,False,8,False,0,Negative,0.9999829,1.703118e-05,0.9999829,True
+imdb-0237,IMDb,"The worst, sappiest dialogue... I could go on and on.  ",0,Negative,15,False,19,False,0,Negative,0.998677,0.0013230441,0.998677,True
+imdb-0238,IMDb,But what really made it unwatchable was the direction.  ,0,Negative,10,False,14,False,0,Negative,0.9184467,0.08155327,0.9184467,True
+imdb-0239,IMDb,The poor actors.  ,0,Negative,4,False,6,False,0,Negative,0.99999815,1.7291059e-06,0.99999815,True
+imdb-0240,IMDb,You can't even tell if they have any talent because they not only have pathetic lines to speak but the director gave them no action.  ,0,Negative,26,True,30,False,0,Negative,0.99595004,0.0040498846,0.99595004,True
+imdb-0241,IMDb,If you check the director's filmography on this site you will see why this film didn't have a chance.  ,0,Negative,20,True,27,False,0,Negative,0.9856792,0.014320862,0.9856792,True
+imdb-0242,IMDb,This would not even be good as a made for TV flick.  ,0,Negative,13,True,15,False,0,Negative,0.69389063,0.30610937,0.69389063,True
+imdb-0243,IMDb,"If good intentions made a film great, then this film might be one of the greatest films ever made.  ",1,Positive,21,False,23,False,1,Positive,0.009292819,0.99070716,0.99070716,True
+imdb-0244,IMDb,"The film has great actors, a master director, a significant theme--at least a would-be significant theme, undertone of fifties existential world-weariness, aerial scenes that ought to have thrilled both senses and imagination, and characters about which one might deeply care.  ",1,Positive,53,False,58,False,1,Positive,9.035313e-06,0.9999909,0.9999909,True
+imdb-0245,IMDb,"Regrettably, the film fails.  ",0,Negative,6,False,10,False,1,Positive,0.4675655,0.5324345,0.5324345,False
+imdb-0246,IMDb,"The movie lacks visual interest, drama, expression of feeling, and celebration of the very patriotism that underlines the narrative.  ",0,Negative,23,False,27,False,1,Positive,0.028186854,0.9718131,0.9718131,False
+imdb-0247,IMDb,No actress has been worse used that June Allison in this movie.  ,0,Negative,13,True,15,False,0,Negative,0.93333036,0.06666968,0.93333036,True
+imdb-0248,IMDb,"Yet, I enjoy watching it.  ",1,Positive,7,False,9,False,1,Positive,0.05249376,0.9475061,0.9475061,True
+imdb-0249,IMDb,"Unfortunately, this is a bad movie that is just plain bad.  ",0,Negative,13,False,15,False,0,Negative,0.9999961,3.833943e-06,0.9999961,True
+imdb-0250,IMDb,"Bad script, bad direction and horrible acting make this one plain bad!  ",0,Negative,14,False,16,False,0,Negative,0.9999997,2.8481998e-07,0.9999997,True
+imdb-0251,IMDb,The dialogue sucked.  ,0,Negative,4,False,6,False,0,Negative,0.9900023,0.009997757,0.9900023,True
+imdb-0252,IMDb,The cinematography-if it can be called that-sucked.  ,0,Negative,12,False,14,False,0,Negative,0.74409443,0.25590563,0.74409443,True
+imdb-0253,IMDb,The soundtrack sucked.  ,0,Negative,4,False,6,False,0,Negative,0.9697662,0.030233763,0.9697662,True
+imdb-0254,IMDb,The acting sucked.  ,0,Negative,4,False,6,False,0,Negative,0.9900023,0.009997757,0.9900023,True
+imdb-0255,IMDb,The concert sequences just sucked.  ,0,Negative,6,False,8,False,1,Positive,0.13447118,0.86552876,0.86552876,False
+imdb-0256,IMDb,That was nice.  ,1,Positive,4,False,6,False,1,Positive,0.0008875824,0.99911237,0.99911237,True
+imdb-0257,IMDb,That was funny.  ,1,Positive,4,False,6,False,0,Negative,0.6934887,0.30651116,0.6934887,False
+imdb-0258,IMDb,It was so funny.  ,1,Positive,5,False,7,False,1,Positive,0.0042887414,0.9957112,0.9957112,True
+imdb-0259,IMDb,"Overall, this movie was cheap trash.  ",0,Negative,8,False,10,False,0,Negative,0.9994055,0.0005945046,0.9994055,True
+imdb-0260,IMDb,"But this movie is not funny, considering the ridiculousness of it.  ",0,Negative,13,True,16,False,0,Negative,0.9989671,0.0010328597,0.9989671,True
+imdb-0261,IMDb,I came out of it feeling angry.  ,0,Negative,8,False,10,False,1,Positive,0.1420344,0.85796565,0.85796565,False
+imdb-0262,IMDb,"***SPOILERS*** Whatever else can (or can't) be said about it, SURFACE is superbly crafted.  ",1,Positive,24,True,30,False,1,Positive,8.716006e-05,0.9999128,0.9999128,True
+imdb-0263,IMDb,The cinematography is simply stunning (to say the least) and the fx are nothing if not state-of-the-art.  ,1,Positive,26,True,28,False,0,Negative,0.99990815,9.175707e-05,0.99990815,False
+imdb-0264,IMDb,"Conceptually, the show offers a little bit of everything- and for just about everybody (parents, kids, fantasy and/or fx fans).  ",1,Positive,29,False,32,False,1,Positive,0.01758464,0.9824153,0.9824153,True
+imdb-0265,IMDb,"And there wasn't a single sour note struck acting-wise, either; some surprisingly solid casting, here.  ",1,Positive,21,True,25,False,0,Negative,0.99994093,5.9047732e-05,0.99994093,False
+imdb-0266,IMDb,"All things considered, a job very well done.  ",1,Positive,10,False,12,False,1,Positive,0.0003204131,0.9996795,0.9996795,True
+imdb-0267,IMDb,Thanks good a movie like this was done and released.  ,1,Positive,11,False,13,False,1,Positive,0.0014449978,0.99855494,0.99855494,True
+imdb-0268,IMDb,"One of the best mexican movies ever!, and one of the less understood, even by mexican themselves, no matter how identified the should have felt with it.  ",1,Positive,32,True,34,False,1,Positive,0.29958823,0.7004116,0.7004116,True
+imdb-0269,IMDb,"It ranks highly as a great noir-crime-drama, incredible performances by Belmondo and Lino Ventura.  ",1,Positive,20,False,25,False,1,Positive,7.0506153e-06,0.9999929,0.9999929,True
+imdb-0270,IMDb,"The attention given to every character, and complex psychological portrayals, detailing loyalty, treachery, love, and hope, are tremendous.  ",1,Positive,25,False,30,False,1,Positive,0.00013522261,0.9998648,0.9998648,True
+imdb-0271,IMDb,"It is an excellent drama, an excellent thriller, and an excellent film.  ",1,Positive,15,False,17,False,1,Positive,5.3465417e-05,0.9999464,0.9999464,True
+imdb-0272,IMDb,Up there with the best of Melville.  ,1,Positive,8,False,10,False,1,Positive,0.0012331043,0.9987669,0.9987669,True
+imdb-0273,IMDb,Everything about this film is simply incredible.  ,1,Positive,8,False,10,False,1,Positive,0.03961167,0.9603883,0.9603883,True
+imdb-0274,IMDb,You truly take this journey through the eyes and soul of a child.  ,1,Positive,14,False,16,False,0,Negative,0.8809663,0.11903365,0.8809663,False
+imdb-0275,IMDb,BLACK WATER is a thriller that manages to completely transcend it's limitations (it's an indie flick) by continually subverting expectations to emerge as an intense experience.  ,1,Positive,29,False,38,False,0,Negative,0.9782365,0.021763448,0.9782365,False
+imdb-0276,IMDb,"The performances are real and gripping, the crocdodile is extremely well done, indeed if the Black Water website is to be believed that's because they used real crocs and the swamp location is fabulous.  ",1,Positive,37,False,47,False,0,Negative,0.8122897,0.1877103,0.8122897,False
+imdb-0277,IMDb,I thoroughly enjoyed it when Christopher Eccleston took control of the TARDIS and the continuation of the series.  ,1,Positive,19,False,24,False,1,Positive,0.15322272,0.8467773,0.8467773,True
+imdb-0278,IMDb,I'm not sure what he was trying to do with this film.  ,0,Negative,13,True,17,False,0,Negative,0.999679,0.00032100722,0.999679,True
+imdb-0279,IMDb,If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.  ,0,Negative,21,False,23,False,0,Negative,0.8102896,0.1897103,0.8102896,True
+imdb-0280,IMDb,There is a lot of beautiful places.  ,1,Positive,8,False,10,False,1,Positive,0.00022879073,0.9997711,0.9997711,True
+imdb-0281,IMDb,"It was forced, like everything in this movie.  ",0,Negative,10,False,12,False,0,Negative,0.9095078,0.090492204,0.9095078,True
+imdb-0282,IMDb,"Again, lame.  ",0,Negative,4,False,6,False,1,Positive,0.11268527,0.88731474,0.88731474,False
+imdb-0283,IMDb,Here's where the movie really pi**ed me off.  ,0,Negative,12,False,16,False,1,Positive,0.11984417,0.88015574,0.88015574,False
+imdb-0284,IMDb,And don't even get me started on the jerky camerawork.  ,0,Negative,11,True,17,False,0,Negative,0.9993101,0.00068999716,0.9993101,True
+imdb-0285,IMDb,When I saw it in the theater I thought I was going to be sick.  ,0,Negative,16,False,18,False,0,Negative,0.99858534,0.0014146827,0.99858534,True
+imdb-0286,IMDb,Summary: The witticisms weren't witty.  ,0,Negative,7,True,13,False,0,Negative,0.9941655,0.0058344817,0.9941655,True
+imdb-0287,IMDb,"The plot - well, I said I'd let that one go.  ",0,Negative,13,False,17,False,1,Positive,0.16702473,0.83297527,0.83297527,False
+imdb-0288,IMDb,The acting was bad.  ,0,Negative,5,False,7,False,0,Negative,0.9999991,8.145299e-07,0.9999991,True
+imdb-0289,IMDb,Really bad.  ,0,Negative,3,False,5,False,0,Negative,0.99999756,2.41324e-06,0.99999756,True
+imdb-0290,IMDb,"Even Billy Bob couldn't rise above the script, which was worse.  ",0,Negative,13,True,17,False,0,Negative,0.99386066,0.0061392467,0.99386066,True
+imdb-0291,IMDb,"Camerawork - again, bad.  ",0,Negative,6,False,9,False,0,Negative,0.99997276,2.715408e-05,0.99997276,True
+imdb-0292,IMDb,Rating: 1 out of 10.  ,0,Negative,7,False,9,False,1,Positive,0.088885434,0.9111146,0.9111146,False
+imdb-0293,IMDb,An AMAZING finale to possibly the BEST trilogy of all time!  ,1,Positive,12,False,14,False,1,Positive,0.000113516115,0.99988645,0.99988645,True
+imdb-0294,IMDb,Kieslowski never ceases to amaze me.  ,1,Positive,7,True,14,False,0,Negative,0.9992947,0.0007053609,0.9992947,False
+imdb-0295,IMDb,"He is one of my favourite directors, and one of the most talented directors in the history of cinema.  ",1,Positive,21,False,23,False,1,Positive,0.002504124,0.99749583,0.99749583,True
+imdb-0296,IMDb,"His use of the colours of the French flag in the three films was nothing short of incredible, every shot, every scene was like a work of art.  ",1,Positive,31,True,33,False,0,Negative,0.9390627,0.06093728,0.9390627,False
+imdb-0297,IMDb,Three of the most visually appealing movies i've ever seen.  ,1,Positive,11,False,15,False,0,Negative,0.9992741,0.000725892,0.9992741,False
+imdb-0298,IMDb,And his subtle connections between the three films are awesome.  ,1,Positive,11,False,13,False,1,Positive,0.00040897526,0.99959105,0.99959105,True
+imdb-0299,IMDb,"I have to mention this and it is a huge SPOILER, i loved the ending, how all the characters of the three films were the remaining survivors of the ferry disaster, with Valentine and the young judge together, and the old man watching it on her TV, solidifying his happiness over the suffering which he dealt with for those many years.  ",1,Positive,67,False,71,True,0,Negative,0.6208598,0.37914026,0.6208598,False
+imdb-0300,IMDb,"I couldn't think of a better way to end the film, but a smile on my face, great way to wrap up an amazing film and trilogy!  ",1,Positive,30,True,34,False,1,Positive,0.0028505775,0.9971493,0.9971493,True
+imdb-0301,IMDb,"I recommend this for EVERYONE who loves film, movies, anything...A Work of Art!  ",1,Positive,20,False,22,False,1,Positive,0.48093086,0.51906914,0.51906914,True
+imdb-0302,IMDb,10 out of 10 for both the movie and trilogy.  ,1,Positive,11,False,13,False,1,Positive,0.00049018615,0.99950975,0.99950975,True
+imdb-0303,IMDb,I literally vomited while watching this film.  ,0,Negative,8,False,11,False,0,Negative,0.9935398,0.006460125,0.9935398,True
+imdb-0304,IMDb,I think i was one of the people who found this another one of roth's pearls.  ,1,Positive,17,False,21,False,0,Negative,0.7491146,0.25088534,0.7491146,False
+imdb-0305,IMDb,"his performance, as awarded, was stunning.  ",1,Positive,9,False,11,False,1,Positive,0.03370944,0.9662906,0.9662906,True
+imdb-0306,IMDb,"the story which was told so eloquently by Francis ford Coppola 25 years earlier, really unfolds gradually and leaves room for the characters to develop.  ",1,Positive,27,False,36,False,0,Negative,0.5640963,0.43590373,0.5640963,False
+imdb-0307,IMDb,In a most wonderful location lies a story of contrast.  ,1,Positive,11,False,13,False,0,Negative,0.9831693,0.016830673,0.9831693,False
+imdb-0308,IMDb,All in all a beautiful directed film from Nicola's roeg wih a sublime cast.  ,1,Positive,15,False,21,False,1,Positive,0.00091690756,0.9990831,0.9990831,True
+imdb-0309,IMDb,I'm translating movies for a living and this is the first movie in my 5-year working experience that I found offensive to my intelligence.  ,0,Negative,27,False,31,False,0,Negative,0.7796127,0.22038725,0.7796127,True
+imdb-0310,IMDb,"But when someone strives for greatness and poetry, but delivers a muddled (and often ridiculous) story, a bunch of disparate scenes, pretentious dialogue... Then you get the worst kind of a movie that some other reviewer very accurately defined as ""pretentious crap"".  ",0,Negative,53,False,64,False,0,Negative,0.9999706,2.933374e-05,0.9999706,True
+imdb-0311,IMDb,"To those who find this movie intelligent or even masterful, I can only say - it's your intelligence and your imagination you obviously used to try and make some sense of this pitiful attempt (it's in our human nature to try and make sense of things) .  ",0,Negative,50,False,58,False,0,Negative,0.7860676,0.21393234,0.7860676,True
+imdb-0312,IMDb,"One more thing: I can tolerate political incorrectness very well, I'm all for artistic freedom and suspension of disbelief, but the Slavic female character was just too much.  ",0,Negative,32,False,37,False,0,Negative,0.57281256,0.42718753,0.57281256,True
+imdb-0313,IMDb,This is such a fun and funny movie.  ,1,Positive,9,False,11,False,1,Positive,0.0011483573,0.9988517,0.9988517,True
+imdb-0314,IMDb,Highly entertaining at all angles.  ,1,Positive,6,False,8,False,0,Negative,0.9874663,0.012533672,0.9874663,False
+imdb-0315,IMDb,"It features an outlandish array of memorable, psychotic but lovable nuts.  ",1,Positive,13,False,18,False,1,Positive,0.03369447,0.96630543,0.96630543,True
+imdb-0316,IMDb,"So for our enjoyment we get to see them run around, play games, and be dangerous.  ",1,Positive,19,False,21,False,0,Negative,0.9728583,0.027141728,0.9728583,False
+imdb-0317,IMDb,It even has its sweet moments.  ,1,Positive,7,False,9,False,1,Positive,0.00016315919,0.9998369,0.9998369,True
+imdb-0318,IMDb,The telephone repair man was really funny and his reactions to the nuts and bitchy boss were truly genuine.  ,1,Positive,20,False,23,False,1,Positive,0.16542834,0.8345716,0.8345716,True
+imdb-0319,IMDb,All the characters in this film are tremendously well played.  ,1,Positive,11,False,14,False,1,Positive,0.004469827,0.9955301,0.9955301,True
+imdb-0320,IMDb,And I really did find them funny.  ,1,Positive,8,False,10,False,1,Positive,0.015728088,0.98427194,0.98427194,True
+imdb-0321,IMDb,This is actually a very smart movie.  ,1,Positive,8,False,10,False,1,Positive,0.043906316,0.95609367,0.95609367,True
+imdb-0322,IMDb,There is a brilliant twist ending.  ,1,Positive,7,False,9,False,0,Negative,0.9765388,0.023461165,0.9765388,False
+imdb-0323,IMDb,""" I love it.  ",1,Positive,5,False,7,False,1,Positive,4.911073e-05,0.9999508,0.9999508,True
+imdb-0324,IMDb,"The ending is so, SO perfect... you'll shed a tear.  ",1,Positive,15,False,19,False,1,Positive,1.6942276e-05,0.999983,0.999983,True
+imdb-0325,IMDb,I am so thrilled after seeing a movie like this.  ,1,Positive,11,False,13,False,0,Negative,0.95508575,0.044914264,0.95508575,False
+imdb-0326,IMDb,I will never forget it now.  ,1,Positive,7,True,9,False,0,Negative,0.99985075,0.00014928693,0.99985075,False
+imdb-0327,IMDb,It is not just a cult... it is a cult CLASSIC.  ,1,Positive,15,True,17,False,0,Negative,0.9983875,0.0016125301,0.9983875,False
+imdb-0328,IMDb,Which has more depth and character than the man underneath it.  ,0,Negative,12,False,14,False,1,Positive,0.098113425,0.90188646,0.90188646,False
+imdb-0329,IMDb,The Malta settings are as dry and as barren as the dialogue.  ,0,Negative,13,False,15,False,0,Negative,0.9395444,0.060455553,0.9395444,True
+imdb-0330,IMDb,This movie is terrible.  ,0,Negative,5,False,7,False,0,Negative,0.9999915,8.407078e-06,0.9999915,True
+imdb-0331,IMDb,"The hockey scenes are terrible, defensemen playing like they're 5 years old, goalies diving at shots that are 10 feet wide of the net, etc.  ",0,Negative,29,False,35,False,0,Negative,0.99449295,0.005506975,0.99449295,True
+imdb-0332,IMDb,"For those that haven't seen it, don't waste your time!  ",0,Negative,12,True,18,False,0,Negative,0.99941134,0.0005886871,0.99941134,True
+imdb-0333,IMDb,To call this movie a drama is ridiculous!  ,0,Negative,9,False,11,False,1,Positive,0.22202134,0.77797866,0.77797866,False
+imdb-0334,IMDb,Started watching this but didn't believe in any of the characters.  ,0,Negative,12,True,16,False,0,Negative,0.9995166,0.0004833715,0.9995166,True
+imdb-0335,IMDb,In particular the relationship between the bakery assistant and the waitress just didn't work for me at all.  ,0,Negative,19,True,23,False,0,Negative,0.99550027,0.0044998713,0.99550027,True
+imdb-0336,IMDb,It was a very superficial movie and it gave me the feeling that I was watching play rather than a film.  ,0,Negative,22,False,24,False,0,Negative,0.9979719,0.0020281023,0.9979719,True
+imdb-0337,IMDb,The characters were very 'stagey' and the storyline was a lot like a stage farce.  ,0,Negative,18,False,22,False,0,Negative,0.8676489,0.1323511,0.8676489,True
+imdb-0338,IMDb,By the time the pyromaniac waylaid the assistant I was bored and didn't care what happened next and so I switched off.  ,0,Negative,23,True,31,False,0,Negative,0.9423936,0.057606388,0.9423936,True
+imdb-0339,IMDb,Glad I didn't pay to see it.  ,0,Negative,8,True,12,False,0,Negative,0.999903,9.6959586e-05,0.999903,True
+imdb-0340,IMDb,Didn't laugh or even smile once.  ,0,Negative,7,True,11,False,0,Negative,0.9900719,0.009928119,0.9900719,True
+imdb-0341,IMDb,But it wasn't anything at all just one big yawn...  ,0,Negative,13,True,18,False,0,Negative,0.99136394,0.008636014,0.99136394,True
+imdb-0342,IMDb,It is a really good show to watch.  ,1,Positive,9,False,11,False,1,Positive,0.0019541373,0.9980458,0.9980458,True
+imdb-0343,IMDb,It is very educational for children 1 to 8 years old.  ,1,Positive,12,False,14,False,1,Positive,0.065768465,0.93423146,0.93423146,True
+imdb-0344,IMDb,Barney is definitely super DE duper.  ,1,Positive,7,False,10,False,1,Positive,0.00024199439,0.999758,0.999758,True
+imdb-0345,IMDb,is pretty funny.  ,1,Positive,4,False,6,False,1,Positive,0.0015210314,0.998479,0.998479,True
+imdb-0346,IMDb,Babie Bop is very cute.  ,1,Positive,6,False,9,False,1,Positive,1.0019921e-05,0.9999899,0.9999899,True
+imdb-0347,IMDb,The kids are very cool too.  ,1,Positive,7,False,9,False,1,Positive,0.0013749952,0.9986251,0.9986251,True
+imdb-0348,IMDb,""" But ""Storm Trooper"" is not even bad enough to make it to the list of wonderfully terrible movies.  ",0,Negative,22,True,25,False,0,Negative,0.99999946,4.32256e-07,0.99999946,True
+imdb-0349,IMDb,It's just lame.  ,0,Negative,4,False,8,False,1,Positive,0.0018721751,0.9981279,0.9981279,False
+imdb-0350,IMDb,The guy who said he's had better dialogue with his potted plants has it right.  ,0,Negative,16,False,21,False,1,Positive,0.0006449422,0.99935496,0.99935496,False
+imdb-0351,IMDb,Everything about this movie is stupid.  ,0,Negative,7,False,9,False,0,Negative,0.98788303,0.012116909,0.98788303,True
+imdb-0352,IMDb,"Even if you love bad movies, do not watch this movie.  ",0,Negative,13,True,15,False,0,Negative,0.9999853,1.4657487e-05,0.9999853,True
+imdb-0353,IMDb,It is shameful.  ,0,Negative,4,False,7,False,1,Positive,0.25973675,0.74026334,0.74026334,False
+imdb-0354,IMDb,I would give this television series a 10 plus if i could.  ,1,Positive,13,False,15,False,1,Positive,0.2692561,0.7307439,0.7307439,True
+imdb-0355,IMDb,"The writers were ""smack on"" and I think the best actors and actresses were a bonus to the show.These characters were so real.  ",1,Positive,28,False,30,False,1,Positive,0.021111073,0.9788888,0.9788888,True
+imdb-0356,IMDb,I must say I have taped most of the episodes and i find myself watching them over and over again.  ,1,Positive,21,False,23,False,1,Positive,0.43603328,0.5639667,0.5639667,True
+imdb-0357,IMDb,Now you know why I gave it a 10+!  ,1,Positive,11,False,13,False,1,Positive,0.107906185,0.8920939,0.8920939,True
+imdb-0358,IMDb,"I don't know exactly what it is about this movie, but we latched on to this endearing movie and it has become a special part of our family's memories.  ",1,Positive,31,True,39,False,1,Positive,0.14893332,0.8510667,0.8510667,True
+imdb-0359,IMDb,I totally and absolutely recommend this movie to anyone who likes good wholesome family movies because that is exactly what this is.  ,1,Positive,23,False,26,False,1,Positive,8.13709e-05,0.9999185,0.9999185,True
+imdb-0360,IMDb,The things that the four kids get themselves into is absolutely hilarious to watch.  ,1,Positive,15,False,17,False,0,Negative,0.7391954,0.26080468,0.7391954,False
+imdb-0361,IMDb,This is one of the best movies out there that shows such strong sibling bond for each other.  ,1,Positive,19,False,21,False,1,Positive,0.0056312,0.9943689,0.9943689,True
+imdb-0362,IMDb,"Much more interesting, more action, more suspense, and less of the unneeded controversy.  ",1,Positive,17,False,21,False,0,Negative,0.97485304,0.025146952,0.97485304,False
+imdb-0363,IMDb,Everything from acting to cinematography was solid.  ,1,Positive,8,False,10,False,1,Positive,0.04364309,0.9563569,0.9563569,True
+imdb-0365,IMDb,Damian is so talented and versatile in so many ways of writing and portraying different Characters on screen.  ,1,Positive,19,False,21,False,1,Positive,0.01849626,0.9815037,0.9815037,True
+imdb-0366,IMDb,This movie has a cutting edge to it.  ,1,Positive,9,False,11,False,1,Positive,0.12194299,0.878057,0.878057,True
+imdb-0367,IMDb,"I am so pleased to know such a modern day genius is out there , letting is passion for Art drive him and taking us as an audience with him.  ",1,Positive,31,False,33,False,1,Positive,0.026739724,0.9732602,0.9732602,True
+imdb-0368,IMDb,"The new characters weren't all that memorable, and I found myself forgetting who was who.  ",0,Negative,17,True,21,False,0,Negative,0.7854895,0.21451059,0.7854895,True
+imdb-0369,IMDb,I felt as though her going to Ireland did absolutely nothing whatsoever.  ,0,Negative,13,True,15,False,0,Negative,0.9999277,7.225268e-05,0.9999277,True
+imdb-0370,IMDb,"It didn't make me scared, horrified, or make me sympathetic towards the characters; it was simply annoying.  ",0,Negative,21,True,25,False,0,Negative,0.9994876,0.0005123511,0.9994876,True
+imdb-0371,IMDb,The jerky camera movements were also annoying.  ,0,Negative,8,False,11,False,0,Negative,0.7111591,0.28884095,0.7111591,True
+imdb-0372,IMDb,The plot was the same as pretty much every other cheap horror.  ,0,Negative,13,False,15,False,0,Negative,0.99907535,0.00092469173,0.99907535,True
+imdb-0373,IMDb,"There was a few pathetic attempts to give the characters some depth, but it didn't really work into the rest of the plot.  ",0,Negative,25,True,29,False,0,Negative,0.99911356,0.00088635104,0.99911356,True
+imdb-0374,IMDb,"I guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.  ",0,Negative,24,False,26,False,0,Negative,0.99628514,0.0037148586,0.99628514,True
+imdb-0375,IMDb,"If you see it, you should probably just leave it on the shelf.  ",0,Negative,15,False,17,False,1,Positive,0.16443633,0.83556366,0.83556366,False
+imdb-0376,IMDb,"Elias Koteas,Jack Palance play good roles Angelina is hot and gets naked.Billy Drago appears in this and is cool as usual + a cameo by Sven ole Thorsen helps make this a very enjoyable movie with good acting and a decent budget.  ",1,Positive,47,False,54,False,1,Positive,0.001502322,0.9984977,0.9984977,True
+imdb-0377,IMDb,This was such an awesome movie that i bought it off of Ebay.  ,1,Positive,14,False,17,False,1,Positive,0.004621222,0.9953788,0.9953788,True
+imdb-0378,IMDb,"I really loved the story line and the poler bear was kinda cute.But if anyone has a question about Fort Steele, just ask away:)  ",1,Positive,29,False,32,False,1,Positive,0.0029662393,0.9970337,0.9970337,True
+imdb-0379,IMDb,This totally UNfunny movie is so over the top and pathetic and unrealistic that throughout the whole 90 minutes of utter torture I probably looked at my watch about 70000 times!  ,0,Negative,32,False,40,False,0,Negative,0.94655496,0.053445008,0.94655496,True
+imdb-0380,IMDb,Lucy Bell is so much higher than this crap and for her to sink this low is quite depressing.  ,0,Negative,20,False,23,False,0,Negative,0.99044204,0.009558001,0.99044204,True
+imdb-0381,IMDb,All this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.  ,0,Negative,22,False,25,False,0,Negative,0.9988934,0.0011065407,0.9988934,True
+imdb-0382,IMDb,"God, and I can never get that 90 minutes back!  ",0,Negative,12,True,14,False,0,Negative,0.9967476,0.0032523258,0.9967476,True
+imdb-0383,IMDb,"I think the most wonderful parts (literally, full of ""wonder"") are the excerpts from his works.  ",1,Positive,22,False,24,False,1,Positive,0.00040669148,0.9995932,0.9995932,True
+imdb-0384,IMDb,"The sets (especially designed to work with the camera) are amazing....stylized, beautiful and effective.  ",1,Positive,23,False,25,False,1,Positive,8.4753796e-05,0.9999152,0.9999152,True
+imdb-0385,IMDb,They could be used as exemplars for any set designer.  ,1,Positive,11,False,16,False,1,Positive,0.020567749,0.9794322,0.9794322,True
+imdb-0386,IMDb,The stories were powerful explorations of the nature of man and of art.  ,1,Positive,14,False,17,False,0,Negative,0.81009907,0.18990098,0.81009907,False
+imdb-0387,IMDb,"After watching this film, I wanted to learn more about the works of this artist.  ",1,Positive,17,False,19,False,1,Positive,0.007680876,0.992319,0.992319,True
+imdb-0388,IMDb,"I highly recommend this movie for anyone interested in art, poetry, theater, politics, or Japanese history.  ",1,Positive,21,False,23,False,1,Positive,0.0045274473,0.9954725,0.9954725,True
+imdb-0389,IMDb,"Here, in The Wind and the Lion, we see a wonderful rendering of America's own Imperial age.  ",1,Positive,20,False,24,False,1,Positive,0.103826515,0.8961735,0.8961735,True
+imdb-0390,IMDb,") What makes this story different are the terrific production values - faultless photography, composition and editing - the terrific casting - the underappreciated Brian Keith playing a bully Teddy - and vivid history.  ",1,Positive,36,False,43,False,1,Positive,0.48232454,0.5176754,0.5176754,True
+imdb-0391,IMDb,"Though The Wind and the Lion is told largely through the eyes of the son, every member of the family can identify with one of the characters, whether it be Sean Connery's noble brigand, Candace Bergen's feisty heroine, John Huston's wily John Hay or Steve Kanaly's spiffy, radiant, ruthless can-do lieutenant, Roosevelt's ""Big Stick"".  ",1,Positive,66,False,86,True,1,Positive,0.00014154166,0.9998584,0.9998584,True
+imdb-0392,IMDb,This is high adventure at its best.  ,1,Positive,8,False,10,False,1,Positive,0.0028083138,0.99719167,0.99719167,True
+imdb-0393,IMDb,"I think it was Robert Ryans best film, because he portrayed someone like my father, and he was a schizophrenic in real life,(my father) although he never murdered anyone but was affected more so during the second world war which made him worse.  ",1,Positive,50,True,58,False,1,Positive,0.37759873,0.6224013,0.6224013,True
+imdb-0394,IMDb,Having to humour him just to get by and get through the day was so apt.  ,1,Positive,17,False,19,False,1,Positive,0.45095262,0.5490474,0.5490474,True
+imdb-0395,IMDb,"(My mother and brother had to do this)When I saw Robert Ryan portraying this type of man, it was a very good imitation of this type of individual, and I was impressed.  ",1,Positive,38,False,40,False,1,Positive,0.040423978,0.9595761,0.9595761,True
+imdb-0396,IMDb,Almost all of the songs in Cover Girl are old-fashioned and not very tuneful.  ,0,Negative,17,True,20,False,0,Negative,0.999644,0.00035594468,0.999644,True
+imdb-0397,IMDb,The most annoying thing about 'Cover Girl' is the way in which Rita Hayworth is put up on a pedestal.  ,0,Negative,23,False,26,False,0,Negative,0.9996068,0.00039306653,0.9996068,True
+imdb-0398,IMDb,"Unfortunately, 'Cover Girl' is an example of how Hollywood used to exploit women for financial gain.  ",0,Negative,20,False,22,False,0,Negative,0.99962395,0.0003760194,0.99962395,True
+imdb-0399,IMDb,Non-linear narration thus many flashbacks and every part are articulated quite well.  ,1,Positive,15,False,17,False,1,Positive,0.00019112926,0.9998088,0.9998088,True
+imdb-0400,IMDb,The good cinematography also makes her and Monica Bellucci look very beautiful.  ,1,Positive,13,False,16,False,0,Negative,0.54342145,0.45657855,0.54342145,False
+imdb-0401,IMDb,A good commentary of today's love and undoubtedly a film worth seeing.  ,1,Positive,13,False,17,False,1,Positive,2.797074e-05,0.9999719,0.9999719,True
+imdb-0402,IMDb,"For people who are first timers in film making, I think they did an excellent job!!  ",1,Positive,19,False,22,False,1,Positive,0.0033694182,0.99663055,0.99663055,True
+imdb-0403,IMDb,"It was very popular when I was in the cinema, a good house and very good reactions and plenty of laughs.  ",1,Positive,23,False,25,False,1,Positive,1.4248699e-05,0.99998564,0.99998564,True
+imdb-0404,IMDb,It's a feel-good film and that's how I felt when I came out of the cinema!  ,1,Positive,19,False,25,False,1,Positive,0.004041001,0.99595904,0.99595904,True
+imdb-0405,IMDb,It has northern humour and positive about the community it represents.  ,1,Positive,12,False,14,False,1,Positive,0.021136388,0.97886366,0.97886366,True
+imdb-0406,IMDb,I rather enjoyed it.  ,1,Positive,5,False,7,False,0,Negative,0.94298774,0.05701221,0.94298774,False
+imdb-0407,IMDb,I liked it.  ,1,Positive,4,False,6,False,1,Positive,0.0107642785,0.98923564,0.98923564,True
+imdb-0408,IMDb,I couldn't take them seriously.  ,0,Negative,6,True,10,False,0,Negative,0.90367866,0.09632126,0.90367866,True
+imdb-0409,IMDb,It really created a unique feeling though.  ,1,Positive,8,False,10,False,1,Positive,0.04865456,0.9513454,0.9513454,True
+imdb-0410,IMDb,Vivian Schilling did an excellent job with the script.  ,1,Positive,10,False,14,False,1,Positive,1.7295879e-05,0.99998266,0.99998266,True
+imdb-0411,IMDb,A world better than 95% of the garbage in the theatres today.  ,1,Positive,14,False,16,False,1,Positive,0.072958216,0.9270417,0.9270417,True
+imdb-0412,IMDb,Her role was played well.  ,1,Positive,6,False,8,False,0,Negative,0.98698723,0.01301271,0.98698723,False
+imdb-0413,IMDb,Not too screamy not to masculine but just right.  ,1,Positive,10,True,13,False,0,Negative,0.9999706,2.936523e-05,0.9999706,False
+imdb-0414,IMDb,The camera really likes her in this movie.  ,1,Positive,9,False,11,False,0,Negative,0.90340054,0.09659944,0.90340054,False
+imdb-0415,IMDb,I would have casted her in that role after ready the script.  ,1,Positive,13,False,16,False,0,Negative,0.99923414,0.00076586066,0.99923414,False
+imdb-0416,IMDb,"As a European, the movie is a nice throwback to my time as a student in the 1980's and the experiences I had living abroad and interacting with other nationalities, although the circumstances were slightly different.  ",1,Positive,39,False,44,False,1,Positive,0.14106986,0.8589302,0.8589302,True
+imdb-0417,IMDb,I am a fan of his ... This movie sucked really bad.  ,0,Negative,15,False,17,False,0,Negative,0.9999948,5.1668776e-06,0.9999948,True
+imdb-0418,IMDb,Even worse than Ticker!  ,0,Negative,5,False,8,False,1,Positive,0.22896616,0.77103376,0.77103376,False
+imdb-0419,IMDb,& That movie was bad.  ,0,Negative,6,False,8,False,0,Negative,0.9999983,1.7206345e-06,0.9999983,True
+imdb-0420,IMDb,"Only like 3 or 4 buildings used, a couple of locations MAYBE, & poor hummh!  ",0,Negative,18,False,22,False,0,Negative,0.999986,1.39823605e-05,0.999986,True
+imdb-0421,IMDb,It just blew.  ,0,Negative,4,False,6,False,1,Positive,0.0024547542,0.9975452,0.9975452,False
+imdb-0422,IMDb,"This movie is excellent!Angel is beautiful and Scamp is adorable!His little yelps when hes scared,and the funniest parts are when:Scamp is caught under the curtain and when Angel and Scamp are singing 'Ive Never Had This Feeling Before'.I totally recommend this movie,its coming out on special edition on June 20.The cover has scamp on a garbage can and Angel underneath the lid.  ",1,Positive,79,True,91,True,1,Positive,0.00871393,0.9912861,0.9912861,True
+imdb-0423,IMDb,"I just cant explain this movie more than romantic,charming,hilarious,and adorable.The junkyard scenes are funny,all the junkyard dogs have something special.Too funny i laughed,kids will LOVE it.Buy it when it comes out,it has new features!  ",1,Positive,53,False,58,False,1,Positive,0.00016988847,0.99983025,0.99983025,True
+imdb-0424,IMDb,Now we were chosen to be tortured with this disgusting piece of blatant American propaganda.  ,0,Negative,16,False,20,False,0,Negative,0.9998162,0.00018380876,0.9998162,True
+imdb-0425,IMDb,This show is made for Americans - it is too stupid and full with hatred and clichés to be admitted elsewhere.  ,0,Negative,22,False,26,False,0,Negative,0.896618,0.10338206,0.896618,True
+imdb-0426,IMDb,"Almost everyone involved must be return to school, acting is utterly predictable and bad, script is pile of garbage all round.  ",0,Negative,24,False,26,False,0,Negative,0.999978,2.1985692e-05,0.999978,True
+imdb-0427,IMDb,"I wish I could enter negative values, admins?  ",0,Negative,10,False,13,False,0,Negative,0.93386763,0.0661324,0.93386763,True
+imdb-0428,IMDb,"The sets are so bad, they wouldn't look out of place on a Thunderbirds episode.  ",0,Negative,17,True,22,False,0,Negative,0.99997634,2.3596773e-05,0.99997634,True
+imdb-0429,IMDb,"The use of slow-motion needlessly repeats itself throughout the movie but is well backed up by bad acting (and bad is a kind word here), no continuity, scenes that are thrown in for no reason whatsoever, vehicles that looked like they were made from a Corn Flakes box and a directorial style that bordered on stupidity.  ",0,Negative,64,True,69,True,0,Negative,0.99999243,7.501666e-06,0.99999243,True
+imdb-0430,IMDb,"Oh yeah, and the storyline was pathetic too.  ",0,Negative,10,False,12,False,0,Negative,0.9553529,0.044647053,0.9553529,True
+imdb-0431,IMDb,I hate writing bad reviews about films - especially those in which I really like the star - but this film is so bad I don't believe for one second that anyone could have been proud of it.  ,0,Negative,39,True,43,False,0,Negative,0.9999948,5.0904996e-06,0.9999948,True
+imdb-0432,IMDb,I am not a filmmaker nor am I a director but I would hide my head in the sand if I'd spent whatever amount of money and time on this movie.  ,0,Negative,32,True,36,False,0,Negative,0.99554014,0.0044599227,0.99554014,True
+imdb-0433,IMDb,In short - this was a monumental waste of time and energy and I would not recommend anyone to EVER see this film.  ,0,Negative,24,True,26,False,0,Negative,0.9994335,0.0005665033,0.9994335,True
+imdb-0434,IMDb,It came free with a DVD player I bought but I still turned the thing off halfway through because I was embarrassed for Howell.  ,0,Negative,25,False,27,False,0,Negative,0.9995694,0.00043061393,0.9995694,True
+imdb-0435,IMDb,1/10 - and only because there is no setting for 0/10.  ,0,Negative,16,True,18,False,0,Negative,0.6657737,0.33422622,0.6657737,True
+imdb-0436,IMDb,"An interesting premise, and Billy Drago is always good as a dangerous nut-bag (side note: I'd love to see Drago, Stephen McHattie and Lance Hendrikson in a flick together; talk about raging cheekbones!).  ",1,Positive,43,False,53,False,1,Positive,0.013061703,0.9869383,0.9869383,True
+imdb-0437,IMDb,"The soundtrack wasn't terrible, either.  ",1,Positive,7,True,11,False,0,Negative,0.9999998,7.645245e-08,0.9999998,False
+imdb-0438,IMDb,"But the acting--even that of such professionals as Drago and Debbie Rochon--was terrible, the directing worse (perhaps contributory to the former), the dialog chimp-like, and the camera work, barely tolerable.  ",0,Negative,45,False,54,False,0,Negative,0.99991494,8.500763e-05,0.99991494,True
+imdb-0439,IMDb,"Still, it was the SETS that got a big ""10"" on my ""oy-vey"" scale.  ",1,Positive,22,False,26,False,0,Negative,0.96096027,0.039039623,0.96096027,False
+imdb-0440,IMDb,"Yes, I am simplifying things here for the sake of brevity, for this really is at the core of the problems with this film - it has too much going on without any real, fulfilling explanation.  ",0,Negative,40,False,46,False,0,Negative,0.99799323,0.0020068067,0.99799323,True
+imdb-0441,IMDb,Both do good jobs and are quite amusing.  ,1,Positive,9,False,11,False,1,Positive,0.00013737494,0.9998627,0.9998627,True
+imdb-0442,IMDb,"But the convoluted plot just didn't convince me, and much of the film was watched with a weird, questioning glance.  ",0,Negative,23,True,30,False,0,Negative,0.99733824,0.0026617313,0.99733824,True
+imdb-0443,IMDb,"I let my girlfriend talk me into seeing this - bad idea, we both hated it.  ",0,Negative,18,False,20,False,0,Negative,0.9999991,8.6601887e-07,0.9999991,True
+imdb-0444,IMDb,The last 15 minutes of movie are also not bad as well.  ,1,Positive,13,True,15,False,0,Negative,0.9999997,2.627152e-07,0.9999997,False
+imdb-0445,IMDb,"Bela Lugosi was totally extraneous, intoning odd lines.  ",0,Negative,10,False,17,False,0,Negative,0.9961121,0.0038878135,0.9961121,True
+imdb-0446,IMDb,"The acting was decidely wooden, though no worse than a period Universal B movie.  ",0,Negative,16,True,19,False,0,Negative,0.99532896,0.0046711606,0.99532896,True
+imdb-0447,IMDb,"I like Armand Assante & my cable company's summary sounded interesting, so I watched it, twice already, and probably will again.  ",1,Positive,25,False,30,False,1,Positive,0.0028225537,0.9971775,0.9971775,True
+imdb-0448,IMDb,I believe the screenwriter did a good job of tying up the loose ends.  ,1,Positive,15,False,17,False,1,Positive,0.009679916,0.9903201,0.9903201,True
+imdb-0449,IMDb,My 8/10 score is mostly for the plot.  ,1,Positive,11,False,13,False,1,Positive,0.00066892605,0.99933106,0.99933106,True
+imdb-0450,IMDb,"I won't say any more - I don't like spoilers, so I don't want to be one, but I believe this film is worth your time.  ",1,Positive,29,True,38,False,0,Negative,0.84118843,0.15881158,0.84118843,False
+imdb-0451,IMDb,"Wow, what a bad film.  ",0,Negative,7,False,9,False,0,Negative,0.99999505,4.8364686e-06,0.99999505,True
+imdb-0452,IMDb,"Not frightening in the least, and barely comprehensible.  ",0,Negative,10,True,15,False,0,Negative,0.99883515,0.001164824,0.99883515,True
+imdb-0453,IMDb,"The plot doesn't hang together at all, and the acting is absolutely appalling.  ",0,Negative,15,True,21,False,0,Negative,0.99513316,0.004866856,0.99513316,True
+imdb-0454,IMDb,Not even good for camp value!  ,0,Negative,7,True,9,False,1,Positive,0.31254718,0.6874528,0.6874528,False
+imdb-0455,IMDb,"I wasn't expecting Oscar material, but this?  ",0,Negative,9,True,13,False,0,Negative,0.9998765,0.00012352174,0.9998765,True
+imdb-0456,IMDb,You'd have to have the IQ of particularly stupid mollusk not to see that one coming.  ,0,Negative,17,True,21,False,0,Negative,0.9997971,0.00020293434,0.9997971,True
+imdb-0457,IMDb,This film (and I use that word loosely) is an insult to the movie-going public.  ,0,Negative,20,False,22,False,0,Negative,0.54458857,0.45541134,0.54458857,True
+imdb-0458,IMDb,If only someone involved with it knew how to string together narrative!  ,0,Negative,13,False,15,False,0,Negative,0.9207286,0.07927146,0.9207286,True
+imdb-0459,IMDb,"This gets a 1 out of 10, simply because there's nothing lower.  ",0,Negative,14,True,18,False,0,Negative,0.96558714,0.034412835,0.96558714,True
+imdb-0460,IMDb,"This is one I did not have, but I watched it recently on Fox Movie Channel, and was very disappointed.  ",0,Negative,23,True,25,False,0,Negative,0.91654885,0.083451174,0.91654885,True
+imdb-0461,IMDb,"I know he was a contract player with little control over his scripts, but the acting was as bad as the script.  ",0,Negative,24,False,26,False,0,Negative,0.9999897,1.0285315e-05,0.9999897,True
+imdb-0462,IMDb,"Victor McLaglen was even bad, and Brian DonLevy was almost unrecognizable.  ",0,Negative,13,False,24,False,0,Negative,0.99998564,1.4334087e-05,0.99998564,True
+imdb-0463,IMDb,"Considering the relations off screen between Taylor and Stanwyck, it was surprising how little chemistry there was on screen between the two of them.  ",0,Negative,26,False,30,False,0,Negative,0.9989305,0.0010694483,0.9989305,True
+imdb-0464,IMDb,But the premise of the film was so ridiculous: that the President of the U.S.  ,0,Negative,19,False,21,False,1,Positive,0.19577488,0.8042251,0.8042251,False
+imdb-0465,IMDb,The death row scenes were entirely unmoving.  ,0,Negative,8,False,12,False,0,Negative,0.8970582,0.102941744,0.8970582,True
+imdb-0466,IMDb,The only thing worse than Taylor's acting was Stanwyck's singing.  ,0,Negative,11,False,19,False,0,Negative,0.9443139,0.055686112,0.9443139,True
+imdb-0467,IMDb,"Whatever the producer was going for, he missed entirely.  ",0,Negative,11,False,13,False,0,Negative,0.97610575,0.023894245,0.97610575,True
+imdb-0468,IMDb,I was deeply impressed with the character he played.  ,1,Positive,10,False,12,False,0,Negative,0.5677728,0.43222713,0.5677728,False
+imdb-0469,IMDb,I knew when I saw the film that more great things were to come from this gifted actor.  ,1,Positive,19,False,21,False,1,Positive,0.00025501102,0.9997449,0.9997449,True
+imdb-0470,IMDb,"A cheap and cheerless heist movie with poor characterisation, lots of underbite style stoic emoting (think Chow Yun Fat in A Better Tomorrow) and some cheesy clichés thrown into an abandoned factory ready for a few poorly executed flying judo rolls a la John Woo.  ",0,Negative,49,False,62,False,0,Negative,0.99993294,6.6950546e-05,0.99993294,True
+imdb-0471,IMDb,Even the squibs look awful.  ,0,Negative,6,False,10,False,0,Negative,0.9996795,0.00032046504,0.9996795,True
+imdb-0472,IMDb,At no point in the proceedings does it look remotely like America.  ,0,Negative,13,True,15,False,0,Negative,0.9995216,0.00047838938,0.9995216,True
+imdb-0473,IMDb,"The plot, such as it is, is so derivative and predictable that the ending is like a mercy killing.  ",0,Negative,22,False,24,False,1,Positive,0.011874917,0.98812515,0.98812515,False
+imdb-0474,IMDb,The awful dialogue and hopeless overacting by everyone who gets shot top off a real waste of space and time.  ,0,Negative,21,False,25,False,0,Negative,0.99566054,0.0043394268,0.99566054,True
+imdb-0475,IMDb,"I was very uneasy with how bad this movie was, but not scared at all.  ",0,Negative,17,True,19,False,0,Negative,0.9999935,6.42428e-06,0.9999935,True
+imdb-0476,IMDb,The dialogue is composed of things that make little sense.  ,0,Negative,11,False,13,False,0,Negative,0.99305457,0.006945469,0.99305457,True
+imdb-0477,IMDb,"About 30 minutes of footage is wasted to show mediocre elderly actors awkwardly babbling overwrought pseudo-Satanic gibberish corny enough to make a teen Goth blush, almost always in Olde English, and sometimes in Latin that may or may not be made up words.  ",0,Negative,48,True,61,False,0,Negative,0.9990733,0.00092670845,0.9990733,True
+imdb-0478,IMDb,The directing is sloppy at best.  ,0,Negative,7,False,9,False,0,Negative,0.6064335,0.39356637,0.6064335,True
+imdb-0479,IMDb,"Hackneyed writing, certainly, but made even worse by the bad directing.  ",0,Negative,14,False,17,False,0,Negative,0.9999984,1.5987608e-06,0.9999984,True
+imdb-0480,IMDb,"Of course, the acting is blah.  ",0,Negative,8,False,10,False,0,Negative,0.8627819,0.13721818,0.8627819,True
+imdb-0481,IMDb,The acting by the whole cast could be put on a scale and balanced perfectly between overacting and underacting.  ,0,Negative,20,False,26,False,1,Positive,0.2713808,0.7286193,0.7286193,False
+imdb-0482,IMDb,"And, FINALLY, after all that, we get to an ending that would've been great had it been handled by competent people and not Jerry Falwell.  ",0,Negative,29,True,35,False,1,Positive,5.346965e-05,0.9999464,0.9999464,False
+imdb-0483,IMDb,"I loved this movie it was a great portrayal of a family who had it's share of ups and down, but in the end they knew that special love they had for each other.  ",1,Positive,36,False,40,False,1,Positive,1.1587943e-05,0.9999884,0.9999884,True
+imdb-0484,IMDb,"I have seen many movies starring Jaclyn Smith, but my god this was one of her best, though it came out 12 years ago.  ",1,Positive,27,False,31,False,0,Negative,0.7897169,0.2102831,0.7897169,False
+imdb-0485,IMDb,"This movie contained an all-star cast, and what I loved the most was that it opened my eyes to see other actors who I haven't seen before.  ",1,Positive,31,True,35,False,0,Negative,0.7173214,0.28267857,0.7173214,False
+imdb-0486,IMDb,"This movie was kind of long in length, but I enjoyed every minute of it.  ",1,Positive,17,False,19,False,1,Positive,0.23862036,0.7613796,0.7613796,True
+imdb-0487,IMDb,Overall I rate this movie a 10 out of a 1-10 scale.  ,1,Positive,15,False,17,False,1,Positive,0.008812149,0.99118775,0.99118775,True
+imdb-0488,IMDb,"Lifetime does not air it enough, so if anyone knows what store sells it let me know because this is a must-have.  ",1,Positive,26,True,28,False,0,Negative,0.9963399,0.0036600758,0.9963399,False
+imdb-0489,IMDb,"I particularly remember my senses being assaulted by strident cords of music that would blare out with very little warning, and even less meaning.  ",0,Negative,26,False,31,False,1,Positive,0.10984092,0.890159,0.890159,False
+imdb-0490,IMDb,It is just the sort of pap that is screened in the afternoon to punish the unemployed for not having jobs.  ,0,Negative,22,True,25,False,0,Negative,0.9946834,0.0053165634,0.9946834,True
+imdb-0491,IMDb,"Totally different, with loads of understatement and black comedy, this is a film few get to see, but those who do will remember it.  ",1,Positive,28,False,33,False,0,Negative,0.56888,0.43111998,0.56888,False
+imdb-0492,IMDb,"This movie creates its own universe, and is fascinating in every way.  ",1,Positive,14,False,16,False,1,Positive,0.22024144,0.77975845,0.77975845,True
+imdb-0493,IMDb,But this movie really got to me.  ,1,Positive,8,False,10,False,0,Negative,0.98930556,0.010694424,0.98930556,False
+imdb-0494,IMDb,See it.  ,1,Positive,3,False,5,False,0,Negative,0.93918073,0.060819224,0.93918073,False
+imdb-0495,IMDb,"I really hope the team behind this movie makes more movies, and that they will continue to do so in their own, some kinda weird style.  ",1,Positive,29,False,31,False,0,Negative,0.99535125,0.0046486715,0.99535125,False
+imdb-0496,IMDb,"And I forgot: The Casting here i superb, with Trond Fausa Aurvåg being perfect in the role as the Bothersome Man, who doesn't understand where he is, what he is doing and why.  ",1,Positive,38,True,47,False,0,Negative,0.9774626,0.02253729,0.9774626,False
+imdb-0497,IMDb,This movie is a good and humorous comment on life in 2006.  ,1,Positive,13,False,15,False,1,Positive,0.0004399224,0.9995601,0.9995601,True
+imdb-0498,IMDb,"I found this move beautiful, enjoyable, and uplifting.  ",1,Positive,11,False,14,False,1,Positive,0.00027301794,0.9997269,0.9997269,True
+imdb-0499,IMDb,"Initially the local sites in the film, which was filmed here in Buffalo, intrigued me.  ",1,Positive,18,False,20,False,0,Negative,0.85676086,0.14323905,0.85676086,False
+imdb-0500,IMDb,Later I found myself lost in the power of the film.  ,1,Positive,12,False,14,False,0,Negative,0.9968448,0.0031551353,0.9968448,False
+imdb-0501,IMDb,The entire audience applauded at the conclusion of the film.  ,1,Positive,11,False,15,False,1,Positive,0.3290396,0.67096037,0.67096037,True
+imdb-0502,IMDb,"I left the theater with a lilt in my step, joy in my heart and hope for the human race.  ",1,Positive,22,False,25,False,0,Negative,0.87893933,0.12106056,0.87893933,False
+imdb-0503,IMDb,Duris has a wholesome appearance and gives a fine performance.  ,1,Positive,11,False,15,False,1,Positive,0.033560164,0.9664399,0.9664399,True
+imdb-0504,IMDb,The rest of the cast also play well.  ,1,Positive,9,False,11,False,0,Negative,0.954351,0.04564896,0.954351,False
+imdb-0505,IMDb,Cinematography noteworthy including fine views of Barcelona and its famed Gaudi towers.  ,1,Positive,13,False,16,False,1,Positive,0.006343074,0.993657,0.993657,True
+imdb-0506,IMDb,About ten minutes into this film I started having second thoughts.  ,0,Negative,12,False,14,False,0,Negative,0.999877,0.00012308493,0.999877,True
+imdb-0507,IMDb,About half way through this film I started to dislike it.  ,0,Negative,12,False,14,False,0,Negative,0.99414027,0.005859817,0.99414027,True
+imdb-0508,IMDb,"By the time the film ended, I not only disliked it, I despised it.  ",0,Negative,17,True,19,False,0,Negative,0.9968984,0.0031014343,0.9968984,True
+imdb-0509,IMDb,What this film lacks is a convincing script.  ,0,Negative,9,False,11,False,0,Negative,0.84590703,0.15409301,0.84590703,True
+imdb-0510,IMDb,The script looks as if only a rough draft was written and shooting began before a finished script was completed.  ,0,Negative,21,False,23,False,0,Negative,0.9988598,0.0011402686,0.9988598,True
+imdb-0511,IMDb,"Things happen, characters personalities change, plot twists occur for no real reason other than that script calls for it.  ",0,Negative,22,True,24,False,0,Negative,0.999587,0.00041297483,0.999587,True
+imdb-0512,IMDb,The cast is good.  ,1,Positive,5,False,7,False,1,Positive,0.00021708923,0.99978304,0.99978304,True
+imdb-0513,IMDb,"For that, it's worth checking out.  ",1,Positive,8,False,12,False,1,Positive,0.006664362,0.9933356,0.9933356,True
+imdb-0514,IMDb,This is probably the most irritating show I have ever seen in my entire life.  ,0,Negative,16,False,18,False,0,Negative,0.92952996,0.07047008,0.92952996,True
+imdb-0515,IMDb,It is indescribably the most annoying and idiotic show I have ever seen.  ,0,Negative,14,False,21,False,0,Negative,0.96588045,0.034119494,0.96588045,True
+imdb-0516,IMDb,Everything about it is just bad.  ,0,Negative,7,False,9,False,0,Negative,0.99969697,0.00030291936,0.99969697,True
+imdb-0517,IMDb,"I could not understand, what kind of idiot would produce this mess in the first place not to mention several season.  ",0,Negative,23,True,25,False,0,Negative,0.99998766,1.2227876e-05,0.99998766,True
+imdb-0518,IMDb,"The script is bad, very bad  it contains both cheesiness and unethical joke that you normally see in rated R or NC-17 movie.  ",0,Negative,28,False,33,False,0,Negative,0.9999929,6.9944263e-06,0.9999929,True
+imdb-0519,IMDb,"The casting is also horrible, cause all you see is a really really BAD Actors, period.  ",0,Negative,19,False,21,False,0,Negative,0.9999885,1.1461441e-05,0.9999885,True
+imdb-0520,IMDb,Final Word: This Show is a real torture!!  ,0,Negative,11,False,13,False,0,Negative,0.97089547,0.029104497,0.97089547,True
+imdb-0521,IMDb,It is zillion times away from reality.  ,0,Negative,8,False,12,False,0,Negative,0.9881831,0.011816935,0.9881831,True
+imdb-0522,IMDb,Watching washing machine twirling around wouldn't hurt your eyes as much as this show.  ,0,Negative,15,True,21,False,0,Negative,0.999299,0.0007010648,0.999299,True
+imdb-0523,IMDb,Rating: 0/10 (Grade: Z) Note: The Show Is So Bad That Even Mother Of The Cast Pull Her Daughter Out Of The Show.  ,0,Negative,31,False,33,False,0,Negative,0.99987483,0.00012531053,0.99987483,True
+imdb-0524,IMDb,20th Century Fox's ROAD HOUSE 1948) is not only quite a silly noir but is an implausible unmitigated bore of a movie.  ,0,Negative,24,True,33,False,0,Negative,0.9957973,0.0042027007,0.9957973,True
+imdb-0525,IMDb,"Full of unconvincing cardboard characters it is blandly written by Edward Chodorov, who also produced, and is surprisingly directed by Jean Negulesco from whom one would expect a great deal more.  ",0,Negative,34,False,45,False,1,Positive,6.085232e-05,0.99993914,0.99993914,False
+imdb-0526,IMDb,From here on the Widmark character turns unintentionally comical!  ,0,Negative,10,False,18,False,1,Positive,0.011195573,0.98880434,0.98880434,False
+imdb-0527,IMDb,His losing his marbles so early in the proceedings is totally implausible and unconvincing.  ,0,Negative,15,False,23,False,1,Positive,0.03723376,0.96276623,0.96276623,False
+imdb-0528,IMDb,And if that isn't enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.  ,0,Negative,30,True,35,False,0,Negative,0.9943,0.0056999368,0.9943,True
+imdb-0529,IMDb,Whatever prompted such a documentary is beyond me!  ,0,Negative,9,False,11,False,1,Positive,0.013752341,0.9862476,0.9862476,False
+imdb-0530,IMDb,(very serious spoilers) this movie was a huge disappointment.  ,0,Negative,12,False,15,False,0,Negative,0.7902298,0.2097702,0.7902298,True
+imdb-0531,IMDb,there are so many problems i dont know where to start.  ,0,Negative,12,False,15,False,0,Negative,0.9953292,0.0046707364,0.9953292,True
+imdb-0532,IMDb,the cast was great.  ,1,Positive,5,False,7,False,1,Positive,2.300434e-06,0.9999977,0.9999977,True
+imdb-0533,IMDb,"steve martin delivers a really funny performance of a middle-aged, upper class, uptight white guy.  ",1,Positive,20,False,23,False,1,Positive,0.2308193,0.7691807,0.7691807,True
+imdb-0534,IMDb,add betty white and jean smart and you have a great cast - everyone played their parts really well.  ,1,Positive,20,False,22,False,1,Positive,2.14932e-06,0.9999978,0.9999978,True
+imdb-0535,IMDb,but the movie makes a lot of serious mistakes.  ,0,Negative,10,False,12,False,1,Positive,0.40360883,0.5963912,0.5963912,False
+imdb-0536,IMDb,"first of all, there are enough racial stereotypes and racial jokes to offend everyone.  ",0,Negative,16,False,19,False,0,Negative,0.71588254,0.2841174,0.71588254,True
+imdb-0537,IMDb,the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.  ,0,Negative,25,False,31,False,0,Negative,0.99568164,0.004318385,0.99568164,True
+imdb-0538,IMDb,"putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.  ",0,Negative,21,False,27,False,0,Negative,0.99962705,0.00037293584,0.99962705,True
+imdb-0539,IMDb,there is no real plot.  ,0,Negative,6,True,8,False,0,Negative,0.9974304,0.0025696151,0.9974304,True
+imdb-0540,IMDb,i wouldnt see this movie again for free.  ,0,Negative,9,False,12,False,1,Positive,0.11791491,0.88208514,0.88208514,False
+imdb-0541,IMDb,STEAMBOAT WILLIE is an amazingly important film to our cinema history.  ,1,Positive,12,False,14,False,0,Negative,0.8714629,0.12853707,0.8714629,False
+imdb-0542,IMDb,This second appearance of Mickey Mouse (following the silent PLANE CRAZY earlier that year) is probably his most famous film--mostly because it was so ground-breaking.  ,1,Positive,33,False,35,False,0,Negative,0.98226094,0.01773905,0.98226094,False
+imdb-0543,IMDb,"While you don't yet hear Mickey speak, there are tons of sound effects and music throughout the film--something we take for granted now but which was a huge crowd pleaser in 1928.  ",1,Positive,37,True,42,False,0,Negative,0.9746179,0.025381988,0.9746179,False
+imdb-0544,IMDb,"However, after seeing the short again after about 25 years, I was amazed at how timeless the film actually is.  ",1,Positive,23,False,25,False,0,Negative,0.9775609,0.022439146,0.9775609,False
+imdb-0545,IMDb,"It's just adorable seeing Mickey playing ""Turkey in the Straw"" in a highly imaginative (if occasionally cruel) way.  ",1,Positive,23,False,27,False,1,Positive,0.06534603,0.93465394,0.93465394,True
+imdb-0546,IMDb,Clever and a real crowd-pleaser--this film still ranks among Mickey's best films even after 80 wonderful years.  ,1,Positive,23,False,28,False,1,Positive,0.007437635,0.9925623,0.9925623,True
+imdb-0547,IMDb,"The bipolarity of the ruthless thug (one minute a ruthless killer, the next minute a Luv's diaper commercial) is completely unconvincing.  ",0,Negative,25,False,35,False,0,Negative,0.99155486,0.008445116,0.99155486,True
+imdb-0548,IMDb,"I'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.  ",0,Negative,27,False,32,False,1,Positive,0.058778066,0.9412218,0.9412218,False
+imdb-0549,IMDb,The original Body and Soul (1947) is a masterpiece.  ,1,Positive,12,False,14,False,1,Positive,0.012127387,0.98787254,0.98787254,True
+imdb-0550,IMDb,"John Garfield, Ann revere, Lilli Plmer, William Conrad, Canada Lee...and filmed by one of the greatest cinematographers to ever grace the screen..James Wong Howe.  ",1,Positive,36,False,42,False,0,Negative,0.9932015,0.0067984196,0.9932015,False
+imdb-0551,IMDb,I don't think there are any redeeming qualities in this remake.  ,0,Negative,12,True,18,False,0,Negative,0.99375594,0.0062440163,0.99375594,True
+imdb-0552,IMDb,This may be the only bad film he ever made.  ,0,Negative,11,False,13,False,0,Negative,0.9999941,5.879735e-06,0.9999941,True
+imdb-0553,IMDb,So bad...well...it's just bad.  ,0,Negative,13,False,17,False,0,Negative,0.9999898,1.01213e-05,0.9999898,True
+imdb-0554,IMDb,"This movie is a solid example of a bad plot and a very, very bad idea all the way.  ",0,Negative,21,False,23,False,0,Negative,0.9999973,2.641714e-06,0.9999973,True
+imdb-0555,IMDb,It's a shame to see good actors like Thomerson and James make a living in a mess like this.  ,0,Negative,20,False,25,False,1,Positive,0.010292449,0.9897076,0.9897076,False
+imdb-0556,IMDb,I thought it was bad.  ,0,Negative,6,False,8,False,0,Negative,0.99999374,6.206056e-06,0.99999374,True
+imdb-0557,IMDb,"Both films are terrible, but to the credit of the 1986 version, it was watchable.  ",0,Negative,18,False,21,False,0,Negative,0.999976,2.3999191e-05,0.999976,True
+imdb-0558,IMDb,"Let's start with all the problemsthe acting, especially from the lead professor, was very, very bad.  ",0,Negative,22,False,25,False,0,Negative,0.99994785,5.2073436e-05,0.99994785,True
+imdb-0559,IMDb,The script is a big flawed mess.  ,0,Negative,8,False,10,False,0,Negative,0.5485582,0.4514419,0.5485582,True
+imdb-0560,IMDb,The best example of how dumb the writing is when it's established that you can turn the zombie-students back into humans by removing a necklace containing a piece of the meteorite.  ,0,Negative,34,False,39,False,0,Negative,0.81467074,0.18532918,0.81467074,True
+imdb-0561,IMDb,"Director Paul Matthews, who also wrote/directed the weak 1995 monster movie ""Grim"", clearly doesn't know how to pace his films.  ",0,Negative,27,True,31,False,0,Negative,0.99931055,0.00068949,0.99931055,True
+imdb-0562,IMDb,The movie is terribly boring in places.  ,0,Negative,8,False,10,False,1,Positive,0.045090348,0.9549096,0.9549096,False
+imdb-0563,IMDb,The lighting is awful.  ,0,Negative,5,False,7,False,0,Negative,0.8794756,0.12052443,0.8794756,True
+imdb-0564,IMDb,The film looks cheap and bland.  ,0,Negative,7,False,9,False,0,Negative,0.9999843,1.5627786e-05,0.9999843,True
+imdb-0565,IMDb,One of the most disappointing aspects is the lack of notable gore.  ,0,Negative,13,False,15,False,0,Negative,0.99990314,9.6800955e-05,0.99990314,True
+imdb-0566,IMDb,"This convention never worked well in the past, and certainly doesn't work here.  ",0,Negative,15,True,19,False,0,Negative,0.9976201,0.0023798493,0.9976201,True
+imdb-0567,IMDb,The visual effects were AWFUL.  ,0,Negative,6,False,8,False,0,Negative,0.9977452,0.002254703,0.9977452,True
+imdb-0568,IMDb,The CG opening sequence in space looked like it could have been created on Microsoft Slideshow for God's sake!  ,0,Negative,20,False,26,False,1,Positive,0.14226304,0.85773695,0.85773695,False
+imdb-0569,IMDb,"The ""explosion"" of the Gas tanks at the end was just as awful.  ",0,Negative,16,False,18,False,0,Negative,0.9359205,0.064079516,0.9359205,True
+imdb-0570,IMDb,"Okay, I like to consider myself a fair critic, so I'll give credit where credit's due--the creature effects were actually pretty cool.  ",1,Positive,28,False,34,False,0,Negative,0.7044163,0.29558367,0.7044163,False
+imdb-0571,IMDb,"Gotta love those close-ups of slimy, drooling teeth!  ",1,Positive,12,False,17,False,1,Positive,0.0001379833,0.99986196,0.99986196,True
+imdb-0572,IMDb,"To sum the film up, ""Breeders"" is a terrible, cheaply made horror movie that should be avoided like the Ebola virus.  ",0,Negative,26,False,30,False,0,Negative,0.9999806,1.9286152e-05,0.9999806,True
+imdb-0573,IMDb,Not recommended.  ,0,Negative,3,True,5,False,0,Negative,0.999436,0.00056405214,0.999436,True
+imdb-0574,IMDb,"He is almost unbearable to watch on screen, he has little to no charisma, and terrible comedic timing.  ",0,Negative,21,True,25,False,0,Negative,0.99789506,0.002105025,0.99789506,True
+imdb-0575,IMDb,"Aside from it's terrible lead, this film has loads of other debits.  ",0,Negative,14,False,20,False,0,Negative,0.9989265,0.0010735057,0.9989265,True
+imdb-0576,IMDb,"I understand that it's supposed to be a cheap popcorn comedy, but that doesn't mean that it has to completely insult our intelligence, and have writing so incredibly hackneyed that it borders on offensive.  ",0,Negative,37,True,44,False,0,Negative,0.65360165,0.3463983,0.65360165,True
+imdb-0577,IMDb,"Lewis Black's considerable talent is wasted here too, as he is at his most incendiary when he is unrestrained, which the PG-13 rating certainly won't allow.  ",0,Negative,31,True,40,False,0,Negative,0.863248,0.13675189,0.863248,True
+imdb-0578,IMDb,The film's sole bright spot was Jonah Hill (who will look almost unrecognizable to fans of the recent Superbad due to the amount of weight he lost in the interim).  ,1,Positive,33,False,43,False,1,Positive,0.0695536,0.93044645,0.93044645,True
+imdb-0579,IMDb,"With the originality and freshness of the first movie now spent, this remake had little else to offer.  ",0,Negative,20,False,24,False,0,Negative,0.99123234,0.008767614,0.99123234,True
+imdb-0580,IMDb,The budget was evidently very limited.  ,0,Negative,7,False,9,False,0,Negative,0.9244522,0.07554776,0.9244522,True
+imdb-0581,IMDb,"This was reflected not only in the cast, but also in the below-par script, which borrowed much from the earlier classic.  ",0,Negative,26,True,28,False,0,Negative,0.9993812,0.00061875436,0.9993812,True
+imdb-0582,IMDb,"However, here there was no decent acting, action or location work to balance things up.  ",0,Negative,18,True,20,False,0,Negative,0.99978185,0.00021821003,0.99978185,True
+imdb-0583,IMDb,Filmiing was less expansive.  ,0,Negative,5,False,9,False,0,Negative,0.9852201,0.0147799,0.9852201,True
+imdb-0584,IMDb,It failed to convey the broad sweep of landscapes that were a great part of the original.  ,0,Negative,18,False,20,False,1,Positive,0.0001162144,0.9998837,0.9998837,False
+imdb-0585,IMDb,Generally; it just lacked imagination.  ,0,Negative,7,False,9,False,0,Negative,0.99596643,0.004033506,0.99596643,True
+imdb-0587,IMDb,Is it possible for a movie to get any worse than this?  ,0,Negative,13,False,15,False,0,Negative,0.91298825,0.08701181,0.91298825,True
+imdb-0588,IMDb,There is no plot here to keep you going in the first place.  ,0,Negative,14,True,16,False,0,Negative,0.9986085,0.0013914581,0.9986085,True
+imdb-0589,IMDb,"Even when the women finally show up, there is no sign of improvement; the most expected things happen and by the time the film is over, you might be far asleep.  ",0,Negative,35,True,37,False,0,Negative,0.9861599,0.013840174,0.9861599,True
+imdb-0590,IMDb,"Beware: this is not a trashy cult movie, this is trash -period!  ",0,Negative,16,True,20,False,0,Negative,0.9995675,0.0004325381,0.9995675,True
+imdb-0591,IMDb,I can't believe there's even a sequel to this!  ,0,Negative,10,True,16,False,0,Negative,0.9926546,0.0073454794,0.9926546,True
+imdb-0592,IMDb,Which is precisely why I am giving it such a bad review!  ,0,Negative,13,False,15,False,0,Negative,0.9999537,4.6243313e-05,0.9999537,True
+imdb-0593,IMDb,"Being a 90's child, I truly enjoyed this show and I can proudly say that I enjoyed it big time and even more than the classical WB cartoons.  ",1,Positive,30,False,34,False,1,Positive,0.010597022,0.98940295,0.98940295,True
+imdb-0594,IMDb,"But ""Tiny Toons"" kept the 90's vibe and delivered one of the most popular, funny, and underrated cartoons ever created.  ",1,Positive,25,False,31,False,1,Positive,0.461609,0.53839093,0.53839093,True
+imdb-0595,IMDb,The memories are murky but I can only say that I enjoyed every single episode and product related to the show.  ,1,Positive,22,False,25,False,1,Positive,0.01982191,0.98017806,0.98017806,True
+imdb-0596,IMDb,"Easily, none other cartoon made me laugh in a tender way (before getting into dark sitcoms oriented for teenagers).  ",1,Positive,23,False,26,False,0,Negative,0.9998007,0.00019931403,0.9998007,False
+imdb-0597,IMDb,The characters were all funny and had the peculiarity of not having a true lead character.  ,1,Positive,17,True,20,False,0,Negative,0.9989354,0.00106457,0.9989354,False
+imdb-0598,IMDb,Every single character was hilarious and deserved to be called a lead.  ,1,Positive,13,False,15,False,0,Negative,0.71986187,0.2801381,0.71986187,False
+imdb-0599,IMDb,"Every element of this story was so over the top, excessively phony and contrived that it was painful to sit through.  ",0,Negative,23,False,29,False,0,Negative,0.97406334,0.02593654,0.97406334,True
+imdb-0600,IMDb,"Her lines seem to have been WRITTEN by a fifteen year old, though they are trying oh so, so hard to sound like how a fifteen year old would really, um, you know, well... talk.  ",0,Negative,44,False,46,False,0,Negative,0.9372301,0.062769935,0.9372301,True
+imdb-0601,IMDb,Perabo has a nice energy level and is obviously very comfortable in front of a camera.  ,1,Positive,17,False,21,False,1,Positive,0.041568696,0.9584313,0.9584313,True
+imdb-0602,IMDb,There is simply no excuse for something this poorly done.  ,0,Negative,11,True,13,False,0,Negative,0.999856,0.00014407099,0.999856,True
+imdb-0603,IMDb,I saw this movie and I thought this is a stupid movie.  ,0,Negative,13,False,15,False,0,Negative,0.8130089,0.18699111,0.8130089,True
+imdb-0604,IMDb,What is even more stupid is that who had thought an idea that there should be a volcano in Los Angeles?  ,0,Negative,22,False,24,False,0,Negative,0.9785797,0.021420313,0.9785797,True
+imdb-0605,IMDb,"To be honest with you, this is unbelievable nonsense and very foolish.  ",0,Negative,14,False,16,False,1,Positive,0.0006571355,0.9993428,0.9993428,False
+imdb-0606,IMDb,"In conclusion, I will not bother with this movie because a volcano in Los Angeles is nothing but nonsense.  ",0,Negative,21,True,23,False,0,Negative,0.9994292,0.0005708193,0.9994292,True
+imdb-0607,IMDb,The story line is just awful!  ,0,Negative,7,False,9,False,1,Positive,0.21761242,0.7823876,0.7823876,False
+imdb-0608,IMDb,It's just painful!  ,0,Negative,4,False,8,False,0,Negative,0.757186,0.24281399,0.757186,True
+imdb-0609,IMDb,And the accents are absolutely abysmal!  ,0,Negative,7,False,11,False,1,Positive,0.0055524968,0.99444747,0.99444747,False
+imdb-0610,IMDb,There's also enough hypocrisy in this film to make me vomit.  ,0,Negative,12,False,20,False,0,Negative,0.99671745,0.0032826292,0.99671745,True
+imdb-0611,IMDb,Don't waste your time watching this rubbish non-researched film.  ,0,Negative,12,True,16,False,0,Negative,0.9999507,4.923115e-05,0.9999507,True
+imdb-0612,IMDb,I believe that Pitch Black was done well.  ,1,Positive,9,False,11,False,0,Negative,0.72119784,0.27880213,0.72119784,False
+imdb-0613,IMDb,"The characters are interesting and you want to find out more about them the longer the movie goes on, and I think people will be surprised by who does and doesn't make it.  ",1,Positive,35,True,39,False,0,Negative,0.6825327,0.31746724,0.6825327,False
+imdb-0614,IMDb,Go watch it!  ,1,Positive,4,False,6,False,1,Positive,0.00583006,0.9941699,0.9941699,True
+imdb-0615,IMDb,Omit watching this.  ,0,Negative,4,False,7,False,0,Negative,0.59513277,0.4048672,0.59513277,True
+imdb-0616,IMDb,VERY funny!  ,1,Positive,3,False,5,False,1,Positive,0.0026303753,0.99736965,0.99736965,True
+imdb-0617,IMDb,My rating: just 3 out of 10.  ,0,Negative,9,False,11,False,0,Negative,0.77260786,0.22739208,0.77260786,True
+imdb-0618,IMDb,The characters are interesting and you really care for them.  ,1,Positive,11,False,13,False,1,Positive,0.00047193718,0.99952805,0.99952805,True
+imdb-0619,IMDb,"An instant classic, with a great soundtrack and a catchy song during the ending credits.  ",1,Positive,17,False,20,False,1,Positive,8.0809104e-07,0.9999991,0.9999991,True
+imdb-0620,IMDb,Don't miss it.  ,1,Positive,4,True,8,False,0,Negative,0.9991387,0.0008612629,0.9991387,False
+imdb-0621,IMDb,"This is a masterful piece of film-making, with many themes simmering and occasionally boiling over in this warts and all study of the poet's bohemian, self-indulgent wartime years that span the aerial bombardments of London and the outward tranquillity of a Welsh coastal retreat - the borderlines between friendship, lust and love, dedication to art and experience versus practical concerns, jealousy, rivalry, cowardice and egotism versus heroism and self-sacrifice and more.  ",1,Positive,85,False,100,True,1,Positive,0.06285802,0.93714195,0.93714195,True
+imdb-0622,IMDb,"A mature, subtle script that suggests and occasionally brings into dramatic focus the underlying tensions is well served by perfect performances (apart from the odd inappropriate smiling that Keira Knightley is prone to, though perhaps under direction this time as the other characters themselves often mention it).  ",1,Positive,52,False,56,False,1,Positive,0.093128055,0.9068719,0.9068719,True
+imdb-0623,IMDb,"But above all the exquisite visual composition of each moment, with inventive and elegant use of close-up, camera angle and lighting, including pointillistic faux home movie footage, is a wonder and joy to behold.  ",1,Positive,41,False,47,False,1,Positive,0.0549968,0.94500315,0.94500315,True
+imdb-0624,IMDb,"It's as continuously beautiful to look at as a Bertolucci, but the relationships here are more convincing and the narrative more engaging than some of that master's work.  ",1,Positive,30,False,38,False,0,Negative,0.9697587,0.0302413,0.9697587,False
+imdb-0625,IMDb,The basic premise is wasted since it is sidelined by the inexplicable focus on the documentary crew.  ,0,Negative,18,False,25,False,0,Negative,0.7181275,0.28187254,0.7181275,True
+imdb-0626,IMDb,"Regardless, the film fails on most levels.  ",0,Negative,9,False,11,False,1,Positive,0.36734495,0.63265496,0.63265496,False
+imdb-0627,IMDb,Avoid at all costs.  ,0,Negative,5,False,7,False,0,Negative,0.9999959,4.0526256e-06,0.9999959,True
+imdb-0628,IMDb,"I saw this film over Christmas, and what a great film it was!  ",1,Positive,15,False,17,False,1,Positive,1.0793004e-05,0.9999891,0.9999891,True
+imdb-0629,IMDb,I thought Errol Flynn was brilliant as Custer and has since become my favourite actor!  ,1,Positive,16,False,19,False,1,Positive,0.002649171,0.99735075,0.99735075,True
+imdb-0630,IMDb,His acting alongside Olivia De Havilland was brilliant and the ending was fantastic!  ,1,Positive,14,False,16,False,1,Positive,0.00046798534,0.999532,0.999532,True
+imdb-0631,IMDb,"I had always known that Errol Flynn was a brilliant actor as he was my dads favourite actor, and I grew up watching his films as a child.  ",1,Positive,30,False,34,False,1,Positive,0.4270396,0.57296044,0.57296044,True
+imdb-0632,IMDb,But it wasn't until I watched this film that I realised how great he actually was.  ,1,Positive,17,True,21,False,1,Positive,5.2621508e-05,0.99994737,0.99994737,True
+imdb-0633,IMDb,I'll give this film 10 out of 10!  ,1,Positive,9,False,13,False,1,Positive,0.00043099117,0.99956906,0.99956906,True
+imdb-0634,IMDb,"I know that Jim O'Connor was very energetic and that nobody could be as much as him, but George was well dull.  ",0,Negative,24,False,28,False,0,Negative,0.932375,0.06762496,0.932375,True
+imdb-0635,IMDb,"He really didn't seem to want to be hosting; his voice-overs were monotonous, didn't get involved with the guests.  ",0,Negative,24,True,32,False,0,Negative,0.58540195,0.41459802,0.58540195,True
+imdb-0636,IMDb,"Lovely little thriller from Hitchcock, with lots of nice shenanigans surrounding a murdered spy, a kidnapped child, a nasty church, a foreign plot and some random taxidermists.  ",1,Positive,32,False,40,False,1,Positive,0.010572115,0.98942786,0.98942786,True
+imdb-0637,IMDb,"Jimmy Stewart is as ever a great hero for Hitchcock, the story rips along to its cool climax at an embassy function, but it lacks the brooding menace of Hitchcock's black and white, low-budget original.  ",1,Positive,41,False,46,False,1,Positive,0.0036680102,0.99633193,0.99633193,True
+imdb-0638,IMDb,Nevertheless yet another wonderful film from the great master's stable.  ,1,Positive,11,False,15,False,1,Positive,1.9560475e-06,0.99999803,0.99999803,True
+imdb-0639,IMDb,I have to say that this film was excellently produced and tops the ratings as a typical sci fi film!  ,1,Positive,21,False,24,False,0,Negative,0.9537537,0.046246305,0.9537537,False
+imdb-0640,IMDb,Excellently produced by one of Sci-fi's best producers Scot Vandiver !  ,1,Positive,13,False,21,False,1,Positive,0.0012199043,0.9987801,0.9987801,True
+imdb-0641,IMDb,"But it is entertaining, nonetheless.  ",1,Positive,7,False,9,False,1,Positive,0.31784967,0.68215036,0.68215036,True
+imdb-0642,IMDb,It's a campy sort of film that's a joy to watch.  ,1,Positive,12,False,19,False,0,Negative,0.85871357,0.14128628,0.85871357,False
+imdb-0643,IMDb,There's barely a boring moment in the film and there are plenty of humorous parts.  ,1,Positive,16,False,20,False,0,Negative,0.97678566,0.023214336,0.97678566,False
+imdb-0644,IMDb,The cast is always entertaining as usual.  ,1,Positive,8,False,10,False,1,Positive,0.18521489,0.81478506,0.81478506,True
+imdb-0645,IMDb,"Overall, a delight!  ",1,Positive,5,False,7,False,1,Positive,0.0012060496,0.99879396,0.99879396,True
+imdb-0646,IMDb,"This movie is so mind-bendingly awful, it couldn't have even been created.  ",0,Negative,16,True,21,False,0,Negative,0.83952796,0.16047193,0.83952796,True
+imdb-0647,IMDb,The film lacks any real scares or tension & some of the medical terminology used throughout is a bit iffy to say the least & I say that as an insulin dependant diabetic myself.  ,0,Negative,35,False,41,False,0,Negative,0.5414652,0.45853472,0.5414652,True
+imdb-0648,IMDb,The least said about the acting the better.  ,0,Negative,9,False,11,False,1,Positive,0.08177943,0.9182206,0.9182206,False
+imdb-0649,IMDb,This movie does an excellent job of revealing the complexity of the task and the incredible challenges facing South Africa.  ,1,Positive,21,False,23,False,1,Positive,5.3366395e-05,0.99994653,0.99994653,True
+imdb-0650,IMDb,I believe every one should see this movie as I think few people outside of South Africa understand its past and what is being attempted in the Truth and Reconciliation process.  ,1,Positive,32,False,34,False,0,Negative,0.8744421,0.12555793,0.8744421,False
+imdb-0651,IMDb,Nothing short of magnificent photography/cinematography in this film.  ,1,Positive,11,True,13,False,0,Negative,0.99607134,0.0039285794,0.99607134,False
+imdb-0652,IMDb,"The acting is fantastic, the stories are seamlessly woven together, and the dogs are splendid............. A must rent, view, or see.  ",1,Positive,39,False,42,False,1,Positive,0.0005737179,0.99942636,0.99942636,True
+imdb-0653,IMDb,Don't be afraid of subtitles........ its worth a little aversion therapy 10/10  ,1,Positive,22,True,29,False,1,Positive,0.12635857,0.8736414,0.8736414,True
+imdb-0654,IMDb,Excellent performance.  ,1,Positive,3,False,5,False,1,Positive,0.00011521295,0.99988467,0.99988467,True
+imdb-0655,IMDb,There still are good actors around!  ,1,Positive,7,False,9,False,1,Positive,0.046594165,0.95340586,0.95340586,True
+imdb-0656,IMDb,Also great directing and photography.  ,1,Positive,6,False,8,False,1,Positive,9.198146e-07,0.999999,0.999999,True
+imdb-0657,IMDb,"Very true to Shakespear, and a 'must' for all Shakespear fans.  ",1,Positive,15,False,21,False,0,Negative,0.7953061,0.20469387,0.7953061,False
+imdb-0658,IMDb,"Macbeth (Jason Connery) moved me to tears with his final monolog (out brief candle, out)He gave the sphere of moral decay and dark forces a human face, which makes it the more interesting.  ",1,Positive,41,False,45,False,0,Negative,0.56982255,0.4301775,0.56982255,False
+imdb-0659,IMDb,"Helen Baxendale is a very credible lady Macbeth who can be very cheerfull at times and sometimes she just looks like a naughty girl, but deadly in her taste for blood and evil.  ",1,Positive,35,False,41,False,0,Negative,0.99723244,0.0027676143,0.99723244,False
+imdb-0660,IMDb,"If you love death and decay, and Shakespears lyrics... this is the one.  ",1,Positive,18,False,22,False,1,Positive,7.13102e-05,0.99992865,0.99992865,True
+imdb-0661,IMDb,"This is a witty and delightful adaptation of the Dr Seuss book, brilliantly animated by UPA's finest and thoroughly deserving of its Academy Award.  ",1,Positive,26,False,34,False,1,Positive,0.20239343,0.79760647,0.79760647,True
+imdb-0662,IMDb,"Special mention should be made of the superb music score and sound effects, which are an integral element in helping to make this such a memorable and enjoyable cartoon.  ",1,Positive,31,False,33,False,1,Positive,0.111681536,0.8883185,0.8883185,True
+imdb-0663,IMDb,"However Paul Schrader has indeed made a film ""about"" Mishima that is both superb & complex.  ",1,Positive,19,False,24,False,0,Negative,0.5111675,0.48883256,0.5111675,False
+imdb-0664,IMDb,Also notable is John Bailey's fine crisp beautifully colored cinematography and the great production design & costumes by Eiko Ishioka who went on to do the memorable costumes for Coppola's Dracula for which she received a well deserved Oscar.  ,1,Positive,40,False,51,False,1,Positive,4.2105472e-05,0.99995786,0.99995786,True
+imdb-0665,IMDb,"Even allowing for poor production values for the time (1971) and the format (some kind of mini-series), this is baaaaaad.  ",0,Negative,28,False,33,False,0,Negative,0.99994427,5.5619406e-05,0.99994427,True
+imdb-0666,IMDb,"Unless you're just out to visually ""collect"" all extant films of Austen's work, you can skip this one.  ",0,Negative,22,False,28,False,1,Positive,0.0008294817,0.99917054,0.99917054,False
+imdb-0667,IMDb,"If you do watch it, however, there are small consolations: The actresses playing Anne's sisters each do a wonderful job with their roles.  ",1,Positive,27,False,32,False,1,Positive,0.07127137,0.9287287,0.9287287,True
+imdb-0668,IMDb,It is not good.  ,0,Negative,5,True,7,False,0,Negative,0.99641335,0.0035866464,0.99641335,True
+imdb-0669,IMDb,"Speaking of the music, it is unbearably predictably and kitchy.  ",0,Negative,12,False,19,False,1,Positive,0.16069849,0.8393015,0.8393015,False
+imdb-0670,IMDb,Then the film just dropped the ball.  ,0,Negative,8,False,10,False,0,Negative,0.9995382,0.0004618865,0.9995382,True
+imdb-0671,IMDb,This is a stunning movie.  ,1,Positive,6,False,8,False,0,Negative,0.80666703,0.19333294,0.80666703,False
+imdb-0672,IMDb,Raw and sublimely moving.  ,1,Positive,5,False,8,False,1,Positive,0.23301846,0.7669816,0.7669816,True
+imdb-0673,IMDb,"It felt like a very gripping, intelligent stage play (but without the overly theatrical feeling one actually gets from watching people on a stage) which plays on everyone's terror of a white lie escalating to monstrous consequences.  ",1,Positive,41,False,47,False,1,Positive,0.0022405246,0.9977594,0.9977594,True
+imdb-0674,IMDb,All of the main players are mesmerising.  ,1,Positive,8,False,13,False,1,Positive,0.029083436,0.9709165,0.9709165,True
+imdb-0675,IMDb,Tom Wilkinson broke my heart at the end... and everyone else's judging by the amount of fumbling for hankies and hands going up to faces among males and females alike.  ,1,Positive,34,False,40,False,0,Negative,0.9983194,0.0016805785,0.9983194,False
+imdb-0676,IMDb,Julian Fellowes has triumphed again.  ,1,Positive,6,False,10,False,1,Positive,0.0052311555,0.99476874,0.99476874,True
+imdb-0677,IMDb,He's a national treasure.  ,1,Positive,5,False,9,False,1,Positive,0.23027423,0.7697258,0.7697258,True
+imdb-0678,IMDb,GO AND SEE IT!  ,1,Positive,5,False,7,False,1,Positive,0.015768634,0.98423135,0.98423135,True
+imdb-0679,IMDb,This is an excellent film.  ,1,Positive,6,False,8,False,1,Positive,0.00015307208,0.99984694,0.99984694,True
+imdb-0680,IMDb,The aerial scenes were well-done.  ,1,Positive,8,False,10,False,1,Positive,0.010343936,0.989656,0.989656,True
+imdb-0681,IMDb,It was also the right balance of war and love.  ,1,Positive,11,False,13,False,1,Positive,0.0009770744,0.99902296,0.99902296,True
+imdb-0682,IMDb,"The film gives meaning to the phrase, ""Never in the history of human conflict has so much been owed by so many to so few.  ",1,Positive,28,True,30,False,0,Negative,0.98455083,0.015449091,0.98455083,False
+imdb-0683,IMDb,Kris Kristoffersen is good in this movie and really makes a difference.  ,1,Positive,13,False,18,False,1,Positive,0.0029255883,0.99707437,0.99707437,True
+imdb-0684,IMDb,A good film by a great director!  ,1,Positive,8,False,10,False,1,Positive,7.5274365e-06,0.99999243,0.99999243,True
+imdb-0685,IMDb,This is definitely one of the better documentaries I have seen looking at family relationships and marriage.  ,1,Positive,18,False,20,False,0,Negative,0.78769624,0.21230376,0.78769624,False
+imdb-0686,IMDb,"There are many continuity errors: one other user commented on different cars in the garage, Joe's glasses...the one that got to me the most was the fact Joe's facial hair configuration seemed to change from scene to scene.  ",0,Negative,45,False,51,False,0,Negative,0.99398255,0.006017447,0.99398255,True
+imdb-0687,IMDb,This is just a great movie.  ,1,Positive,7,False,9,False,1,Positive,3.65745e-07,0.9999996,0.9999996,True
+imdb-0688,IMDb,10 out of 10 stars.  ,1,Positive,6,False,8,False,1,Positive,0.00018896822,0.9998112,0.9998112,True
+imdb-0689,IMDb,I can't see how this movie can be an inspiration to anyone to come out or overcome fear and rejection.  ,0,Negative,21,True,25,False,0,Negative,0.9180145,0.08198538,0.9180145,True
+imdb-0690,IMDb,It's so bad it's actually worth seeing just for that reason.  ,0,Negative,12,False,18,False,0,Negative,0.9991068,0.00089310255,0.9991068,True
+imdb-0691,IMDb,Punishment Park is a brilliant piece of cinema.  ,1,Positive,9,False,11,False,0,Negative,0.9989415,0.0010585479,0.9989415,False
+imdb-0692,IMDb,"Shot in the Southern California desert using his patent faux documentary style, Watkins creates a film like no other.  ",1,Positive,21,True,23,False,0,Negative,0.98962426,0.0103756245,0.98962426,False
+imdb-0693,IMDb,This is one of Peter Watkins most accessible films.  ,1,Positive,10,False,12,False,1,Positive,0.037944403,0.9620556,0.9620556,True
+imdb-0694,IMDb,I advise you to look out for it.  ,1,Positive,9,False,11,False,0,Negative,0.9874259,0.012574111,0.9874259,False
+imdb-0695,IMDb,You wont regret it!  ,1,Positive,5,False,8,False,1,Positive,0.14810325,0.8518967,0.8518967,True
+imdb-0696,IMDb,Highly recommended A+  ,1,Positive,4,False,6,False,1,Positive,0.03727548,0.9627246,0.9627246,True
+imdb-0697,IMDb,Well... Just if you keep thinking how bad it is.  ,0,Negative,14,False,16,False,0,Negative,0.9999954,4.5214592e-06,0.9999954,True
+imdb-0698,IMDb,"It's a mediocre, miserable, hollow, laughable and predictable piece of garbage.  ",0,Negative,15,False,22,False,0,Negative,0.9997308,0.000269054,0.9997308,True
+imdb-0699,IMDb,It's a case of 'so bad it is laughable'.  ,0,Negative,12,False,17,False,0,Negative,0.9999952,4.7282733e-06,0.9999952,True
+imdb-0700,IMDb,") very bad performance plays Angela Bennett, a computer expert who is at home all the time.  ",0,Negative,19,False,21,False,0,Negative,0.9978486,0.0021515184,0.9978486,True
+imdb-0701,IMDb,"It is a film about nothing, just a pretext to show ridiculous action scenes.  ",0,Negative,16,True,19,False,0,Negative,0.9952224,0.0047775637,0.9952224,True
+imdb-0702,IMDb,How awful she is!  ,0,Negative,5,False,7,False,0,Negative,0.999717,0.0002829668,0.999717,True
+imdb-0703,IMDb,"But she is still a bad actress, repeating her robotic face moves in each of her pictures.  ",0,Negative,19,False,21,False,0,Negative,0.9999991,8.6429856e-07,0.9999991,True
+imdb-0704,IMDb,"The results, well, are a shame.  ",0,Negative,9,False,11,False,0,Negative,0.9184247,0.0815752,0.9184247,True
+imdb-0705,IMDb,DELETE this film from your mind!  ,0,Negative,7,False,10,False,0,Negative,0.8764055,0.12359455,0.8764055,True
+imdb-0706,IMDb,One of the worst shows of all time.  ,0,Negative,9,False,11,False,0,Negative,0.99941945,0.0005805682,0.99941945,True
+imdb-0707,IMDb,The show would begin with smart ass ed comments to each other that would be totally off the wall and uncalled for.  ,0,Negative,23,False,27,False,0,Negative,0.8245854,0.17541465,0.8245854,True
+imdb-0708,IMDb,"The fat computer geek was unbelievable, the bible thumper, the bad-ass girl, who are these actors???  ",0,Negative,24,False,27,False,0,Negative,0.999973,2.6936039e-05,0.999973,True
+imdb-0709,IMDb,Never heard of any of them except Cole who was totally unbelievable in the part.  ,0,Negative,16,True,18,False,0,Negative,0.7443926,0.25560746,0.7443926,True
+imdb-0710,IMDb,"Every time he opened his mouth you expect to hear, ""you see kids..."" Pulling the plug was a mercy killing for this horrible show.  ",0,Negative,31,False,33,False,0,Negative,0.9436661,0.056334004,0.9436661,True
+imdb-0711,IMDb,The stories were as unbelievable as the actors.  ,0,Negative,9,False,11,False,1,Positive,0.029555742,0.9704443,0.9704443,False
+imdb-0712,IMDb,Lame would be the best way to describe it.  ,0,Negative,10,False,12,False,0,Negative,0.69137055,0.30862945,0.69137055,True
+imdb-0713,IMDb,"Stanwyck and Morgan are perfectly cast in what is, in many ways, a modern equivalent of Dickens' Christmas Carol in its sensibility.  ",1,Positive,26,False,31,False,1,Positive,0.0009818606,0.9990181,0.9990181,True
+imdb-0714,IMDb,The success of the film depends on the casting of Sydney Greenstreet as the Alexander Yardley character.  ,1,Positive,18,False,23,False,1,Positive,0.44998574,0.5500142,0.5500142,True
+imdb-0715,IMDb,The attractive set used throughout most of the film is an eye-pleasing gem.  ,1,Positive,16,False,18,False,1,Positive,0.0031624788,0.99683744,0.99683744,True
+imdb-0716,IMDb,"Im big fan of RPG games too, but this movie, its a disgrace to any self-respecting RPGer there is.  ",0,Negative,24,False,27,False,0,Negative,0.9933618,0.0066383015,0.9933618,True
+imdb-0717,IMDb,"The lines, the cuts, the audio, everything is wrong.  ",0,Negative,13,False,15,False,1,Positive,0.3138942,0.6861058,0.6861058,False
+imdb-0718,IMDb,You can find better movies at youtube.  ,0,Negative,8,False,10,False,0,Negative,0.9969982,0.0030017777,0.9969982,True
+imdb-0719,IMDb,"Top line: Don't waste your time and money on this one, its as bad as it comes.  ",0,Negative,20,True,24,False,0,Negative,0.999993,6.9364096e-06,0.999993,True
+imdb-0720,IMDb,"A Lassie movie which should have been ""put to sleep"".... FOREVER.  ",0,Negative,18,False,21,False,0,Negative,0.9994012,0.0005987755,0.9994012,True
+imdb-0721,IMDb,That's how I'd describe this painfully dreary time-waster of a film.  ,0,Negative,14,False,23,False,0,Negative,0.9937557,0.0062442464,0.9937557,True
+imdb-0722,IMDb,"So mediocre in every aspect that it just becomes a dull, uninteresting mess, this is one of the most forgettable movies I've seen.  ",0,Negative,26,False,36,False,1,Positive,0.045197934,0.95480204,0.95480204,False
+imdb-0723,IMDb,"It isn't even an achievement as a ""so-bad-it's-good"" or ""so-bad-it's-memorable"" movie.  ",0,Negative,28,True,36,False,0,Negative,0.99961776,0.00038228228,0.99961776,True
+imdb-0724,IMDb,"It's an empty, hollow shell of a movie.  ",0,Negative,10,False,14,False,0,Negative,0.9842419,0.015758054,0.9842419,True
+imdb-0725,IMDb,"Seriously, it's not worth wasting your, or your kid's time on.  ",0,Negative,14,True,20,False,0,Negative,0.9982794,0.0017206857,0.9982794,True
+imdb-0726,IMDb,"Avoid, avoid, avoid!  ",0,Negative,6,False,8,False,0,Negative,0.99999946,4.7561585e-07,0.99999946,True
+imdb-0727,IMDb,It will drive you barking mad!  ,0,Negative,7,False,9,False,1,Positive,0.0037725721,0.99622744,0.99622744,False
+imdb-0728,IMDb,The transfers are very good.  ,1,Positive,6,False,8,False,1,Positive,2.0453352e-05,0.99997944,0.99997944,True
+imdb-0729,IMDb,Very nice and relaxing late night viewing.  ,1,Positive,8,False,10,False,1,Positive,1.9445812e-05,0.9999805,0.9999805,True
+imdb-0730,IMDb,The movie is full of wonderful dancing (hence the title!  ,1,Positive,12,False,14,False,1,Positive,0.00041269403,0.99958724,0.99958724,True
+imdb-0731,IMDb,") some great music, and terrific scenery.  ",1,Positive,9,False,11,False,1,Positive,4.0086593e-06,0.9999959,0.9999959,True
+imdb-0732,IMDb,"It handles some tough issues with dignity and grace, and, of course, has (shocking spoiler here!  ",1,Positive,21,False,24,False,0,Negative,0.5894524,0.41054764,0.5894524,False
+imdb-0733,IMDb,") a happy, wonderful, feel good ending!  ",1,Positive,10,False,12,False,1,Positive,9.682284e-05,0.99990314,0.99990314,True
+imdb-0734,IMDb,"The point is the journey, a journey that touches every member of the family.  ",1,Positive,16,False,18,False,1,Positive,0.00073739496,0.9992627,0.9992627,True
+imdb-0735,IMDb,It's one of the movies I need to see whenever it comes on TV...never mind the fact that I already have it memorized!  ,1,Positive,28,True,33,False,0,Negative,0.8966962,0.1033037,0.8966962,False
+imdb-0736,IMDb,Nothing new there.  ,0,Negative,4,True,6,False,0,Negative,0.99832606,0.0016738158,0.99832606,True
+imdb-0737,IMDb,That was done in the second movie.  ,0,Negative,8,False,10,False,1,Positive,0.30752805,0.6924719,0.6924719,False
+imdb-0738,IMDb,The movie has almost no action scenes in it and very little comedy.  ,0,Negative,14,True,16,False,1,Positive,0.11338867,0.8866112,0.8866112,False
+imdb-0739,IMDb,The plot has more holes than a pair of fishnet stockings and the direction and editing is astonishingly ham fisted.  ,0,Negative,21,False,25,False,1,Positive,0.041101865,0.9588982,0.9588982,False
+imdb-0740,IMDb,What on earth is Irons doing in this film?  ,0,Negative,10,False,13,False,1,Positive,0.08142027,0.91857976,0.91857976,False
+imdb-0741,IMDb,I just saw this film and I recommend it.  ,1,Positive,10,False,12,False,1,Positive,0.0002584343,0.99974155,0.99974155,True
+imdb-0742,IMDb,"It has a very good plot, it holds your complete attention, the acting is superb, Tom Wilkinson was fantastic and Emily Watson was also very good.  ",1,Positive,30,False,32,False,1,Positive,4.7391066e-05,0.9999525,0.9999525,True
+imdb-0743,IMDb,"A very good film indeed, about great and unconditional love.  ",1,Positive,12,False,16,False,1,Positive,6.107214e-08,0.9999998,0.9999998,True
+imdb-0744,IMDb,"Tom Wilkinson's character is a man who is not prepared for the ordeal that is about to begin, but he takes the matter in hand as the story progresses, and this great actor gives a performance that makes you feel the character's anguish and suffering.  ",1,Positive,48,True,54,False,1,Positive,0.0022363204,0.9977637,0.9977637,True
+imdb-0745,IMDb,"Emily Watson's character is very strong, and she has only to give a quick glance and you understand everything.  ",1,Positive,21,False,25,False,1,Positive,0.08001512,0.9199848,0.9199848,True
+imdb-0746,IMDb,"Despite the pans of reviewers, I liked this movie.  ",1,Positive,11,False,14,False,1,Positive,0.09789085,0.9021091,0.9021091,True
+imdb-0747,IMDb,"In fact, I liked it better than Interview With a Vampire and I liked this Lestat (Stuart Townsend) better than Cruise's attempt.  ",1,Positive,26,False,31,False,1,Positive,0.002245311,0.99775475,0.99775475,True
+imdb-0748,IMDb,"Aailiyah was pretty good as Akasha, in places compelling (her first entrance and mini dance scene).  ",1,Positive,20,False,25,False,1,Positive,0.06968292,0.9303171,0.9303171,True
+imdb-0749,IMDb,"I'm a big fan of this series mostly due to Anne Rice's style, sensitivities and treatments.  ",1,Positive,18,False,27,False,0,Negative,0.98436654,0.015633475,0.98436654,False
+imdb-0750,IMDb,I guess I liked the details of his dysfunction--he was believable.  ,1,Positive,15,False,19,False,0,Negative,0.5427021,0.45729783,0.5427021,False
+imdb-0751,IMDb,The football scenes at the end were perplexing.  ,0,Negative,9,False,13,False,0,Negative,0.87398523,0.12601478,0.87398523,True
+imdb-0752,IMDb,But I thought his acting was skilled.  ,1,Positive,8,False,10,False,1,Positive,0.0094586015,0.99054134,0.99054134,True
+imdb-0753,IMDb,Meredith M was better than all right.  ,1,Positive,8,False,10,False,1,Positive,0.017494142,0.98250586,0.98250586,True
+imdb-0754,IMDb,A very charming film with wonderful sentiment and heart.  ,1,Positive,10,False,12,False,1,Positive,0.009620223,0.9903798,0.9903798,True
+imdb-0755,IMDb,It is rare when a film-maker takes the time to tell a worthy moral tale with care and love that doesn't fall into the trap of being overly syrupy or over indulgent.  ,1,Positive,35,True,42,False,1,Positive,0.0058415337,0.9941585,0.9941585,True
+imdb-0756,IMDb,Nine out of ten for a truly lovely film.  ,1,Positive,10,False,12,False,0,Negative,0.99439603,0.005603967,0.99439603,False
+imdb-0757,IMDb,This early film from future goremeister Lucio Fulci is a very good addition to the giallo sub-genre.  ,1,Positive,20,False,27,False,1,Positive,0.010393659,0.9896063,0.9896063,True
+imdb-0758,IMDb,This is one of the best Italian thrillers of the early 70's.  ,1,Positive,13,False,18,False,1,Positive,0.000237018,0.999763,0.999763,True
+imdb-0759,IMDb,A standout scene.  ,1,Positive,4,False,7,False,0,Negative,0.99817824,0.0018217224,0.99817824,False
+imdb-0760,IMDb,This scene is very strong and unpleasant.  ,0,Negative,8,False,10,False,1,Positive,0.021448554,0.9785515,0.9785515,False
+imdb-0761,IMDb,"Technically, the film is well made with impressive camera-work, solid acting and effective music from Riz Ortolani  particularly good is a recurring unaccompanied female vocal that sounds like it's coming from a distant hill.  ",1,Positive,40,False,50,False,1,Positive,0.0009704516,0.9990295,0.9990295,True
+imdb-0762,IMDb,It's still wild stuff though and is highly recommended to fans of giallo cinema.  ,1,Positive,15,False,20,False,1,Positive,0.002991476,0.9970085,0.9970085,True
+imdb-0763,IMDb,The movie was very interesting from beginning to the end.  ,1,Positive,11,False,13,False,1,Positive,0.00026202886,0.99973786,0.99973786,True
+imdb-0764,IMDb,I liked the way Dustin Hoffman's character was ready to do just about everything to stay with his son.  ,1,Positive,20,False,24,False,0,Negative,0.8228401,0.1771599,0.8228401,False
+imdb-0765,IMDb,This movie is also revealing.  ,1,Positive,6,False,8,False,0,Negative,0.8614793,0.13852073,0.8614793,False
+imdb-0766,IMDb,"Personally, I think it shows that people should learn to find a compromise them self without involving other people into issue.  ",1,Positive,23,False,25,False,0,Negative,0.87265486,0.12734516,0.87265486,False
+imdb-0767,IMDb,And it was boring.  ,0,Negative,5,False,7,False,1,Positive,0.3976945,0.60230553,0.60230553,False
+imdb-0768,IMDb,"I am so tired of clichés that is just lazy writing, and here they come in thick and fast.  ",0,Negative,21,False,25,False,1,Positive,0.00010458925,0.9998954,0.9998954,False
+imdb-0769,IMDb,PS the only scene in the movie that was cool is when the central character finds her room blown up.  ,1,Positive,21,False,23,False,0,Negative,0.95401865,0.045981307,0.95401865,False
+imdb-0770,IMDb,"It's a fresh, subtle, and rather sublime effect.  ",1,Positive,11,False,15,False,0,Negative,0.99933654,0.00066344626,0.99933654,False
+imdb-0771,IMDb,"An Italian reviewer called this ""a small, great film,"" and that's right.  ",1,Positive,17,False,21,False,1,Positive,7.3948295e-06,0.99999255,0.99999255,True
+imdb-0772,IMDb,"All the actors give a wonderful performance, especially Jennifer Rubin as Jamie Harris, who changes from the nervous starlet in the beginning through the strange events she is part of to the cool star.  ",1,Positive,37,False,40,False,0,Negative,0.74984235,0.25015765,0.74984235,False
+imdb-0773,IMDb,"You learn a lot about the real inside emotions of people in this movie, and a lot about the movie business itself.  ",1,Positive,24,False,26,False,0,Negative,0.90883064,0.09116931,0.90883064,False
+imdb-0774,IMDb,"The movie in movie situations in the beginning and through the game that is played with her by the ""acting coach"" are fascinating.  ",1,Positive,26,False,28,False,0,Negative,0.9952318,0.0047681252,0.9952318,False
+imdb-0775,IMDb,Also the music by Mark Snow is possibly the best score I've ever heard.  ,1,Positive,15,False,19,False,1,Positive,0.0026105822,0.9973895,0.9973895,True
+imdb-0776,IMDb,You won't forget this movie!  ,1,Positive,6,True,10,False,0,Negative,0.99903774,0.0009622988,0.99903774,False
+imdb-0777,IMDb,Why was this film made?  ,0,Negative,6,False,8,False,0,Negative,0.9972884,0.0027115534,0.9972884,True
+imdb-0778,IMDb,The film has an ultra-cheap look to it.  ,0,Negative,11,False,13,False,0,Negative,0.99949735,0.0005025556,0.99949735,True
+imdb-0779,IMDb,The result is a film that just don't look right.  ,0,Negative,11,True,15,False,0,Negative,0.9993356,0.0006643434,0.9993356,True
+imdb-0780,IMDb,None of them are engaging or exciting.  ,0,Negative,8,False,10,False,0,Negative,0.9993485,0.0006514492,0.9993485,True
+imdb-0781,IMDb,The plot is nonsense that doesn't interest in the slightest way or have any uniqueness to it.  ,0,Negative,18,True,23,False,0,Negative,0.97981787,0.020182079,0.97981787,True
+imdb-0782,IMDb,The Foreigner is not worth one second of your time.  ,0,Negative,11,True,13,False,0,Negative,0.84434986,0.15565005,0.84434986,True
+imdb-0783,IMDb,"I saw it as a child on TV back in 1973, when it was ""The Stranger"" and I loved it.  ",1,Positive,24,False,26,False,1,Positive,0.0075620743,0.9924379,0.9924379,True
+imdb-0784,IMDb,But the duet between the astronaut and his doctor at the beginning of the movie is a perfect exchange if one considers that this movie was made well into the Cold War and the astronaut's biggest fear is that he has crashed in the USSR.  ,1,Positive,46,False,50,False,1,Positive,0.46719465,0.53280526,0.53280526,True
+imdb-0785,IMDb,This movie is so awesome!  ,1,Positive,6,False,8,False,1,Positive,2.1192593e-06,0.9999978,0.9999978,True
+imdb-0786,IMDb,"I loved it, it was really scary.  ",1,Positive,9,False,11,False,1,Positive,0.23984937,0.7601505,0.7601505,True
+imdb-0787,IMDb,I love the Scream movies and all horror movies and this one ranks way up there.  ,1,Positive,17,False,19,False,1,Positive,0.062170785,0.9378292,0.9378292,True
+imdb-0788,IMDb,If you want a real scare rent this one!  ,1,Positive,10,False,12,False,1,Positive,0.39097905,0.609021,0.609021,True
+imdb-0790,IMDb,This is an extraordinary film.  ,1,Positive,6,False,8,False,1,Positive,0.17999949,0.82000047,0.82000047,True
+imdb-0791,IMDb,"As a courtroom drama, it's compelling, as an indictment on the American justice system, it's frightening.  ",1,Positive,20,False,26,False,1,Positive,0.36074147,0.63925844,0.63925844,True
+imdb-0792,IMDb,"This film highlights the fundamental flaws of the legal process, that it's not about discovering guilt or innocence, but rather, is about who presents better in court.  ",1,Positive,31,True,35,False,0,Negative,0.9994759,0.0005240003,0.9994759,False
+imdb-0793,IMDb,"The film is well paced, understated and one of the best courtroom documentaries I've seen.  ",1,Positive,17,False,23,False,1,Positive,0.00025437653,0.9997456,0.9997456,True
+imdb-0794,IMDb,This mostly routine fact-based TV drama gets a boost from the fine performance by Cole.  ,1,Positive,18,False,20,False,1,Positive,0.0032212916,0.9967788,0.9967788,True
+imdb-0795,IMDb,"Predictable, but not a bad watch.  ",1,Positive,8,True,10,False,0,Negative,0.9999997,2.2497252e-07,0.9999997,False
+imdb-0796,IMDb,It was clear that she had the range and ability to pull off this part.  ,1,Positive,16,False,18,False,0,Negative,0.9616985,0.03830157,0.9616985,False
+imdb-0797,IMDb,She carries the movie well.  ,1,Positive,6,False,8,False,1,Positive,0.00199123,0.9980088,0.9980088,True
+imdb-0798,IMDb,Constantine gives everything the right intensity and seems to have a good understanding of the underlying psychological motivations.  ,1,Positive,19,False,22,False,1,Positive,0.00025764553,0.99974227,0.99974227,True
+imdb-0799,IMDb,"It is wonderful and inspiring to watch, and I hope that it gets released again on to video or DVD.  ",1,Positive,22,False,24,False,1,Positive,0.00022859579,0.99977136,0.99977136,True
+imdb-0800,IMDb,"How this piece of trash was ever released is beyond me: the acting, the story, the characters, the supposedly special effects, etc...it's ALL wrong.  ",0,Negative,34,False,38,False,0,Negative,0.9995241,0.00047584955,0.9995241,True
+imdb-0801,IMDb,"In fact, this stinker smells like a direct-to-video release.  ",0,Negative,15,False,18,False,1,Positive,0.38918042,0.6108195,0.6108195,False
+imdb-0802,IMDb,Avoid at ALL costs!  ,0,Negative,5,False,7,False,0,Negative,0.9999935,6.378871e-06,0.9999935,True
+imdb-0803,IMDb,Star Trek V The final Frontier is the worst in the series.  ,0,Negative,13,False,15,False,0,Negative,0.99991316,8.675622e-05,0.99991316,True
+imdb-0804,IMDb,"The acting from all involved and that includes those like Shatner and Nimoy is bad and washed out and making them seem as old as they look in real life, the special effects are tacky like when Spock has to rescue Kirk on a jet pack when he falls down from a mountain.  ",0,Negative,55,False,62,False,0,Negative,0.9996795,0.00032040026,0.9996795,True
+imdb-0805,IMDb,The attempts at humor were pitiful and story is so awful it dosen't bear thinking about which basically involves a Vulcan stealing the Enterprise to find god (seriously) I just didn't care about any of this film and oh not to mention Uhura does a belly dance to distract male guards.  ,0,Negative,54,True,63,False,0,Negative,0.9848545,0.0151454145,0.9848545,True
+imdb-0806,IMDb,The only place good for this film is in the garbage.  ,0,Negative,12,False,14,False,1,Positive,0.13312437,0.86687565,0.86687565,False
+imdb-0807,IMDb,The worst one of the series.  ,0,Negative,7,False,9,False,0,Negative,0.9989909,0.0010090927,0.9989909,True
+imdb-0808,IMDb,Editing: The editing of this film was phenomenal in my opinion.  ,1,Positive,13,False,16,False,1,Positive,0.030793505,0.9692065,0.9692065,True
+imdb-0809,IMDb,"When a song could explain the emotions of the subjects better, such as when Jay Adams' unfortunate life was a subject of talk, the song Old Man by Neil Young was played, which evokes many emotions.  ",1,Positive,41,False,45,False,0,Negative,0.99934185,0.0006580263,0.99934185,False
+imdb-0810,IMDb,Cinematography: The film was shot in an interesting way.  ,1,Positive,11,False,13,False,1,Positive,0.47484383,0.5251561,0.5251561,True
+imdb-0811,IMDb,"Of course the footage from the 70s was grainy, but that only enhanced the film.  ",1,Positive,17,False,20,False,0,Negative,0.86908996,0.13090996,0.86908996,False
+imdb-0812,IMDb,This film offers many delights and surprises.  ,1,Positive,8,False,11,False,1,Positive,0.005192441,0.99480754,0.99480754,True
+imdb-0813,IMDb,"When Achille and Philippa beautifully sing a duet from ""Don Giovanni"" that perfectly describes their situation in the movie, you appreciate the subtle layers of this excellent film.  ",1,Positive,32,False,37,False,1,Positive,0.00119583,0.9988042,0.9988042,True
+imdb-0814,IMDb,The story unfolds in 18th century Jutland and the use of period music played on period instruments is just one more fine touch.  ,1,Positive,24,False,29,False,1,Positive,0.006180073,0.9938199,0.9938199,True
+imdb-0815,IMDb,You share General Loewenhielm's exquisite joy in his partaking of the Cailles en Sarcophage even though you are just watching a movie - but you do wish for just a small sample to savor.  ,1,Positive,35,False,50,False,1,Positive,0.033188008,0.96681195,0.96681195,True
+imdb-0816,IMDb,But this understated film leaves a lasting impression.  ,1,Positive,9,False,13,False,0,Negative,0.99951327,0.00048672865,0.99951327,False
+imdb-0817,IMDb,The warmth it generates is in contrast to its austere backdrop.  ,1,Positive,12,False,16,False,1,Positive,0.30540404,0.6945959,0.6945959,True
+imdb-0818,IMDb,You will leave the theater wanting to go out and dance under the stars.  ,1,Positive,15,False,17,False,0,Negative,0.61336404,0.38663602,0.61336404,False
+imdb-0819,IMDb,"The acting, as you'd expect from this cast, is top notch.  ",1,Positive,14,False,18,False,1,Positive,0.0013705988,0.9986294,0.9986294,True
+imdb-0820,IMDb,"The characters are fleshed out surprisingly well, particularly Grimes and Blake, and all the actors deliver their sharply scripted lines with just the right amount of deadpan tongue in cheek to make the dialogue both hilarious and realistic.  ",1,Positive,41,False,45,False,1,Positive,0.002734802,0.9972652,0.9972652,True
+imdb-0821,IMDb,"Angus Scrimm also turns in a good performance in a somewhat brief but memorable role as the gently menacing, violin-playing anatomist Doctor Quinn.  ",1,Positive,27,False,33,False,1,Positive,0.020753186,0.97924685,0.97924685,True
+imdb-0822,IMDb,Conclusion - I loved it.  ,1,Positive,6,False,8,False,1,Positive,8.586192e-05,0.9999141,0.9999141,True
+imdb-0823,IMDb,It's a long time since I was so entertained by a movie.  ,1,Positive,13,False,17,False,0,Negative,0.7353952,0.2646048,0.7353952,False
+imdb-0824,IMDb,I struggle to find anything bad to say about it.  ,1,Positive,11,False,13,False,0,Negative,0.9999909,9.061797e-06,0.9999909,False
+imdb-0825,IMDb,"Mark my words, this is one of those cult films like Evil Dead 2 or Phantasm that people will still be discovering and falling in love with 20, 30, 40 years down the line.  ",1,Positive,38,False,42,False,1,Positive,0.0059312047,0.9940688,0.9940688,True
+imdb-0826,IMDb,"It's pretty surprising that this wonderful film was made in 1949, as Hollywood generally had its collective heads in the sand concerning black and white issues at that time.  ",1,Positive,31,False,35,False,0,Negative,0.9400055,0.059994467,0.9400055,False
+imdb-0827,IMDb,"The film deserves strong kudos for taking this stand, for having exceptional acting from its mostly lesser-known cast and for the super-intelligent script that doesn't insult the audience or take the easy way out when it comes to white racism.  ",1,Positive,46,True,51,False,1,Positive,0.32576832,0.67423165,0.67423165,True
+imdb-0828,IMDb,"Plus, with the movie's rather modest budget and fast running time, it does an amazing job!  ",1,Positive,19,False,23,False,1,Positive,0.00011115411,0.9998887,0.9998887,True
+imdb-0829,IMDb,Juano Hernandez (an exceptional actor who played supporting roles in many films of the era) is a proud black man who is accused of murdering a white man in the South.  ,1,Positive,34,False,37,False,1,Positive,0.317989,0.68201107,0.68201107,True
+imdb-0830,IMDb,Trumbull on I LOVE LUCY).  ,1,Positive,7,False,11,False,1,Positive,3.5978894e-05,0.99996394,0.99996394,True
+imdb-0831,IMDb,See it with your kids if you have a chance--it will open up some amazing dialog about how far race relations have come in the last 50 years.  ,1,Positive,32,False,35,False,1,Positive,0.009983713,0.99001634,0.99001634,True
+imdb-0832,IMDb,See both films if you can.  ,1,Positive,7,False,9,False,1,Positive,0.12614411,0.87385595,0.87385595,True
+imdb-0833,IMDb,"It was that year, however, that reminded us that Huston was still at the top of his game as evinced by his faithful adaptation of James Joyce's acclaimed novella ""The Dead.  ",1,Positive,35,False,42,False,0,Negative,0.9968435,0.0031564315,0.9968435,False
+imdb-0834,IMDb,"Feelings, thoughts...Gabriel's discomfort during the dance...all these intangibles leap to life and come within the viewer's grasp in Huston's portrayal.  ",1,Positive,30,False,42,False,0,Negative,0.9422529,0.05774706,0.9422529,False
+imdb-0835,IMDb,Very disappointed and wondered how it could be in the Oscar shortlist.  ,0,Negative,13,False,16,False,0,Negative,0.99849415,0.0015057923,0.99849415,True
+imdb-0836,IMDb,It's very slow.  ,0,Negative,4,False,8,False,0,Negative,0.9998145,0.00018555242,0.9998145,True
+imdb-0837,IMDb,Lot of holes in the plot: there's nothing about how he became the emperor; nothing about where he spend 20 years between his childhood and mature age.  ,0,Negative,30,True,34,False,0,Negative,0.98892736,0.011072568,0.98892736,True
+imdb-0838,IMDb,) Don't waste your time.  ,0,Negative,6,True,10,False,0,Negative,0.999983,1.6946819e-05,0.999983,True
+imdb-0839,IMDb,End of Days is one of the worst big-budget action movies I've ever seen.  ,0,Negative,17,False,21,False,0,Negative,0.99985075,0.0001492828,0.99985075,True
+imdb-0840,IMDb,He surely doesn't know how to make a coherent action movie from the screenwriter of Air Force One who was only obliged to write the script just for a big sum of money.  ,0,Negative,34,True,38,False,0,Negative,0.9976753,0.0023246063,0.9976753,True
+imdb-0841,IMDb,This was one of the worst films i have ever seen.  ,0,Negative,12,False,14,False,0,Negative,0.99989635,0.00010360198,0.99989635,True
+imdb-0842,IMDb,I'm still trying to get over how bad it was.  ,0,Negative,11,False,15,False,0,Negative,0.9999997,2.4574427e-07,0.9999997,True
+imdb-0843,IMDb,This movie is possibly one of the most creative works of horror ever.  ,1,Positive,14,False,16,False,1,Positive,0.0063894433,0.9936105,0.9936105,True
+imdb-0844,IMDb,"It has everything you could want... suspense, drama, comedy, confusing subplots, native americans, brain eating... If you're looking for the be-all, end-all of brainsucking movies, look no further.  ",1,Positive,46,True,54,False,0,Negative,0.95888793,0.041112013,0.95888793,False
+imdb-0845,IMDb,""" With great sound effects, and impressive special effects, I can't recommend this movie enough.  ",1,Positive,18,True,22,False,1,Positive,1.2395635e-06,0.99999875,0.99999875,True
+imdb-0846,IMDb,"Call me a nut, but I think this is one of the best movies ever.  ",1,Positive,17,False,19,False,0,Negative,0.62614995,0.3738501,0.62614995,False
+imdb-0847,IMDb,Great character actors Telly Savalas and Peter Boyle.  ,1,Positive,9,False,13,False,1,Positive,6.442453e-06,0.9999935,0.9999935,True
+imdb-0848,IMDb,"1 hour 54 minutes of sheer tedium, melodrama and horrible acting, a mess of a script, and a sinking feeling of GOOD LORD, WHAT WERE THEY THINKING?  ",0,Negative,32,False,37,False,0,Negative,0.91882676,0.08117328,0.91882676,True
+imdb-0849,IMDb,Lots of holes in the script.  ,0,Negative,7,False,9,False,1,Positive,0.012406883,0.9875931,0.9875931,False
+imdb-0850,IMDb,It's like a bad two hour TV movie.  ,0,Negative,9,False,13,False,0,Negative,0.9999992,7.159728e-07,0.9999992,True
+imdb-0851,IMDb,Now imagine that every single one of those decisions was made wrong.  ,0,Negative,13,False,15,False,0,Negative,0.62021154,0.37978843,0.62021154,True
+imdb-0852,IMDb,The dialogue is atrocious.  ,0,Negative,5,False,9,False,0,Negative,0.9707708,0.029229198,0.9707708,True
+imdb-0853,IMDb,The acting is beyond abysmal.  ,0,Negative,6,False,10,False,1,Positive,0.0045755883,0.9954244,0.9954244,False
+imdb-0854,IMDb,Everything stinks.  ,0,Negative,3,False,6,False,0,Negative,0.989601,0.010399076,0.989601,True
+imdb-0855,IMDb,"Trouble is, the writing and directing make it impossible to establish those things that make a movie watchable, like character, story, theme and so on.  ",0,Negative,30,False,33,False,1,Positive,0.27831745,0.7216825,0.7216825,False
+imdb-0856,IMDb,"Worse, there's an incredibly weak sub-plot thrown in that follows a little band of latter-day Mansonites as they go after a reporter who's working on a story on the anniversary of the killings.  ",0,Negative,39,False,46,False,0,Negative,0.99474704,0.0052530183,0.99474704,True
+imdb-0857,IMDb,"It's dumb and pointless, and a complete waste of time.  ",0,Negative,12,False,16,False,0,Negative,0.99807006,0.0019299072,0.99807006,True
+imdb-0858,IMDb,"In short, don't bother with this movie.  ",0,Negative,9,True,13,False,0,Negative,0.9994864,0.0005136818,0.9994864,True
+imdb-0859,IMDb,"I won't spoil it, but the ending in pretty amazing.  ",1,Positive,12,True,16,False,1,Positive,0.00024672144,0.99975324,0.99975324,True
+imdb-0860,IMDb,"The best scene in the movie is at the end, but I won't spoil it.  ",1,Positive,17,True,21,False,0,Negative,0.5603622,0.4396377,0.5603622,False
+imdb-0861,IMDb,"If there was ever an indication of a writer and a director's ability to meld two highly volatile temperaments into a seamless union of creativity, then this is it!  ",1,Positive,31,False,38,False,0,Negative,0.99913836,0.0008616664,0.99913836,False
+imdb-0862,IMDb,"The result is a powerhouse achievement, made more timely now perhaps because of our culture's disturbing fascination with celebrity, and it's distorted interpretations of fame.  ",1,Positive,28,False,34,False,0,Negative,0.8917418,0.10825811,0.8917418,False
+imdb-0863,IMDb,A film not easily forgotten.  ,1,Positive,6,True,8,False,0,Negative,0.9999929,7.0409124e-06,0.9999929,False
+imdb-0864,IMDb,"But, Kevin Spacey is an excellent, verbal tsunami as Buddy Ackerman  and totally believable because he is a great actor.  ",1,Positive,24,False,30,False,1,Positive,4.8806537e-06,0.99999505,0.99999505,True
+imdb-0865,IMDb,The scripting of the subtle comedy is unmatched by any movie in recent years.  ,1,Positive,15,False,20,False,1,Positive,0.4209575,0.57904243,0.57904243,True
+imdb-0866,IMDb,"The characters are interesting, even if a bit predictable.  ",1,Positive,11,False,13,False,1,Positive,0.06678288,0.93321705,0.93321705,True
+imdb-0867,IMDb,"Highly recommended for all ages, although the younger set will probably not appreciate some of the more subtle references, they will certainly appreciate one galley scene in particular!  ",1,Positive,31,True,33,False,0,Negative,0.9993352,0.0006647092,0.9993352,False
+imdb-0868,IMDb,Great movie!  ,1,Positive,3,False,5,False,1,Positive,1.2619785e-06,0.9999986,0.9999986,True
+imdb-0869,IMDb,Also the story and acting were weak.  ,0,Negative,8,False,10,False,0,Negative,0.99932986,0.00067007035,0.99932986,True
+imdb-0870,IMDb,"At around 4 pm I bought it, at around 8pm I started to watch, at around 8.15pm I fast forwarded the remaining film to see if there was anything left watchable for a human being with a brain... but there wasn't.  ",0,Negative,49,True,57,False,0,Negative,0.998564,0.0014359361,0.998564,True
+imdb-0871,IMDb,"Either way, it sucks.  ",0,Negative,6,False,8,False,0,Negative,0.99971783,0.00028204534,0.99971783,True
+imdb-0872,IMDb,The script is horrendously stupid.  ,0,Negative,6,False,11,False,0,Negative,0.9925088,0.0074911634,0.9925088,True
+imdb-0873,IMDb,The story starts too fast with absolutely no suspense or build-up in the slightest.  ,0,Negative,17,True,19,False,1,Positive,0.4913923,0.5086076,0.5086076,False
+imdb-0874,IMDb,Everything Captain Howdy says is either laughable or just plain stupid.  ,0,Negative,12,False,16,False,0,Negative,0.9919587,0.008041236,0.9919587,True
+imdb-0875,IMDb,What the hell kind of crap is that?!  ,0,Negative,10,False,12,False,0,Negative,0.9998992,0.00010076424,0.9998992,True
+imdb-0876,IMDb,"Then, there's the plot holes.  ",0,Negative,7,False,11,False,0,Negative,0.9994298,0.0005701592,0.9994298,True
+imdb-0877,IMDb,You could drive a semi truck into these holes!  ,0,Negative,10,False,12,False,1,Positive,0.16874065,0.83125937,0.83125937,False
+imdb-0878,IMDb,Linda Cardellini is the only thing good in this film.  ,1,Positive,11,False,15,False,1,Positive,0.0009030104,0.99909693,0.99909693,True
+imdb-0879,IMDb,She's poised and amazing.  ,1,Positive,5,False,9,False,1,Positive,1.8031638e-05,0.99998194,0.99998194,True
+imdb-0880,IMDb,Dee Snider just plain sucks.  ,0,Negative,6,False,10,False,0,Negative,0.9688301,0.031169854,0.9688301,True
+imdb-0881,IMDb,"He can't act (one of the least scary villains I have ever seen), he can't write (did he write this damn movie in his sleep?  ",0,Negative,30,True,36,False,0,Negative,0.8623337,0.13766636,0.8623337,True
+imdb-0882,IMDb,I was bored throughout the whole damn thing.  ,0,Negative,9,False,11,False,1,Positive,0.38194507,0.618055,0.618055,False
+imdb-0883,IMDb,"The acting sucks, the music sucks, the script sucks, the pacing sucks, the special FX suck, the directing sucks... basically, this movie sucks.  ",0,Negative,33,False,35,False,0,Negative,0.9995303,0.0004696744,0.9995303,True
+imdb-0884,IMDb,This film tries to be a serious and sophisticated thriller/horror flick and it fails miserably.  ,0,Negative,18,False,22,False,1,Positive,0.05247928,0.94752073,0.94752073,False
+imdb-0885,IMDb,This is probably one of the least effective and utterly unoriginal films I have ever seen in my entire life.  ,0,Negative,21,False,25,False,0,Negative,0.75881106,0.24118885,0.75881106,True
+imdb-0886,IMDb,A piece of cinematic garbage captured on celluloid.  ,0,Negative,9,False,13,False,0,Negative,0.9995569,0.00044313123,0.9995569,True
+imdb-0887,IMDb,Avoid at any and all costs.  ,0,Negative,7,False,9,False,0,Negative,0.99990577,9.420858e-05,0.99990577,True
+imdb-0888,IMDb,"At any rate this film stinks, its not funny, and Fulci should have stayed with giallo and supernatural zombie movies.  ",0,Negative,23,True,29,False,0,Negative,0.9623569,0.037643053,0.9623569,True
+imdb-0889,IMDb,Avoid this film at all costs.  ,0,Negative,7,False,9,False,0,Negative,0.99997455,2.5339219e-05,0.99997455,True
+imdb-0890,IMDb,"I don't know what happened in Season Five, what a mess.  ",0,Negative,13,True,17,False,0,Negative,0.99956214,0.00043785377,0.99956214,True
+imdb-0891,IMDb,The only consistent thread holding the series together were the amazing performances of Leni Parker and Anita LaSelva as the two Taelons in quiet idealogical conflict.  ,0,Negative,27,False,35,False,1,Positive,0.009438652,0.9905613,0.9905613,False
+imdb-0892,IMDb,Now this is a movie I really dislike.  ,0,Negative,9,False,11,False,1,Positive,0.43090853,0.5690915,0.5690915,False
+imdb-0893,IMDb,It's one of the most boring Horror movies from the 90's mainly because it starts slow and centers in a boring atmosphere.  ,0,Negative,23,False,29,False,0,Negative,0.9916682,0.008331719,0.9916682,True
+imdb-0894,IMDb,"The puppets look really cheesy , not in a good way like in the Puppet Master 80's flicks.  ",0,Negative,19,True,26,False,0,Negative,0.9992017,0.00079824834,0.9992017,True
+imdb-0895,IMDb,"The story is lame, not interesting and NEVER really explains the sinister origins of the puppets.  ",0,Negative,18,True,20,False,0,Negative,0.9828609,0.017139046,0.9828609,True
+imdb-0896,IMDb,There aren't death scenes like in previous movies and the f/x are terrible.  ,0,Negative,16,True,20,False,0,Negative,0.99995404,4.5891997e-05,0.99995404,True
+imdb-0897,IMDb,"I felt asleep the first time I watched it, so I can recommend it for insomniacs.  ",0,Negative,18,False,23,False,1,Positive,0.0006228491,0.99937713,0.99937713,False
+imdb-0898,IMDb,"The fact is, this film is a wonderful, heartwarming tale about two people chasing their dreams.  ",1,Positive,19,False,23,False,1,Positive,0.20189717,0.79810274,0.79810274,True
+imdb-0899,IMDb,"The best part about ""Nurse Betty"" is it's unpredictability.  ",1,Positive,12,False,19,False,1,Positive,0.011092436,0.98890746,0.98890746,True
+imdb-0900,IMDb,"Director Neil LaBute uses brutal violence to seperate dreams from reality, and along with the touching drama, and hilarious comedy, you can never tell what is going to happen next.  ",1,Positive,34,True,38,False,0,Negative,0.85621613,0.14378373,0.85621613,False
+imdb-0901,IMDb,"Otherwise, don't even waste your time on this.  ",0,Negative,10,True,14,False,0,Negative,0.9993176,0.00068232726,0.9993176,True
+imdb-0902,IMDb,This one just fails to create any real suspense.  ,0,Negative,10,False,12,False,1,Positive,0.0015230104,0.9984771,0.9984771,False
+imdb-0903,IMDb,"As for the killer, don't expect anything original or even remotely frightening.  ",0,Negative,14,True,18,False,1,Positive,0.022323329,0.9776767,0.9776767,False
+imdb-0904,IMDb,"There is, however, some pretty good acting (at least, for this type of film).  ",1,Positive,20,False,22,False,1,Positive,0.1425853,0.8574146,0.8574146,True
+imdb-0905,IMDb,I'm so sorry but I really can't recommend it to anyone.  ,0,Negative,12,True,18,False,1,Positive,0.060122814,0.93987715,0.93987715,False
+imdb-0906,IMDb,"One of the most boring,pointless movies I have ever seen.  ",0,Negative,13,False,15,False,0,Negative,0.9936928,0.006307146,0.9936928,True
+imdb-0907,IMDb,The secondary plot line is incomprehensible and its relation to the primary plot line is mystifying.  ,0,Negative,17,False,25,False,1,Positive,0.12593167,0.8740684,0.8740684,False
+imdb-0908,IMDb,Hated it.  ,0,Negative,3,False,5,False,0,Negative,0.9955306,0.0044693514,0.9955306,True
+imdb-0909,IMDb,This is one of the worst Sandra Bullock movie since Speed 2 But not quite that bad.  ,0,Negative,18,True,20,False,0,Negative,0.9999923,7.581693e-06,0.9999923,True
+imdb-0910,IMDb,"I don't understand how this garbage got on the shelves of the movie store, it's not even a real movie!  ",0,Negative,22,True,28,False,0,Negative,0.99998707,1.2846216e-05,0.99998707,True
+imdb-0911,IMDb,I highly doubt that anyone could ever like this trash.  ,0,Negative,11,False,13,False,0,Negative,0.9959599,0.004040028,0.9959599,True
+imdb-0912,IMDb,This is not movie-making.  ,0,Negative,7,True,9,False,0,Negative,0.9999533,4.660599e-05,0.9999533,True
+imdb-0913,IMDb,"The acting is like watching wooden puppets moving around and reading from a book, that's how bad it is.  ",0,Negative,21,False,25,False,0,Negative,0.99999315,6.7422616e-06,0.99999315,True
+imdb-0914,IMDb,"So I am here to warn you--DO NOT RENT THIS MOVIE, it is the dumbest thing you have never seen!  ",0,Negative,25,True,28,False,0,Negative,0.9941676,0.0058323997,0.9941676,True
+imdb-0915,IMDb,I saw this short film on HBO the other day and absolutely loved it.  ,1,Positive,15,False,17,False,1,Positive,0.00041811072,0.99958175,0.99958175,True
+imdb-0916,IMDb,I didn't realize how wonderful the short really is until the last two scenes.  ,1,Positive,15,True,19,False,1,Positive,0.28242812,0.7175719,0.7175719,True
+imdb-0917,IMDb,Excellent short film.  ,1,Positive,4,False,6,False,1,Positive,0.011383556,0.98861647,0.98861647,True
+imdb-0918,IMDb,"Hopefully, the director James Cox can turn the short into a feature length film with the same cast, or win us over with a whole new film.  ",1,Positive,30,False,32,False,0,Negative,0.96649414,0.033505835,0.96649414,False
+imdb-0919,IMDb,"I agree with Jessica, this movie is pretty bad.  ",0,Negative,11,False,13,False,0,Negative,0.99995536,4.4635122e-05,0.99995536,True
+imdb-0920,IMDb,"Characters are one-dimensional, even the good guys and especially the bad guys.  ",0,Negative,16,False,18,False,0,Negative,0.84631497,0.15368503,0.84631497,True
+imdb-0921,IMDb,The story line is totally predictable.  ,0,Negative,7,False,9,False,0,Negative,0.99181336,0.008186542,0.99181336,True
+imdb-0922,IMDb,"Not much dialogue, not much music, the whole film was shot as elaborately and aesthetically like a sculpture.  ",1,Positive,21,True,25,False,0,Negative,0.99994403,5.5935467e-05,0.99994403,False
+imdb-0923,IMDb,I've seen soap operas more intelligent than this movie.  ,0,Negative,10,False,14,False,1,Positive,0.21142182,0.78857815,0.78857815,False
+imdb-0924,IMDb,"Bad characters, bad story and bad acting.  ",0,Negative,9,False,11,False,0,Negative,0.9999996,3.002311e-07,0.9999996,True
+imdb-0925,IMDb,Really awful.  ,0,Negative,3,False,5,False,0,Negative,0.9971478,0.0028521393,0.9971478,True
+imdb-0926,IMDb,Not easy to watch.  ,0,Negative,5,True,7,False,1,Positive,0.0807581,0.9192419,0.9192419,False
+imdb-0927,IMDb,"Funny, clever, hip - just like Pray's previous film, Hype!  ",1,Positive,14,False,19,False,1,Positive,0.032989047,0.9670109,0.9670109,True
+imdb-0928,IMDb,It was a long time that i didn't see a so charismatic actor on screen.  ,1,Positive,16,True,20,False,0,Negative,0.9855151,0.014484931,0.9855151,False
+imdb-0929,IMDb,Paolo Sorrentino has written a wonderful story about loneliness and Tony has built one of the most unforgettable characters seen in movies in recent years.  ,1,Positive,26,False,33,False,1,Positive,0.48001176,0.51998824,0.51998824,True
+imdb-0930,IMDb,The movie is not completely perfect but 'Titta Di Girolamo' will stay with you for a long time after the vision of the movie.  ,1,Positive,27,True,32,False,0,Negative,0.999377,0.0006229265,0.999377,False
+imdb-0931,IMDb,I rate this movie 9/10.  ,1,Positive,8,False,10,False,1,Positive,0.0017891148,0.99821085,0.99821085,True
+imdb-0932,IMDb,"I do not know if this was Emilio Estevez's directorial debut, but the pacing, the interplay and development of the characters as well as some clever camera work surrounding the character Estevez plays all suggest a natural eye.  ",1,Positive,41,True,48,False,0,Negative,0.9658467,0.034153193,0.9658467,False
+imdb-0933,IMDb,The interplay between Martin and Emilio contains the same wonderful chemistry we saw in Wall Street with Martin and Charlie.  ,1,Positive,21,False,24,False,1,Positive,0.07808041,0.9219195,0.9219195,True
+imdb-0934,IMDb,"Kathy Bates is wonderful in her characters subtle desperation and escapism; a variation on her character in ""At Play In The Fields Of The Lord"".  ",1,Positive,29,False,33,False,0,Negative,0.99689853,0.0031013517,0.99689853,False
+imdb-0935,IMDb,For readers who have already seen one of Miyazaki's films: he is still in top form and made another worthwhile experience.  ,1,Positive,23,False,30,False,1,Positive,0.11539914,0.8846008,0.8846008,True
+imdb-0936,IMDb,"It never condescends, all the characters have good genuine hearts and believable problems.  ",1,Positive,15,True,22,False,1,Positive,0.08533694,0.914663,0.914663,True
+imdb-0937,IMDb,The two main characters may be two of the most believable children I ever saw put on screen.  ,1,Positive,19,False,23,False,0,Negative,0.99951696,0.0004830894,0.99951696,False
+imdb-0938,IMDb,"They are so easy to love, but even more easy to identify with.  ",1,Positive,15,False,17,False,1,Positive,6.272916e-07,0.99999934,0.99999934,True
+imdb-0939,IMDb,This movie is great--especially if you enjoy visual arts.  ,1,Positive,13,False,15,False,1,Positive,7.4587825e-07,0.9999992,0.9999992,True
+imdb-0940,IMDb,The scenery that the two daughters paint and photograph are beautiful.  ,1,Positive,12,False,14,False,1,Positive,0.004269404,0.9957306,0.9957306,True
+imdb-0941,IMDb,The story is also both funny and poignant at times.  ,1,Positive,11,False,14,False,0,Negative,0.93972975,0.06027015,0.93972975,False
+imdb-0942,IMDb,"People who like European films and ""art movies"" will like this movie.  ",1,Positive,15,False,17,False,0,Negative,0.97941077,0.020589232,0.97941077,False
+imdb-0943,IMDb,This is truly an art movie--it actually has a lot of art in it.  ,1,Positive,18,False,20,False,1,Positive,0.020540703,0.9794593,0.9794593,True
+imdb-0944,IMDb,Go rent it.  ,1,Positive,4,False,6,False,1,Positive,0.22603212,0.77396786,0.77396786,True
+imdb-0945,IMDb,"However, after finally watching this film, I realized that not only had I had a closed mind to the brilliance it depicts, I also found myself watching it over and over again.  ",1,Positive,36,True,38,False,0,Negative,0.99936354,0.0006363737,0.99936354,False
+imdb-0946,IMDb,"It's the one movie that never ceases to interest me, simply because it keeps me alert, as I try to attempt to decipher it's meanings.  ",1,Positive,28,True,37,False,0,Negative,0.9744642,0.025535751,0.9744642,False
+imdb-0947,IMDb,Brilliance indeed.  ,1,Positive,3,False,5,False,0,Negative,0.6203225,0.37967744,0.6203225,False
+imdb-0948,IMDb,"But if you liked movies like The Matrix (and better yet, their sequels) I think you'll appreciate the thought provoking, mindblowing experience this film will give you.  ",1,Positive,32,False,39,False,1,Positive,0.3844777,0.61552227,0.61552227,True
+imdb-0949,IMDb,Think of the film being like a dream.  ,1,Positive,9,False,11,False,0,Negative,0.99386513,0.006134914,0.99386513,False
+imdb-0950,IMDb,Simply beautiful.  ,1,Positive,3,False,5,False,1,Positive,0.0027838622,0.9972161,0.9972161,True
+imdb-0951,IMDb,Both Rickman and Stowe play their roles to the hilt in this tale of a childrens' book writer who-- maybe?-- has written a subversive tract.  ,1,Positive,32,False,39,False,0,Negative,0.8928378,0.10716225,0.8928378,False
+imdb-0952,IMDb,"It's a gloriously fun, fast paced and fairly accurate portrayal of the night of a raver.  ",1,Positive,18,False,24,False,1,Positive,0.0045805057,0.99541944,0.99541944,True
+imdb-0953,IMDb,It presents a idyllic yet serious portrayal of the ups and downs of the characters lives.  ,1,Positive,17,False,21,False,1,Positive,0.4216915,0.5783084,0.5783084,True
+imdb-0954,IMDb,"Just whatever you do, avoid ""Groove"" as its the antithesis of all that is good about Human Traffic.  ",0,Negative,22,False,25,False,0,Negative,0.94676936,0.053230707,0.94676936,True
+imdb-0955,IMDb,"It's too bad that everyone else involved didn't share Crowe's level of dedication to quality, for if they did, we'd have a far better film on our hands than this sub-par mess.  ",0,Negative,37,True,47,False,0,Negative,0.99999243,7.5490752e-06,0.99999243,True
+imdb-0956,IMDb,The movie seemed a little slow at first.  ,0,Negative,9,False,11,False,0,Negative,0.9999972,2.7834312e-06,0.9999972,True
+imdb-0957,IMDb,But it picked up speed and got right to the point.  ,1,Positive,12,False,14,False,0,Negative,0.99394023,0.0060597677,0.99394023,False
+imdb-0958,IMDb,"It showed exactly how the government and the scientist argued for humanity and the reasons of the ""gadget"".  ",1,Positive,21,False,24,False,1,Positive,0.43829948,0.56170046,0.56170046,True
+imdb-0959,IMDb,I enjoyed it.  ,1,Positive,4,False,6,False,1,Positive,0.0011196218,0.99888027,0.99888027,True
+imdb-0960,IMDb,I have recommended it to friends.  ,1,Positive,7,False,9,False,1,Positive,0.096196644,0.9038033,0.9038033,True
+imdb-0961,IMDb,I was particularly pleased with the acting ability of Dwight Schultz.  ,1,Positive,12,False,14,False,1,Positive,0.44354746,0.5564526,0.5564526,True
+imdb-0962,IMDb,"Both actors truly understand and become their particular character, delivering a convincing, sincere performance.  ",1,Positive,17,False,19,False,0,Negative,0.98698676,0.0130132,0.98698676,False
+imdb-0963,IMDb,"Their on-screen chemistry, critical to the entire film, is genuine.  ",1,Positive,15,False,17,False,1,Positive,0.08636745,0.9136326,0.9136326,True
+imdb-0964,IMDb,"The film's dialogue is natural, real to life.  ",1,Positive,10,False,14,False,1,Positive,0.2234882,0.7765118,0.7765118,True
+imdb-0965,IMDb,"The writer, Gorman Bechard, undoubtedly did his homework because all references are industry and character-age appropriate.  ",1,Positive,21,False,25,False,1,Positive,0.023968175,0.97603184,0.97603184,True
+imdb-0966,IMDb,The incredible soundtrack truly captures the essence of the film.  ,1,Positive,11,False,13,False,1,Positive,0.0273767,0.97262335,0.97262335,True
+imdb-0967,IMDb,"Each track commands sentiment, actually contributing to the scenes and characters.  ",1,Positive,13,False,15,False,1,Positive,0.05055334,0.9494467,0.9494467,True
+imdb-0968,IMDb,Definitely worth seeing it's the sort of thought provoking film that forces you to question your own threshold of loneliness.  ,1,Positive,21,False,26,False,1,Positive,0.0033809426,0.9966189,0.9966189,True
+imdb-0969,IMDb,"Hayao Miyazaki's latest and eighth film for Studio Ghibili, ""Gake No Ue No Ponyo"" (Ponyo on the Cliff by the Sea) is a wonderfully fun and imaginative look at childhood.  ",1,Positive,36,True,51,False,0,Negative,0.99621403,0.0037860586,0.99621403,False
+imdb-0970,IMDb,"At a time when it seems that film animation has been dominated by Disney/Pixar's CGI masterpieces, it is both refreshing and comforting to know that Miyazaki is still relying on traditional hand-drawn animation to tell his charming and enchanting stories.  ",1,Positive,46,False,58,False,1,Positive,0.20429681,0.7957031,0.7957031,True
+imdb-0971,IMDb,Enough can not be said of the remarkable animation in this film.  ,1,Positive,13,True,15,False,0,Negative,0.9877423,0.012257665,0.9877423,False
+imdb-0972,IMDb,The art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.  ,1,Positive,18,False,24,False,1,Positive,0.036052547,0.9639474,0.9639474,True
+imdb-0973,IMDb,"If you act in such a film, you should be glad that you're gonna drift away from earth as far as possible!  ",0,Negative,24,False,28,False,1,Positive,4.0989256e-05,0.99995893,0.99995893,False
+imdb-0974,IMDb,"This one wants to surf on the small wave of space movies in 1998 (Deep Impact and Armageddon), and this one fails everywhere.  ",0,Negative,27,False,31,False,0,Negative,0.71640015,0.28359973,0.71640015,True
+imdb-0975,IMDb,If you haven't choked in your own vomit by the end (by all the cheap drama and worthless dialogue) you've must have bored yourself to death with this waste of time.  ,0,Negative,34,True,40,False,0,Negative,0.8290401,0.17095993,0.8290401,True
+imdb-0976,IMDb,"Still, it makes up for all of this with a super ending that depicts a great sea vessel being taken out by the mighty frost.  ",1,Positive,27,False,29,False,1,Positive,0.00012262313,0.99987745,0.99987745,True
+imdb-0977,IMDb,"Just consider the excellent story, solid acting and look of the film as added bonuses.  ",1,Positive,17,False,19,False,1,Positive,0.031644456,0.9683554,0.9683554,True
+imdb-0978,IMDb,"Instead, we got a bore fest about a whiny, spoiled brat babysitting.  ",0,Negative,15,False,21,False,0,Negative,0.95273006,0.047269985,0.95273006,True
+imdb-0979,IMDb,"Then I watched it again two Sundays ago (March 20th, 2005) and I began to really enjoy it and this time I taped the entire thing.  ",1,Positive,30,False,32,False,0,Negative,0.96212626,0.03787369,0.96212626,False
+imdb-0980,IMDb,It is a very well acted and done TV Movie.  ,1,Positive,11,False,13,False,1,Positive,0.0005080751,0.9994919,0.9994919,True
+imdb-0981,IMDb,Judith Light is one of my favorite actresses and I think she does a superb job in this film!  ,1,Positive,20,False,22,False,1,Positive,0.019455483,0.9805445,0.9805445,True
+imdb-0982,IMDb,I keep watching it over and over.  ,1,Positive,8,False,10,False,0,Negative,0.975045,0.024954986,0.975045,False
+imdb-0983,IMDb,"It's a sad movie, but very good.  ",1,Positive,9,False,13,False,1,Positive,0.0026622762,0.99733776,0.99733776,True
+imdb-0984,IMDb,"If you have not seen this movie, I definitely recommend it!  ",1,Positive,13,True,15,False,1,Positive,0.020083552,0.9799164,0.9799164,True
+imdb-0985,IMDb,"She is as lovely as usual, this cutie!  ",1,Positive,10,False,13,False,1,Positive,0.12489602,0.875104,0.875104,True
+imdb-0986,IMDb,Still it's quite interesting and entertaining to follow.  ,1,Positive,9,False,13,False,1,Positive,0.00025888707,0.9997411,0.9997411,True
+imdb-0987,IMDb,;) Recommend with confidence!  ,1,Positive,6,False,8,False,1,Positive,0.00062387355,0.99937606,0.99937606,True
+imdb-0988,IMDb,This movie is well-balanced with comedy and drama and I thoroughly enjoyed myself.  ,1,Positive,16,False,18,False,1,Positive,0.0013827824,0.99861723,0.99861723,True
+imdb-0989,IMDb,It was a riot to see Hugo Weaving play a sex-obsessed gay real estate salesman who uses his clients' houses for his trysts with the flaming Darren (Tom Hollander).  ,1,Positive,35,False,39,False,0,Negative,0.86006844,0.13993159,0.86006844,False
+imdb-0990,IMDb,":) Anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.  ",1,Positive,18,False,21,False,0,Negative,0.6721362,0.32786378,0.6721362,False
+imdb-0991,IMDb,"The opening sequence of this gem is a classic, and the cat n mouse games that follow are a delight to watch.  ",1,Positive,24,False,26,False,1,Positive,0.033660114,0.9663399,0.9663399,True
+imdb-0992,IMDb,Fans of the genre will be in heaven.  ,1,Positive,9,False,11,False,1,Positive,0.3301449,0.6698551,0.6698551,True
+imdb-0993,IMDb,Lange had become a great actress.  ,1,Positive,7,False,9,False,1,Positive,6.7072193e-07,0.9999992,0.9999992,True
+imdb-0994,IMDb,It looked like a wonderful story.  ,1,Positive,7,False,9,False,1,Positive,0.013565581,0.9864344,0.9864344,True
+imdb-0995,IMDb,I never walked out of a movie faster.  ,0,Negative,9,True,11,False,0,Negative,0.99388504,0.0061149835,0.99388504,True
+imdb-0996,IMDb,I just got bored watching Jessice Lange take her clothes off!  ,0,Negative,12,False,15,False,0,Negative,0.999582,0.00041786846,0.999582,True
+imdb-0997,IMDb,"Unfortunately, any virtue in this film's production work was lost on a regrettable script.  ",0,Negative,16,False,21,False,0,Negative,0.9998411,0.00015893464,0.9998411,True
+imdb-0998,IMDb,"In a word, it is embarrassing.  ",0,Negative,8,False,10,False,0,Negative,0.85577714,0.14422292,0.85577714,True
+imdb-0999,IMDb,Exceptionally bad!  ,0,Negative,3,False,5,False,0,Negative,0.99999344,6.5580753e-06,0.99999344,True
+imdb-1000,IMDb,All in all its an insult to one's intelligence and a huge waste of money.  ,0,Negative,16,False,20,False,0,Negative,0.9999509,4.9052738e-05,0.9999509,True

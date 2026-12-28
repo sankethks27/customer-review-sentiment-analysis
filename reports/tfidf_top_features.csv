@@ -1,0 +1,51 @@
+feature,coefficient,direction
+word__not,-4.549744834472598,Negative
+char__ no,-2.8755461372141955,Negative
+char__not,-2.832392377210517,Negative
+word__bad,-2.7030063066186125,Negative
+char__not ,-2.6738718773814747,Negative
+char__ not,-2.6718313736520813,Negative
+word__poor,-2.5510680961823526,Negative
+char__ not ,-2.5205179656501735,Negative
+char__ot ,-2.1122607876212167,Negative
+word__worst,-1.9442056999760915,Negative
+word__the battery,-1.9197449714056893,Negative
+word__at,-1.8434386647184098,Negative
+char__ un,-1.7673507538803876,Negative
+char__n't,-1.6443543581880673,Negative
+char__'t ,-1.6094135831235346,Negative
+char__n't ,-1.6094135831235346,Negative
+word__slow,-1.5104118101438904,Negative
+word__wasn't,-1.475149525313955,Negative
+char__ted ,-1.4601942136139867,Negative
+word__if,-1.4284018221835295,Negative
+char__ bad,-1.419563910399968,Negative
+char__bad,-1.419563910399968,Negative
+char__ wa,-1.4111865418955039,Negative
+word__the worst,-1.3917482941996642,Negative
+char__ poo,-1.3744640153696113,Negative
+word__great,4.341098256618809,Positive
+word__good,3.398956262036095,Positive
+word__nice,2.370476416494383,Positive
+char__rea,2.2518358261453977,Positive
+char__great,2.2097686399430514,Positive
+word__love,2.1846664295724283,Positive
+char__reat,2.17455929692541,Positive
+word__the best,2.129163371258728,Positive
+char__gre,2.0811213819532015,Positive
+char__ gre,2.0342606748371947,Positive
+char__grea,1.9865607932429377,Positive
+char__ grea,1.9828542409922612,Positive
+char__goo,1.9705799951086593,Positive
+char__good,1.9705799951086593,Positive
+char__ goo,1.9632847511594105,Positive
+char__ good,1.9632847511594105,Positive
+word__best,1.9439993732471534,Positive
+word__works,1.921250126060755,Positive
+word__and,1.902661619317289,Positive
+char__reat ,1.8929339848744442,Positive
+word__amazing,1.8759420179327744,Positive
+word__all the,1.8344625969025419,Positive
+word__easy,1.7788398775555627,Positive
+char__best ,1.7142774460820243,Positive
+word__awesome,1.654789921904193,Positive

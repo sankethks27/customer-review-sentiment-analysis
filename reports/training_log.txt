@@ -1,0 +1,75 @@
+TFIDF VALIDATION {'model': 'tfidf_logistic', 'accuracy': 0.825503355704698, 'balanced_accuracy': 0.825503355704698, 'macro_f1': 0.8254719106185521, 'positive_precision': 0.8344827586206897, 'positive_recall': 0.8120805369127517, 'negative_recall': 0.8389261744966443, 'roc_auc': 0.920318904553849, 'average_precision': 0.9280629558790592, 'log_loss': 0.3579687605669489, 'parameters': 23007, 'trainable_parameters': 23007, 'best_epoch': 0} C 8.0
+TRAIN text_cnn: trainable parameters 211090; max epochs 12
+Epoch 1/12
+22/22 - 6s - 277ms/step - accuracy: 0.5595 - loss: 0.6874 - val_accuracy: 0.7013 - val_loss: 0.6678 - val_macro_f1: 0.6967
+Epoch 2/12
+22/22 - 27s - 1s/step - accuracy: 0.7830 - loss: 0.6003 - val_accuracy: 0.7852 - val_loss: 0.5200 - val_macro_f1: 0.7851
+Epoch 3/12
+22/22 - 19s - 880ms/step - accuracy: 0.8897 - loss: 0.3573 - val_accuracy: 0.8255 - val_loss: 0.3843 - val_macro_f1: 0.8255
+Epoch 4/12
+22/22 - 2s - 99ms/step - accuracy: 0.9603 - loss: 0.1435 - val_accuracy: 0.8289 - val_loss: 0.4174 - val_macro_f1: 0.8289
+Epoch 5/12
+22/22 - 2s - 97ms/step - accuracy: 0.9870 - loss: 0.0599 - val_accuracy: 0.8423 - val_loss: 0.4599 - val_macro_f1: 0.8421
+Epoch 6/12
+22/22 - 2s - 96ms/step - accuracy: 0.9921 - loss: 0.0308 - val_accuracy: 0.8423 - val_loss: 0.5189 - val_macro_f1: 0.8421
+Epoch 7/12
+22/22 - 1s - 53ms/step - accuracy: 1.0000 - loss: 0.0104 - val_accuracy: 0.8557 - val_loss: 0.5389 - val_macro_f1: 0.8557
+Epoch 8/12
+22/22 - 1s - 44ms/step - accuracy: 1.0000 - loss: 0.0051 - val_accuracy: 0.8591 - val_loss: 0.5589 - val_macro_f1: 0.8591
+Epoch 9/12
+22/22 - 1s - 51ms/step - accuracy: 1.0000 - loss: 0.0034 - val_accuracy: 0.8557 - val_loss: 0.5834 - val_macro_f1: 0.8557
+Epoch 10/12
+22/22 - 2s - 88ms/step - accuracy: 1.0000 - loss: 0.0020 - val_accuracy: 0.8624 - val_loss: 0.6085 - val_macro_f1: 0.8624
+Epoch 11/12
+22/22 - 3s - 121ms/step - accuracy: 1.0000 - loss: 0.0018 - val_accuracy: 0.8658 - val_loss: 0.6330 - val_macro_f1: 0.8658
+Epoch 12/12
+22/22 - 2s - 72ms/step - accuracy: 1.0000 - loss: 0.0016 - val_accuracy: 0.8658 - val_loss: 0.6523 - val_macro_f1: 0.8658
+VALIDATION {'model': 'text_cnn', 'accuracy': 0.8657718120805369, 'balanced_accuracy': 0.8657718120805369, 'macro_f1': 0.8657657657657658, 'positive_precision': 0.8707482993197279, 'positive_recall': 0.8590604026845637, 'negative_recall': 0.87248322147651, 'roc_auc': 0.916039818026215, 'average_precision': 0.9187221120384613, 'log_loss': 0.6329968606664059, 'parameters': 211090, 'trainable_parameters': 211090, 'best_epoch': 11}
+Verified 37 pretrained encoder tensors and official LFS SHA256
+TRAIN bert_frozen: trainable parameters 8386; max epochs 6
+Epoch 1/6
+22/22 - 16s - 720ms/step - accuracy: 0.5371 - loss: 0.7026 - val_accuracy: 0.6711 - val_loss: 0.6243 - val_macro_f1: 0.6706
+Epoch 2/6
+22/22 - 42s - 2s/step - accuracy: 0.6893 - loss: 0.5985 - val_accuracy: 0.7617 - val_loss: 0.5636 - val_macro_f1: 0.7617
+Epoch 3/6
+22/22 - 8s - 364ms/step - accuracy: 0.7231 - loss: 0.5541 - val_accuracy: 0.7550 - val_loss: 0.5370 - val_macro_f1: 0.7547
+Epoch 4/6
+22/22 - 7s - 329ms/step - accuracy: 0.7477 - loss: 0.5196 - val_accuracy: 0.7416 - val_loss: 0.5221 - val_macro_f1: 0.7406
+Epoch 5/6
+22/22 - 7s - 298ms/step - accuracy: 0.7657 - loss: 0.5026 - val_accuracy: 0.7584 - val_loss: 0.5037 - val_macro_f1: 0.7584
+Epoch 6/6
+22/22 - 47s - 2s/step - accuracy: 0.7736 - loss: 0.4906 - val_accuracy: 0.7617 - val_loss: 0.4990 - val_macro_f1: 0.7616
+VALIDATION {'model': 'bert_frozen', 'accuracy': 0.761744966442953, 'balanced_accuracy': 0.761744966442953, 'macro_f1': 0.7617208176136043, 'positive_precision': 0.756578947368421, 'positive_recall': 0.7718120805369127, 'negative_recall': 0.7516778523489933, 'roc_auc': 0.7864510607630287, 'average_precision': 0.8042636248993349, 'log_loss': 0.5636344511927336, 'parameters': 4377794, 'trainable_parameters': 8386, 'best_epoch': 2}
+TRAIN bert_finetuned: trainable parameters 206658; max epochs 8
+Epoch 1/8
+22/22 - 14s - 636ms/step - accuracy: 0.6720 - loss: 0.6127 - val_accuracy: 0.7483 - val_loss: 0.5501 - val_macro_f1: 0.7482
+Epoch 2/8
+22/22 - 6s - 287ms/step - accuracy: 0.7001 - loss: 0.5795 - val_accuracy: 0.7752 - val_loss: 0.5364 - val_macro_f1: 0.7746
+Epoch 3/8
+22/22 - 7s - 329ms/step - accuracy: 0.7138 - loss: 0.5588 - val_accuracy: 0.7752 - val_loss: 0.5162 - val_macro_f1: 0.7751
+Epoch 4/8
+22/22 - 8s - 379ms/step - accuracy: 0.7239 - loss: 0.5405 - val_accuracy: 0.7718 - val_loss: 0.5043 - val_macro_f1: 0.7716
+Epoch 5/8
+22/22 - 17s - 793ms/step - accuracy: 0.7340 - loss: 0.5264 - val_accuracy: 0.7785 - val_loss: 0.4914 - val_macro_f1: 0.7785
+Epoch 6/8
+22/22 - 10s - 458ms/step - accuracy: 0.7635 - loss: 0.4981 - val_accuracy: 0.8054 - val_loss: 0.4773 - val_macro_f1: 0.8051
+Epoch 7/8
+22/22 - 11s - 509ms/step - accuracy: 0.7650 - loss: 0.4954 - val_accuracy: 0.8087 - val_loss: 0.4683 - val_macro_f1: 0.8086
+Epoch 8/8
+22/22 - 6s - 284ms/step - accuracy: 0.7801 - loss: 0.4758 - val_accuracy: 0.8087 - val_loss: 0.4593 - val_macro_f1: 0.8087
+VALIDATION {'model': 'bert_finetuned', 'accuracy': 0.8087248322147651, 'balanced_accuracy': 0.8087248322147651, 'macro_f1': 0.8086709694860271, 'positive_precision': 0.8194444444444444, 'positive_recall': 0.7919463087248322, 'negative_recall': 0.825503355704698, 'roc_auc': 0.8625287149227512, 'average_precision': 0.8785397128346744, 'log_loss': 0.45930093865943367, 'parameters': 4377794, 'trainable_parameters': 206658, 'best_epoch': 8}
+SELECTED ON VALIDATION text_cnn
+MAIN TEST
+          model  accuracy  balanced_accuracy  macro_f1  positive_precision  positive_recall  negative_recall  roc_auc  average_precision  log_loss
+   class_prior  0.500000           0.500000  0.333333            0.000000         0.000000         1.000000 0.500000           0.500000  0.693150
+tfidf_logistic  0.812081           0.812081  0.812072            0.807947         0.818792         0.805369 0.901446           0.909744  0.395939
+      text_cnn  0.802013           0.802013  0.802011            0.800000         0.805369         0.798658 0.907301           0.910165  0.666421
+   bert_frozen  0.664430           0.664430  0.664369            0.668966         0.651007         0.677852 0.747579           0.765619  0.590313
+bert_finetuned  0.768456           0.768456  0.768140            0.789855         0.731544         0.805369 0.821675           0.852556  0.527392
+EXTERNAL IMDb
+          model  accuracy  balanced_accuracy  macro_f1  positive_precision  positive_recall  negative_recall  roc_auc  average_precision  log_loss
+   class_prior  0.500000           0.500000  0.333333            0.000000         0.000000         1.000000 0.500000           0.500000  0.693150
+tfidf_logistic  0.737952           0.737952  0.735119            0.800000         0.634538         0.841365 0.809967           0.824794  0.556805
+      text_cnn  0.734940           0.734940  0.733974            0.767123         0.674699         0.795181 0.808295           0.812450  1.091416
+   bert_frozen  0.678715           0.678715  0.678461            0.669202         0.706827         0.650602 0.747796           0.763447  0.595658
+bert_finetuned  0.726908           0.726908  0.723535            0.791237         0.616466         0.837349 0.813180           0.832636  0.545249

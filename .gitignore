@@ -1,0 +1,48 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Model caches
+.cache/
+huggingface_cache/
+
+# Training logs
+logs/
+tensorboard_logs/
+wandb/
+
+# Complete project archive
+Phase_21_Project_20_Customer_Review_Sentiment_Analysis.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+Thumbs.db
+.DS_Store

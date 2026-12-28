@@ -1,0 +1,5 @@
+row_id,source,text,label,sentiment,word_count,negation_present,bert_tokens_including_special,bert_truncated,predicted_label,predicted_sentiment,probability_negative,probability_positive,confidence,correct
+amazon-0400,Amazon,Still Waiting...... I'm sure this item would work well.. if I ever recieve it!,0,Negative,23,False,29,False,0,Negative,0.9991753,0.0008247478,0.9991753,True
+amazon-0809,Amazon,2 thumbs up to this seller,1,Positive,6,False,8,False,1,Positive,0.010764273,0.98923564,0.98923564,True
+yelp-0731,Yelp,"The food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0,Negative,23,False,27,False,0,Negative,0.86749023,0.13250974,0.86749023,True
+yelp-0031,Yelp,"Also there are combos like a burger, fries, and beer for 23 which is a decent deal.",1,Positive,20,False,23,False,0,Negative,0.8414453,0.15855475,0.8414453,False

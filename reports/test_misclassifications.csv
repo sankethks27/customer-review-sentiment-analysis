@@ -1,0 +1,60 @@
+row_id,source,text,label,sentiment,word_count,negation_present,bert_tokens_including_special,bert_truncated,predicted_label,predicted_sentiment,probability_negative,probability_positive,confidence,correct
+amazon-0356,Amazon,"The loudspeaker option is great, the bumpers with the lights is very ... appealing.",0,Negative,18,False,24,False,1,Positive,2.0177886e-06,0.9999979,0.9999979,False
+yelp-0174,Yelp,"Lordy, the Khao Soi is a dish that is not to be missed for curry lovers!",1,Positive,18,True,24,False,0,Negative,0.99971604,0.00028391177,0.99971604,False
+amazon-0895,Amazon,This product is very High quality Chinese CRAP!!!!!!,0,Negative,14,False,16,False,1,Positive,0.0002872038,0.9997127,0.9997127,False
+amazon-0705,Amazon,So just beware.,0,Negative,4,False,7,False,1,Positive,0.0003553768,0.9996447,0.9996447,False
+amazon-0024,Amazon,I have yet to run this new battery below two bars and that's three days without charging.,1,Positive,18,False,22,False,0,Negative,0.999644,0.00035603278,0.999644,False
+yelp-0880,Yelp,"Now the burgers aren't as good, the pizza which used to be amazing is doughy and flavorless.",0,Negative,19,True,26,False,1,Positive,0.00048645082,0.9995135,0.9995135,False
+yelp-0659,Yelp,It was just not a fun experience.,1,Positive,8,True,10,False,0,Negative,0.99879014,0.001209827,0.99879014,False
+amazon-0538,Amazon,"Small, sleek, impressive looking, practical setup with ample storage in place.",1,Positive,15,False,17,False,0,Negative,0.9982841,0.0017158622,0.9982841,False
+yelp-0608,Yelp,I just wanted to leave.,0,Negative,6,False,8,False,1,Positive,0.0022921283,0.9977078,0.9977078,False
+yelp-0259,Yelp,They know how to make them here.,1,Positive,8,False,10,False,0,Negative,0.9970206,0.0029792755,0.9970206,False
+yelp-0801,Yelp,I'm super pissd.,0,Negative,4,False,9,False,1,Positive,0.003676809,0.99632317,0.99632317,False
+yelp-0677,Yelp,I can't wait to go back.,1,Positive,7,True,11,False,0,Negative,0.9942985,0.005701551,0.9942985,False
+yelp-0732,Yelp,Ryan's Bar is definitely one Edinburgh establishment I won't be revisiting.,0,Negative,12,True,20,False,1,Positive,0.0064586443,0.99354136,0.99354136,False
+amazon-0636,Amazon,im surprised this is a good quality car charger and there's not much reviews about it.,1,Positive,17,True,22,False,0,Negative,0.9882546,0.01174538,0.9882546,False
+yelp-0207,Yelp,I've lived here since 1979 and this was the first (and last) time I've stepped foot into this place.,0,Negative,22,False,28,False,1,Positive,0.020867852,0.9791322,0.9791322,False
+amazon-0951,Amazon,It is a joy to use.,1,Positive,7,False,9,False,0,Negative,0.97635794,0.023642013,0.97635794,False
+yelp-0426,Yelp,No complaints!,1,Positive,3,True,5,False,0,Negative,0.9713935,0.02860642,0.9713935,False
+amazon-0580,Amazon,Due to this happening on every call I was forced to stop using this headset.,0,Negative,16,False,19,False,1,Positive,0.036833026,0.96316695,0.96316695,False
+yelp-0491,Yelp,I will be back many times soon.,1,Positive,8,False,10,False,0,Negative,0.95808977,0.041910194,0.95808977,False
+yelp-0532,Yelp,This place is two thumbs up....way up.,1,Positive,13,False,15,False,0,Negative,0.95692515,0.04307499,0.95692515,False
+amazon-0641,Amazon,"Performed awful -- muffled, tinny incoming sound and severe echo for those on the other end of the call.",0,Negative,22,False,25,False,1,Positive,0.047177553,0.9528224,0.9528224,False
+yelp-0440,Yelp,"If you're not familiar, check it out.",1,Positive,9,True,13,False,0,Negative,0.9516919,0.048308194,0.9516919,False
+amazon-0273,Amazon,Unreliable - I'm giving up.,0,Negative,6,False,10,False,1,Positive,0.054851253,0.94514877,0.94514877,False
+amazon-0633,Amazon,I did not have any problem with this item and would order it again if needed.,1,Positive,17,True,19,False,0,Negative,0.9407401,0.059259843,0.9407401,False
+amazon-0669,Amazon,Much less than the jawbone I was going to replace it with.,1,Positive,13,False,16,False,0,Negative,0.9393991,0.06060081,0.9393991,False
+amazon-0560,Amazon,"None of it works, just don't buy it.",0,Negative,10,True,14,False,1,Positive,0.06629914,0.9337009,0.9337009,False
+yelp-0868,Yelp,"For sushi on the Strip, this is the place to go.",1,Positive,13,False,16,False,0,Negative,0.9152402,0.08475978,0.9152402,False
+amazon-0184,Amazon,"I have this phone and it is a thorn in my side, I really abhor it.",0,Negative,18,False,21,False,1,Positive,0.086236596,0.91376334,0.91376334,False
+yelp-0858,Yelp,Some may say this buffet is pricey but I think you get what you pay for and this place you are getting quite a lot!,1,Positive,26,False,29,False,0,Negative,0.906231,0.09376895,0.906231,False
+amazon-0220,Amazon,I'm still infatuated with this phone.,1,Positive,7,False,13,False,0,Negative,0.9007603,0.09923979,0.9007603,False
+yelp-0139,Yelp,"He was extremely rude and really, there are so many other restaurants I would love to dine at during a weekend in Vegas.",0,Negative,25,False,28,False,1,Positive,0.10188547,0.89811456,0.89811456,False
+yelp-0021,Yelp,The Burrittos Blah!,0,Negative,4,False,8,False,1,Positive,0.109519884,0.89048016,0.89048016,False
+yelp-0172,Yelp,"This really is how Vegas fine dining used to be, right down to the menus handed to the ladies that have no prices listed.",1,Positive,26,True,29,False,0,Negative,0.8780636,0.12193638,0.8780636,False
+amazon-0707,Amazon,So anyone near you will hear part of your conversation.,0,Negative,11,False,13,False,1,Positive,0.12272778,0.87727225,0.87727225,False
+amazon-0647,Amazon,Phone is sturdy as all nokia bar phones are.,1,Positive,10,False,12,False,0,Negative,0.87519795,0.12480212,0.87519795,False
+amazon-0351,Amazon,Were JERKS on the phone.,0,Negative,6,False,9,False,1,Positive,0.1304221,0.8695779,0.8695779,False
+yelp-0939,Yelp,"The meat was pretty dry, I had the sliced brisket and pulled pork.",0,Negative,15,False,18,False,1,Positive,0.13951202,0.860488,0.860488,False
+yelp-0260,Yelp,very tough and very short on flavor!,0,Negative,8,False,10,False,1,Positive,0.14090021,0.8590998,0.8590998,False
+yelp-0031,Yelp,"Also there are combos like a burger, fries, and beer for 23 which is a decent deal.",1,Positive,20,False,23,False,0,Negative,0.8414453,0.15855475,0.8414453,False
+yelp-0520,Yelp,"Point your finger at any item on the menu, order it and you won't be disappointed.",1,Positive,18,True,22,False,0,Negative,0.84038275,0.15961722,0.84038275,False
+amazon-0322,Amazon,I ordered this product first and was unhappy with it immediately.,0,Negative,12,False,14,False,1,Positive,0.19226341,0.80773664,0.80773664,False
+amazon-0379,Amazon,"Clear Skype Calls, Long Battery Life, Long Range.",1,Positive,11,False,14,False,0,Negative,0.7929807,0.20701928,0.7929807,False
+yelp-0524,Yelp,first time there and might just be the last.,0,Negative,10,False,12,False,1,Positive,0.21348912,0.7865108,0.7865108,False
+amazon-0370,Amazon,I was looking for this headset for a long time and now that I've got it I couldn't be happier.,1,Positive,21,True,28,False,0,Negative,0.7862173,0.21378262,0.7862173,False
+yelp-0912,Yelp,"Very, very sad.",0,Negative,5,False,7,False,1,Positive,0.21468605,0.7853139,0.7853139,False
+amazon-0117,Amazon,i got this phone around the end of may and i'm completely unhappy with it.,0,Negative,16,False,20,False,1,Positive,0.2196853,0.78031474,0.78031474,False
+amazon-0475,Amazon,The delivery was on time.,1,Positive,6,False,8,False,0,Negative,0.77782446,0.2221756,0.77782446,False
+yelp-0130,Yelp,"Definitely worth venturing off the strip for the pork belly, will return next time I'm in Vegas.",1,Positive,19,False,24,False,0,Negative,0.7631209,0.2368791,0.7631209,False
+amazon-0100,Amazon,I'm very disappointed with my decision.,0,Negative,7,False,11,False,1,Positive,0.27580428,0.72419566,0.72419566,False
+yelp-0033,Yelp,I found this place by accident and I could not be happier.,1,Positive,13,True,15,False,0,Negative,0.70349824,0.29650167,0.70349824,False
+amazon-0035,Amazon,Car charger as well as AC charger are included to make sure you never run out of juice.Highy recommended,1,Positive,21,True,26,False,0,Negative,0.68971545,0.31028455,0.68971545,False
+yelp-0617,Yelp,My friend did not like his Bloody Mary.,0,Negative,9,True,11,False,1,Positive,0.31274843,0.68725157,0.68725157,False
+yelp-0697,Yelp,"We had so much to say about the place before we walked in that he expected it to be amazing, but was quickly disappointed.",0,Negative,26,False,28,False,1,Positive,0.35067856,0.64932156,0.64932156,False
+yelp-0670,Yelp,Google mediocre and I imagine Smashburger will pop up.,0,Negative,10,False,16,False,1,Positive,0.3554785,0.6445215,0.6445215,False
+yelp-0814,Yelp,It was packed!!,0,Negative,5,False,7,False,1,Positive,0.36412743,0.6358724,0.6358724,False
+yelp-0550,Yelp,My boyfriend and I came here for the first time on a recent trip to Vegas and could not have been more pleased with the quality of food and service.,1,Positive,31,True,33,False,0,Negative,0.6309952,0.36900476,0.6309952,False
+amazon-0847,Amazon,Used and dirty.,0,Negative,4,False,6,False,1,Positive,0.38886586,0.6111341,0.6111341,False
+yelp-0841,Yelp,"for 40 bucks a head, i really expect better food.",0,Negative,12,False,14,False,1,Positive,0.4333875,0.56661254,0.56661254,False
+yelp-0842,Yelp,The food came out at a good pace.,1,Positive,9,False,11,False,0,Negative,0.5286156,0.4713843,0.5286156,False

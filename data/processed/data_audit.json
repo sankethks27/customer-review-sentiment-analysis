@@ -1,0 +1,44 @@
+{
+  "original_rows": 3000,
+  "source_counts": {
+    "Amazon": 1000,
+    "Yelp": 1000,
+    "IMDb": 1000
+  },
+  "original_labels": {
+    "Negative": 1500,
+    "Positive": 1500
+  },
+  "train": 1387,
+  "validation": 298,
+  "test": 298,
+  "external_imdb": 996,
+  "excluded": 21,
+  "exclusion_reasons": {
+    "redundant_normalized_or_token_duplicate": 21
+  },
+  "duplicate_groups": 2979,
+  "split_overlap": 0,
+  "max_token_length": 64,
+  "bert_truncated_active": 5,
+  "train_word_vocab_size": 2686,
+  "archive_sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+  "original_members": [
+    {
+      "member": "sentiment labelled sentences/amazon_cells_labelled.txt",
+      "sha256": "47003fc0a0d4840b00e96e715b6189bad09e7443a3da41c4cbe12ffc79f86ae3",
+      "bytes": 58226
+    },
+    {
+      "member": "sentiment labelled sentences/yelp_labelled.txt",
+      "sha256": "c76468b7b5c6e56a0804d728345c5f84aa2142ddb214420f61cc9cfd4c00d2ea",
+      "bytes": 61320
+    },
+    {
+      "member": "sentiment labelled sentences/imdb_labelled.txt",
+      "sha256": "aef2e49e3da25714d61175e3a6e68eeef74a20a2f914318dc3be9947ea86512d",
+      "bytes": 85285
+    }
+  ],
+  "seed": 42
+}
