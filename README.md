@@ -4,7 +4,7 @@
 
 ### Customer Review Sentiment Analysis
 
-![Sentiment Analysis Dashboard](screenshots/dashboard.png)
+![Sentiment Analysis Dashboard](reports/figures/12_sentiment_analysis_overview.png)
 
 **Advanced | Python · NLP · Deep Learning · Transformers · TensorFlow/Keras · scikit-learn**
 
