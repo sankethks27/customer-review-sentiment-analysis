@@ -6,6 +6,10 @@
 
 ![Sentiment Analysis Dashboard](reports/figures/12_sentiment_analysis_overview.png)
 
+## Streamlit Live Application
+
+https://sanketh-customer-review-sentiment-analysis.streamlit.app/
+
 **Advanced | Python · NLP · Deep Learning · Transformers · TensorFlow/Keras · scikit-learn**
 
 ## Business question
