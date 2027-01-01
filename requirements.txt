@@ -12,5 +12,5 @@ nbformat>=5.10,<6
 nbconvert>=7.16,<8
 ipykernel>=6.29,<8
 nbclient>=0.10,<1
-
-joblib>=1.4,<2
+joblib==1.5.3
+streamlit==1.66.0
